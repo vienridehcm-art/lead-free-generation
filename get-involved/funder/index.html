@@ -23,7 +23,7 @@
 <meta name="twitter:description" content="We cannot yet receive grants: no legal entity, no grants account. Talk to us about a future grant — and what it would fund." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.5a750726.css" />
+<link rel="stylesheet" href="/assets/site.c5bdbe5c.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -122,7 +122,9 @@
         <label for="c-msg">Message</label>
         <textarea id="c-msg" name="Message" required maxlength="1500"></textarea>
         <p class="form-note">Keep your message under ~1,500 characters — or write to us directly for longer proposals.</p>
-        <div style="margin-top:16px"><button class="btn green" type="submit" style="width:100%">Send message</button></div>
+        <div style="margin-top:16px"><button class="btn green" type="submit" id="form-submit-btn" style="width:100%">Send message</button></div>
+        <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+        <p class="form-error" id="form-error" hidden>Sending failed. Please try again, or write to us directly at <a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a>.</p>
         <p class="form-note">This sends your message directly to contact@leadfreegeneration.org. This site has no server of its own and stores nothing.</p>
       </form>
     </div>
@@ -201,7 +203,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.6935e634.js"></script>
+<script src="/assets/site.6b7ec6fd.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

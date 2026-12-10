@@ -280,6 +280,10 @@
   input:focus,select:focus,textarea:focus{outline:2px solid var(--green2);outline-offset:1px}
   .form-note{font-size:.82rem;color:var(--ink2);margin-top:10px}
   .form-sent{background:#e7f4e8;border:1.5px solid #2e7d32;color:#14532d;border-radius:12px;padding:12px 14px;font-weight:700;margin:0 0 16px}
+  .form-status{font-size:.9rem;color:var(--ink2);margin-top:12px}
+  .form-error{background:#fdf0ec;border:1.5px solid #b3261e;color:#7a1f18;border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0 0}
+  .form-error a{color:inherit}
+  @media (prefers-color-scheme: dark){.form-error{background:#3a1712;border-color:#e57373;color:#ffcdd2}}
   .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
   @media(max-width:640px){.form-grid{grid-template-columns:1fr}}
   .contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
