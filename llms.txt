@@ -12,10 +12,10 @@
 
 ## The problem
 
-- Around 800 million children worldwide — one child in three — have blood lead levels at or above 5 µg/dL (UNICEF & Pure Earth, *The Toxic Truth*, 2020). There is no known safe level of lead exposure (WHO).
+- 815 million children worldwide — roughly one child in three — have blood lead levels at or above 5 µg/dL (WHO, October 2026 release). There is no known safe level of lead exposure (WHO).
 - Children under five lost 765 million IQ points to lead in 2019, about 95% of them in low- and middle-income countries (World Bank, 2023, via Pure Earth).
 - Lead exposure cost about $6 trillion globally in 2019 — 6.9% of world GDP (World Bank, 2023).
-- More than 1.5 million deaths in 2021 were associated with lead exposure (IHME / Global Burden of Disease, via WHO, October 2025).
+- More than 3.5 million deaths globally in 2023 were attributed to lead exposure, primarily cardiovascular effects (IHME / Global Burden of Disease 2023, via WHO lead fact sheet, updated 10 June 2026).
 - Up to 50% of lead-acid batteries in low- and middle-income countries are recycled informally; more than 12 million people recycle batteries informally (UNICEF & Pure Earth, *The Toxic Truth*, 2020).
 - Of 15.6 million tonnes of waste batteries in 2024, 6.7 million tonnes (43%) have no record of safe treatment; the stream will pass 22 million tonnes a year by 2030 (UNITAR, *Global Batteries Monitor*, 3 December 2026).
 
