@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Socios por país hasta ahora: ninguno todavía. Cómo funciona una alianza por país y cómo solicitar ser el primero." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -94,6 +94,10 @@
 
     <h2>Cómo funciona una alianza por país</h2>
     <p>Compartimos el programa país por país, bajo un acuerdo escrito. Lo que recibe un socio por país es nuestro manual, conocimientos, formación y marca, no una licencia de patente: la Patente Vietnamita n.º 23009 solo es válida en Viet Nam, y no ofrecemos exclusividad de patente en el extranjero. Un socio por país será una organización local establecida — una organización sin fines de lucro, universidad, red hospitalaria o empresa social — que asumirá y dirigirá el trabajo a nivel local. Nosotros aportamos el sistema; tú aportas el lugar, las personas y el conocimiento local.</p>
+    <h2>Perfiles de país</h2>
+    <p>Los perfiles de país aparecerán aquí después del primer acuerdo firmado, una página por país. Aún no existe ningún perfil de país, porque no se ha firmado ningún acuerdo con ningún país.</p>
+    <p>Cuando se publique un perfil, mostrará: el contexto del país (carga de plomo, panorama del reciclaje de baterías); la organización asociada y su socio médico; los resultados medidos allí; y las finanzas: qué se concedió, qué se gastó y qué produjo. Nada se publicará sobre un país antes de que se firme su acuerdo.</p>
+
     <div class="process">
       <div class="step reveal"><span class="dot">1</span><h3>Solicitar</h3><p>Cuéntanos sobre tu organización, el panorama de baterías y reciclaje de tu país y tus socios médicos. Buscamos organizaciones establecidas con trayectoria en salud comunitaria o trabajo ambiental, un socio médico local designado y capacidad para informar públicamente.</p><p class="step-status">Estado: solicitudes abiertas — escríbenos a través del formulario de contacto que aparece abajo. Plazo de revisión: por confirmar una vez recibidas las primeras solicitudes.</p></div>
       <div class="step reveal"><span class="dot">2</span><h3>Acordar</h3><p>Un acuerdo escrito de alianza y un memorando de entendimiento (MOU) establecen las responsabilidades, la titularidad de los datos, los derechos de publicación, los deberes de protección de la infancia y las normas de calidad, incluida la verificación independiente de los resultados comunicados y las condiciones en las que una licencia puede suspenderse o rescindirse. Los acuerdos serán alojados y firmados por RIDES, la entidad jurídica existente que aloja esta iniciativa, hasta que Lead-Free Generation tenga una entidad registrada propia.</p><p class="step-status">Estado: la plantilla de licencia y la plantilla del memorando de entendimiento (MOU) aún no están redactadas.</p></div>
@@ -160,6 +164,7 @@
         <li><a href="/es/transparency/">Transparencia</a></li>
         <li><a href="/es/updates/">Novedades</a></li>
         <li><a href="/es/faq/">Preguntas frecuentes</a></li>
+        <li><a href="/es/careers/">Empleo</a></li>
         <li><a href="/es/sitemap/">Mapa del sitio</a></li>
       </ul>
     </div>
@@ -195,8 +200,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. El contenido de esta página puede compartirse con atribución.</p>
     Las ilustraciones de este sitio son obras originales estilo acuarela creadas para esta iniciativa; son ilustraciones temporales, que se sustituirán por fotos reales tras la primera visita sobre el terreno, y no representan a ningún niño, lugar ni hecho real. Las cifras etiquetadas como «objetivo» son metas, no resultados.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>Suscríbete al boletín</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Spanish" />
+      <label for="nl-email">Tu correo electrónico</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">Suscribirse</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Gracias: tu solicitud de suscripción ha sido enviada.</p>
+    <p class="form-note">Te enviaremos el boletín por correo. Puedes darte de baja en cualquier momento; nunca compartimos tu dirección. Hasta que se elija un servicio de boletín, la lista se gestiona a mano desde nuestra bandeja de entrada: no hay calendario fijo ni fecha para el primer número.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Volver arriba ↑</a>Aún no tenemos boletín. <a href="/es/updates/">Las novedades se publicarán primero aquí.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">Volver arriba ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Un programa acogido por RIDES. Aún no registrado como organización independiente sin fines de lucro en ningún país. <a href="/es/transparency/">Consulta Transparencia para conocer el estado actual.</a></p>
     <p id="languages"><strong>Idiomas:</strong> <a href="/where-we-work/">English</a> · <a href="/zh/where-we-work/">中文</a> · <a href="/hi/where-we-work/">हिन्दी</a> · <a href="/es/where-we-work/" aria-current="true" style="color:#fff;font-weight:700">Español</a> · <a href="/fr/where-we-work/">Français</a> · <a href="/ar/where-we-work/">العربية</a> · <a href="/bn/where-we-work/">বাংলা</a> · <a href="/pt/where-we-work/">Português</a> · <a href="/ru/where-we-work/">Русский</a> · <a href="/ur/where-we-work/">اردو</a> · <a href="/id/where-we-work/">Bahasa Indonesia</a> · <a href="/vi/where-we-work/">Tiếng Việt</a></p>
@@ -205,7 +223,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.es.e7e2546f.js"></script>
+<script src="/assets/site.es.55f98380.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

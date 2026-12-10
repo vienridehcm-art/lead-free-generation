@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Quién fundó Lead-Free Generation, quién la dirige y su situación jurídica: un programa acogido por RIDES, aún no registrado como organización independiente sin fines de lucro." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -133,6 +133,8 @@
   <h2>Lo que no somos</h2>
   <p>No somos UNICEF ni la OMS, y no somos una organización registrada. No tenemos socios por país ni subvenciones todavía: consulta <a href="/es/transparency/">Transparencia</a> para ver la lista completa de lo que hemos hecho y lo que no. No afirmamos ninguna afiliación, respaldo ni financiación de ninguna otra organización, salvo que exista por escrito.</p>
 
+  <p>Vea <a href="/es/about/team/">Personas</a> para la página del equipo, y <a href="/es/about/advisory-board/">Consejo asesor</a> para el consejo asesor.</p>
+
   <div class="band"><figure class="reveal">
     <img src="/assets/img-04-image-755db040.webp" srcset="/assets/img-04-image-755db040-400w.webp 400w, /assets/img-04-image-755db040-800w.webp 800w, /assets/img-04-image-755db040.webp 1200w" sizes="(max-width:1180px) 100vw, 1180px" width="1200" height="514" loading="lazy" alt="Ilustración en acuarela de familias, docentes y trabajadores comunitarios de salud de distintos orígenes caminando juntos con niños por un sendero arbolado de un parque" />
     <figcaption>Ilustración temporal: se sustituirá por una foto real tras la primera visita sobre el terreno.</figcaption>
@@ -176,6 +178,7 @@
         <li><a href="/es/transparency/">Transparencia</a></li>
         <li><a href="/es/updates/">Novedades</a></li>
         <li><a href="/es/faq/">Preguntas frecuentes</a></li>
+        <li><a href="/es/careers/">Empleo</a></li>
         <li><a href="/es/sitemap/">Mapa del sitio</a></li>
       </ul>
     </div>
@@ -211,8 +214,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. El contenido de esta página puede compartirse con atribución.</p>
     Las ilustraciones de este sitio son obras originales estilo acuarela creadas para esta iniciativa; son ilustraciones temporales, que se sustituirán por fotos reales tras la primera visita sobre el terreno, y no representan a ningún niño, lugar ni hecho real. Las cifras etiquetadas como «objetivo» son metas, no resultados.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>Suscríbete al boletín</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Spanish" />
+      <label for="nl-email">Tu correo electrónico</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">Suscribirse</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Gracias: tu solicitud de suscripción ha sido enviada.</p>
+    <p class="form-note">Te enviaremos el boletín por correo. Puedes darte de baja en cualquier momento; nunca compartimos tu dirección. Hasta que se elija un servicio de boletín, la lista se gestiona a mano desde nuestra bandeja de entrada: no hay calendario fijo ni fecha para el primer número.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Volver arriba ↑</a>Aún no tenemos boletín. <a href="/es/updates/">Las novedades se publicarán primero aquí.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">Volver arriba ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Un programa acogido por RIDES. Aún no registrado como organización independiente sin fines de lucro en ningún país. <a href="/es/transparency/">Consulta Transparencia para conocer el estado actual.</a></p>
     <p id="languages"><strong>Idiomas:</strong> <a href="/about/">English</a> · <a href="/zh/about/">中文</a> · <a href="/hi/about/">हिन्दी</a> · <a href="/es/about/" aria-current="true" style="color:#fff;font-weight:700">Español</a> · <a href="/fr/about/">Français</a> · <a href="/ar/about/">العربية</a> · <a href="/bn/about/">বাংলা</a> · <a href="/pt/about/">Português</a> · <a href="/ru/about/">Русский</a> · <a href="/ur/about/">اردو</a> · <a href="/id/about/">Bahasa Indonesia</a> · <a href="/vi/about/">Tiếng Việt</a></p>
@@ -221,7 +237,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.es.e7e2546f.js"></script>
+<script src="/assets/site.es.55f98380.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

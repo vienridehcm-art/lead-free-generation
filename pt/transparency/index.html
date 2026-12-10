@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Todos os futuros subsídios publicados. Subsídios recebidos até agora: nenhum. Nossos compromissos, com seu estado até hoje." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -116,6 +116,7 @@
     <table class="mini-table"><thead><tr><th scope="col">Doador</th><th scope="col">Montante</th><th scope="col">Objetivo</th><th scope="col">Relatório</th></tr></thead><tbody>
       <tr><td colspan="4">Ainda nenhum subsídio recebido.</td></tr>
     </tbody></table>
+    <p>Veja também <a href="/pt/financials/">Finanças</a>.</p>
 
     <h2>Relatórios de progresso</h2>
     <p>Até o primeiro relatório anual, publicamos relatórios de progresso curtos, apenas com números reais: nosso <a href="/updates/progress-so-far-december-2026/">primeiro relatório de progresso (10 December 2026)</a> cobre o único resultado laboratorial medido, 39 artigos, e os quatro números ainda em zero. O primeiro relatório anual: data a confirmar. Os relatórios anuais serão publicados aqui todos os anos, incluindo o que funcionou, o que não funcionou e o que aprendemos — incluindo os fracassos.</p>
@@ -127,6 +128,9 @@
       <li><b>Relatório anual</b> — ainda não publicado; primeiro relatório: data a confirmar.</li>
       <li><b>Política de salvaguarda de crianças</b> — <a href="/pt/safeguarding/">versão 0.1 publicada em 10 December 2026</a> (provisória).</li>
     </ul>
+
+    <h2>Relatórios anuais</h2>
+    <p>Ainda não há relatório anual: não temos nenhum ano completo de operações, nenhuma receita ou despesa a declarar, e nenhum auditor nomeado. O primeiro relatório anual aparecerá aqui após nosso primeiro ano de operação. Ele conterá o que fizemos, o que recebemos e gastamos, o que funcionou, o que não funcionou e o que aprendemos — incluindo fracassos. Relatórios publicados até agora: nenhum.</p>
 
     <h2 id="corrections">Correções</h2>
     <p>Ainda nenhuma correção — a primeira correção, se houver, será listada aqui com sua data.</p>
@@ -175,6 +179,7 @@
         <li><a href="/pt/transparency/">Transparência</a></li>
         <li><a href="/pt/updates/">Atualizações</a></li>
         <li><a href="/pt/faq/">FAQ</a></li>
+        <li><a href="/pt/careers/">Carreiras</a></li>
         <li><a href="/pt/sitemap/">Mapa do site</a></li>
       </ul>
     </div>
@@ -210,8 +215,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. O conteúdo desta página pode ser compartilhado com atribuição.</p>
     As ilustrações deste site são obras originais em estilo de aquarela criadas para esta iniciativa; são ilustrações temporárias — a serem substituídas por fotos reais após a primeira visita de campo — e não retratam nenhuma criança, local ou evento reais. Os números identificados como “meta” são objetivos, não resultados.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>Assine o boletim</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Portuguese" />
+      <label for="nl-email">Seu e-mail</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">Assinar</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Obrigado — sua solicitação de assinatura foi enviada.</p>
+    <p class="form-note">Enviaremos o boletim por e-mail. Cancele a assinatura quando quiser; nunca compartilhamos seu endereço. Até que um serviço de boletim seja escolhido, a lista é gerenciada manualmente a partir da nossa caixa de entrada — não há cronograma fixo nem data para a primeira edição.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Voltar ao topo ↑</a>Ainda não temos uma newsletter. <a href="/pt/updates/">As atualizações serão publicadas aqui primeiro.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">Voltar ao topo ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Um programa acolhido pela RIDES. Ainda não registrado como organização independente sem fins lucrativos em nenhum país. <a href="/pt/transparency/">Veja Transparência para ver o estado atual.</a></p>
     <p id="languages"><strong>Idiomas:</strong> <a href="/transparency/">English</a> · <a href="/zh/transparency/">中文</a> · <a href="/hi/transparency/">हिन्दी</a> · <a href="/es/transparency/">Español</a> · <a href="/fr/transparency/">Français</a> · <a href="/ar/transparency/">العربية</a> · <a href="/bn/transparency/">বাংলা</a> · <a href="/pt/transparency/" aria-current="true" style="color:#fff;font-weight:700">Português</a> · <a href="/ru/transparency/">Русский</a> · <a href="/ur/transparency/">اردو</a> · <a href="/id/transparency/">Bahasa Indonesia</a> · <a href="/vi/transparency/">Tiếng Việt</a></p>
@@ -220,7 +238,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.pt.ff05a431.js"></script>
+<script src="/assets/site.pt.0acf25fd.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

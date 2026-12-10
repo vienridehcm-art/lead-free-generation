@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="迄今的国家合作伙伴：暂无。国家合作伙伴关系如何运作，以及如何申请成为首个合作伙伴。" />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -94,6 +94,10 @@
 
     <h2>国家合作伙伴关系如何运作</h2>
     <p>我们按国家逐一分享本项目，根据书面协议开展。国家合作伙伴获得的是我们的操作手册、专业知识、培训与品牌——不是专利许可：越南专利第 23009 号仅在越南有效，我们不在国外提供专利独占权。国家合作伙伴将是一家已建立的当地组织——非营利组织、大学、医院网络或社会企业——将在当地拥有并开展这项工作。我们提供体系；您提供地点、人员与当地知识。</p>
+    <h2>国家简介</h2>
+    <p>国家简介将在签署第一份协议后出现在这里——每个国家一页。目前还没有任何国家简介，因为还没有与任何国家签署协议。</p>
+    <p>当简介发布时，它将展示：该国的背景（铅负担、电池回收概况）；合作组织及其医疗合作伙伴；在当地测得的结果；以及财务——提供了什么、支出了什么、产生了什么。在签署协议之前，不会发布关于任何国家的任何内容。</p>
+
     <div class="process">
       <div class="step reveal"><span class="dot">1</span><h3>申请</h3><p>请告诉我们您的组织、贵国的电池与回收状况，以及您的医疗合作伙伴。我们寻找在社区健康或环境工作方面有业绩记录、有指定的当地医疗合作伙伴、并有能力公开报告的已建立组织。</p><p class="step-status">状态：申请开放——请通过下方的联系表单写信给我们。审核时间表：收到首批申请后待确认。</p></div>
       <div class="step reveal"><span class="dot">2</span><h3>达成协议</h3><p>书面合作伙伴协议与谅解备忘录（MOU）将载明责任、数据所有权、发表权、保护职责与质量标准，包括对报告结果的独立核实，以及许可被暂停或终止的条件。协议将由托管本倡议的现有法律实体 RIDES 托管并签署，直至 Lead-Free Generation 拥有自己的注册实体。</p><p class="step-status">状态：许可模板与谅解备忘录（MOU）模板尚未起草。</p></div>
@@ -160,6 +164,7 @@
         <li><a href="/zh/transparency/">透明度</a></li>
         <li><a href="/zh/updates/">最新动态</a></li>
         <li><a href="/zh/faq/">常见问题</a></li>
+        <li><a href="/zh/careers/">招聘</a></li>
         <li><a href="/zh/sitemap/">网站地图</a></li>
       </ul>
     </div>
@@ -195,8 +200,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation。本页面内容可注明出处后分享。</p>
     本网站的插图是为本倡议创作的原创水彩风格作品；它们是临时插图——将在首次实地考察后替换为真实照片——不描绘任何真实的儿童、地点或事件。标注为“目标”的数字是目标，不是结果。
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>订阅新闻通讯</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Chinese" />
+      <label for="nl-email">您的电子邮箱</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">订阅</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>谢谢——您的订阅申请已发送。</p>
+    <p class="form-note">我们将通过电子邮件向您发送新闻通讯。随时可以取消订阅；我们绝不会分享您的地址。在选定新闻通讯服务之前，名单由我们从收件箱中手工管理——没有固定时间表，首期发布日期也尚未确定。</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">返回顶部 ↑</a>我们目前还没有通讯。 <a href="/zh/updates/">动态将首先发布在这里。</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">返回顶部 ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>一个由 RIDES 托管的项目。尚未在任何国家注册为独立的非营利组织。 <a href="/zh/transparency/">请参阅“透明度”页面，了解当前状态。</a></p>
     <p id="languages"><strong>语言:</strong> <a href="/where-we-work/">English</a> · <a href="/zh/where-we-work/" aria-current="true" style="color:#fff;font-weight:700">中文</a> · <a href="/hi/where-we-work/">हिन्दी</a> · <a href="/es/where-we-work/">Español</a> · <a href="/fr/where-we-work/">Français</a> · <a href="/ar/where-we-work/">العربية</a> · <a href="/bn/where-we-work/">বাংলা</a> · <a href="/pt/where-we-work/">Português</a> · <a href="/ru/where-we-work/">Русский</a> · <a href="/ur/where-we-work/">اردو</a> · <a href="/id/where-we-work/">Bahasa Indonesia</a> · <a href="/vi/where-we-work/">Tiếng Việt</a></p>
@@ -205,7 +223,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.zh.66b1d362.js"></script>
+<script src="/assets/site.zh.6e583b8f.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

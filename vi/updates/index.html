@@ -39,7 +39,7 @@
 <meta name="twitter:description" content="Ba mươi chín bài giải thích bằng lời dễ hiểu về tình trạng nhiễm độc chì ở trẻ em — đó là gì, chì đến từ đâu, và có thể làm gì." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -171,6 +171,7 @@
         <li><a href="/vi/transparency/">Minh bạch</a></li>
         <li><a href="/vi/updates/">Cập nhật</a></li>
         <li><a href="/vi/faq/">FAQ</a></li>
+        <li><a href="/vi/careers/">Tuyển dụng</a></li>
         <li><a href="/vi/sitemap/">Sơ đồ trang</a></li>
       </ul>
     </div>
@@ -206,8 +207,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. Nội dung trên trang này có thể được chia sẻ kèm ghi nguồn.</p>
     Các hình minh họa trên trang này là tác phẩm nghệ thuật gốc theo phong cách màu nước được tạo riêng cho sáng kiến này; đây là hình minh họa tạm thời — sẽ được thay bằng ảnh thật sau chuyến thăm thực địa đầu tiên — và không vẽ trẻ em, địa điểm hay sự kiện thật nào. Các số liệu được gắn nhãn “mục tiêu” là mục tiêu, không phải kết quả.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>Đăng ký nhận bản tin</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Vietnamese" />
+      <label for="nl-email">Email của bạn</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">Đăng ký</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Cảm ơn — yêu cầu đăng ký của bạn đã được gửi.</p>
+    <p class="form-note">Chúng tôi sẽ gửi bản tin qua email. Hủy đăng ký bất cứ lúc nào; chúng tôi không bao giờ chia sẻ địa chỉ của bạn. Cho tới khi chọn được dịch vụ bản tin, danh sách được quản lý thủ công từ hộp thư của chúng tôi — chưa có lịch gửi cố định và chưa có ngày phát hành số đầu tiên.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Về đầu trang ↑</a>Chúng tôi chưa có bản tin. <a href="/vi/updates/">Các cập nhật sẽ được đăng tại đây trước tiên.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">Về đầu trang ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Một chương trình thuộc Viện RIDES, đang hướng tới đăng ký độc lập. Chưa đăng ký thành tổ chức phi lợi nhuận độc lập ở bất kỳ quốc gia nào. <a href="/vi/transparency/">Xem mục Minh bạch để biết tình hình hiện tại.</a></p>
     <p id="languages"><strong>Languages:</strong> <a href="/updates/">English</a> · <a href="/zh/updates/">中文</a> · <a href="/hi/updates/">हिन्दी</a> · <a href="/es/updates/">Español</a> · <a href="/fr/updates/">Français</a> · <a href="/ar/updates/">العربية</a> · <a href="/bn/updates/">বাংলা</a> · <a href="/pt/updates/">Português</a> · <a href="/ru/updates/">Русский</a> · <a href="/ur/updates/">اردو</a> · <a href="/id/updates/">Bahasa Indonesia</a> · <a href="/vi/updates/" aria-current="true" style="color:#fff;font-weight:700">Tiếng Việt</a></p>
@@ -216,7 +230,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.vi.176c4222.js"></script>
+<script src="/assets/site.vi.2c603283.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

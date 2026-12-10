@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Trois façons honnêtes d&#x27;aider avant que nous puissions recevoir des subventions : devenir partenaire, discuter d&#x27;une future subvention, ou partager ses connaissances — et partager cette page." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -111,6 +111,17 @@
     <p>Pour le comité consultatif international : toxicologie, ingénierie des batteries, pédiatrie, politiques publiques. Aucun poste rémunéré annoncé pour l'instant — voir <a href="/fr/get-involved/knowledge/">Partager ses connaissances</a>.</p>
     <p>Délai d'examen : à confirmer une fois les premières candidatures reçues.</p>
 
+    <h2>D'autres façons de participer</h2>
+    <ul>
+      <li><a href="/fr/get-involved/volunteer/">Bénévolat</a> — pas encore de programme de bénévolat ; ce qu'il impliquera et quelle vérification il exige.</li>
+      <li><a href="/fr/get-involved/fund/">Fonds de redistribution</a> — un fonds futur, sur le modèle des conditions publiées de l'Opportunity Fund ; pas encore d'argent à redistribuer.</li>
+      <li><a href="/fr/get-involved/donor-pack/">Dossier donateur</a> — cinq fonds prévus, tous non financés, tous les coûts à confirmer.</li>
+      <li><a href="/fr/network/">Réseau</a> — aucun membre pour l'instant ; qui peut adhérer et comment postuler.</li>
+      <li><a href="/fr/careers/">Carrières</a> — aucun poste vacant pour l'instant ; quels postes nous prévoyons de créer.</li>
+      <li><a href="/fr/policy/">Politiques</a> — une politique publiée, quatre encore à écrire.</li>
+      <li><a href="/fr/data/">Données</a> — le centre de données que nous prévoyons de créer ; aucun jeu de données publié pour l'instant.</li>
+    </ul>
+
     <div class="share-box reveal">
       <h2 style="margin:0 0 8px">Partager cette page</h2>
       <p>Vous pouvez aussi aider en partageant ce site avec quelqu'un qui devrait le voir — une agence de santé, un recycleur, un financeur, un enseignant.</p>
@@ -120,6 +131,7 @@
     <h2>Ce que nous ne savons pas encore</h2>
     <ul>
       <li>Aucun poste rémunéré annoncé pour l'instant.</li>
+      <li>Pas encore de programme de bénévolat — voir <a href="/fr/get-involved/volunteer/">Bénévolat</a>.</li>
       <li>Aucune orientation politique publiée pour l'instant — les gouvernements et les décideurs peuvent toujours nous écrire via <a href="/fr/contact/?as=policy">le formulaire de contact</a> (choisissez « Organisation internationale — politiques publiques / partenariat »).</li>
       <li>Délai d'examen : à confirmer une fois les premières candidatures reçues.</li>
     </ul>
@@ -155,6 +167,7 @@
         <li><a href="/fr/transparency/">Transparence</a></li>
         <li><a href="/fr/updates/">Actualités</a></li>
         <li><a href="/fr/faq/">FAQ</a></li>
+        <li><a href="/fr/careers/">Carrières</a></li>
         <li><a href="/fr/sitemap/">Plan du site</a></li>
       </ul>
     </div>
@@ -190,8 +203,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. Le contenu de cette page peut être partagé avec attribution.</p>
     Les illustrations de ce site sont des œuvres originales de style aquarelle créées pour cette initiative ; ce sont des illustrations temporaires — à remplacer par de vraies photos après la première visite de terrain — et elles ne représentent aucun vrai enfant, lieu ou événement. Les chiffres étiquetés « objectif » sont des buts, pas des résultats.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>S&#x27;inscrire à la lettre d&#x27;information</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="French" />
+      <label for="nl-email">Votre e-mail</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">S&#x27;inscrire</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Merci — votre demande d&#x27;inscription a été envoyée.</p>
+    <p class="form-note">Nous vous enverrons la lettre d&#x27;information par e-mail. Désinscription à tout moment ; nous ne partageons jamais votre adresse. Tant qu&#x27;aucun service de lettre d&#x27;information n&#x27;est choisi, la liste est gérée à la main depuis notre boîte de réception — il n&#x27;y a pas de calendrier fixe ni de date pour le premier numéro.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Retour en haut ↑</a>Nous n&#x27;avons pas encore de lettre d&#x27;information. <a href="/fr/updates/">Les actualités seront publiées ici en premier.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">Retour en haut ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Un programme hébergé par RIDES. Pas encore enregistré comme organisation indépendante à but non lucratif dans quelque pays que ce soit. <a href="/fr/transparency/">Voir Transparence pour le statut actuel.</a></p>
     <p id="languages"><strong>Langues:</strong> <a href="/get-involved/">English</a> · <a href="/zh/get-involved/">中文</a> · <a href="/hi/get-involved/">हिन्दी</a> · <a href="/es/get-involved/">Español</a> · <a href="/fr/get-involved/" aria-current="true" style="color:#fff;font-weight:700">Français</a> · <a href="/ar/get-involved/">العربية</a> · <a href="/bn/get-involved/">বাংলা</a> · <a href="/pt/get-involved/">Português</a> · <a href="/ru/get-involved/">Русский</a> · <a href="/ur/get-involved/">اردو</a> · <a href="/id/get-involved/">Bahasa Indonesia</a> · <a href="/vi/get-involved/">Tiếng Việt</a></p>
@@ -200,7 +226,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.fr.46e88abf.js"></script>
+<script src="/assets/site.fr.09c4849b.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

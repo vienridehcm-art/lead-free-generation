@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="من أسّس Lead-Free Generation، ومن يديرها، ووضعها القانوني — برنامج تستضيفه RIDES، لم يُسجَّل بعد كمنظمة مستقلة غير ربحية." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -133,6 +133,8 @@
   <h2>ما لسنا عليه</h2>
   <p>لسنا UNICEF ولا WHO، ولسنا منظمة مسجَّلة. وليس لدينا شركاء دول ولا منح بعد — انظر <a href="/ar/transparency/">صفحة الشفافية</a> للاطّلاع على القائمة الكاملة لما أنجزناه وما لم ننجزه. ولا ندّعي أي انتماء أو تأييد أو تمويل من أي منظمة أخرى ما لم يكن موجودًا كتابةً.</p>
 
+  <p>انظر <a href="/ar/about/team/">الناس</a> لصفحة الفريق، و<a href="/ar/about/advisory-board/">المجلس الاستشاري</a> للمجلس الاستشاري.</p>
+
   <div class="band"><figure class="reveal">
     <img src="/assets/img-04-image-755db040.webp" srcset="/assets/img-04-image-755db040-400w.webp 400w, /assets/img-04-image-755db040-800w.webp 800w, /assets/img-04-image-755db040.webp 1200w" sizes="(max-width:1180px) 100vw, 1180px" width="1200" height="514" loading="lazy" alt="رسم بألوان مائية لعائلات ومعلمين وعاملين صحيين مجتمعيين من خلفيات متنوعة يمشون معًا مع الأطفال على ممشى في حديقة تحفّه الأشجار" />
     <figcaption>رسم توضيحي مؤقت — سيُستبدل بصورة حقيقية بعد أول زيارة ميدانية.</figcaption>
@@ -176,6 +178,7 @@
         <li><a href="/ar/transparency/">الشفافية</a></li>
         <li><a href="/ar/updates/">التحديثات</a></li>
         <li><a href="/ar/faq/">الأسئلة الشائعة</a></li>
+        <li><a href="/ar/careers/">الوظائف</a></li>
         <li><a href="/ar/sitemap/">خريطة الموقع</a></li>
       </ul>
     </div>
@@ -211,8 +214,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. يمكن مشاركة محتوى هذه الصفحة مع نسبته إلى مصدره.</p>
     الرسوم التوضيحية في هذا الموقع أعمال فنية أصلية بأسلوب الألوان المائية صُممت لهذه المبادرة؛ وهي رسوم توضيحية مؤقتة — ستُستبدل بصور حقيقية بعد أول زيارة ميدانية — ولا تصوّر أي طفل أو موقع أو حدث حقيقي. الأرقام الموصوفة بأنها «هدف» هي أهداف وليست نتائج.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>اشترك في النشرة الإخبارية</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Arabic" />
+      <label for="nl-email">بريدك الإلكتروني</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">اشترك</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>شكراً — تم إرسال طلب اشتراكك.</p>
+    <p class="form-note">سنرسل إليك النشرة الإخبارية بالبريد الإلكتروني. يمكنك إلغاء الاشتراك في أي وقت؛ ولن نشارك عنوانك أبداً. وحتى اختيار خدمة نشرة إخبارية، تُدار القائمة يدوياً من صندوق بريدنا — لا يوجد جدول ثابت، ولا تاريخ للعدد الأول بعد.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">العودة إلى الأعلى ↑</a>ليست لدينا نشرة بريدية بعد. <a href="/ar/updates/">ستُنشر التحديثات هنا أولًا.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">العودة إلى الأعلى ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>برنامج تستضيفه RIDES. لم يُسجَّل بعد كمنظمة مستقلة غير ربحية في أي دولة. <a href="/ar/transparency/">انظر الشفافية لمعرفة الوضع الحالي.</a></p>
     <p id="languages"><strong>اللغات:</strong> <a href="/about/">English</a> · <a href="/zh/about/">中文</a> · <a href="/hi/about/">हिन्दी</a> · <a href="/es/about/">Español</a> · <a href="/fr/about/">Français</a> · <a href="/ar/about/" aria-current="true" style="color:#fff;font-weight:700">العربية</a> · <a href="/bn/about/">বাংলা</a> · <a href="/pt/about/">Português</a> · <a href="/ru/about/">Русский</a> · <a href="/ur/about/">اردو</a> · <a href="/id/about/">Bahasa Indonesia</a> · <a href="/vi/about/">Tiếng Việt</a></p>
@@ -221,7 +237,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.ar.6661d438.js"></script>
+<script src="/assets/site.ar.6c4951cf.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

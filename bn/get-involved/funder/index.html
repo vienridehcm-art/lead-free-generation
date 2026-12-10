@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="আমরা এখনও অনুদান গ্রহণ করতে পারি না: কোনো আইনি সত্তা নেই, কোনো অনুদান অ্যাকাউন্ট নেই। ভবিষ্যৎ অনুদান নিয়ে আমাদের সঙ্গে কথা বলুন — এবং তা কী অর্থায়ন করবে।" />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -107,6 +107,7 @@
       <details id="can-i-fund-a-specific-item"><summary>আমি কি কোনো নির্দিষ্ট আইটেমের অর্থায়ন করতে পারি?</summary><p>হ্যাঁ। কোনো অর্থ যাওয়ার আগে আমরা উদ্দেশ্য ও প্রতিবেদন লিখিতভাবে সম্মত করি, এবং পাওয়ার পর অনুদানটি প্রকাশ করি — দাতা, পরিমাণ, উদ্দেশ্য ও তা থেকে তৈরি প্রতিবেদন।</p></details>
       <details id="who-is-accountable"><summary>কে দায়বদ্ধ?</summary><p>বোর্ড নিযুক্ত না হওয়া পর্যন্ত, সিদ্ধান্ত নেন প্রতিষ্ঠাতা, Prof. Duong Van Sinh, এবং RIDES কর্মসূচিটি আতিথ্য দেয় ও এর পক্ষে অংশীদারিত্ব চুক্তি স্বাক্ষর করে। বর্তমান অবস্থা জানতে <a href="/bn/transparency/">Transparency</a> দেখুন।</p></details>
       <p>আমরা এখনও দান গ্রহণ করি না। যখন পারব, তখন এখানে বলব — আইনি সত্তা, অ্যাকাউন্ট এবং প্রমাণ হিসেবে প্রকাশিত নথিসহ।</p>
+      <p>আমরা এখনও কেন দান গ্রহণ করতে পারি না — <a href="/bn/donate/">দান করুন</a> দেখুন। আমাদের পাঁচটি পরিকল্পিত তহবিল — <a href="/bn/get-involved/donor-pack/">দাতা প্যাক</a> দেখুন। ভবিষ্যতের পুনঃঅনুদান তহবিল — <a href="/bn/get-involved/fund/">পুনঃঅনুদান তহবিল</a> দেখুন।</p>
       <h2>আমরা এখনও যা জানি না</h2>
       <ul>
         <li>কোনো অনুদান অ্যাকাউন্ট নেই, কোনো নিরীক্ষিত হিসাব নেই, কোনো নিবন্ধন নেই — <a href="/bn/transparency/">Transparency</a> দেখুন।</li>
@@ -178,6 +179,7 @@
         <li><a href="/bn/transparency/">স্বচ্ছতা</a></li>
         <li><a href="/bn/updates/">আপডেট</a></li>
         <li><a href="/bn/faq/">প্রায়শই জিজ্ঞাসিত প্রশ্ন</a></li>
+        <li><a href="/bn/careers/">ক্যারিয়ার</a></li>
         <li><a href="/bn/sitemap/">সাইটম্যাপ</a></li>
       </ul>
     </div>
@@ -213,8 +215,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation। এই পাতার বিষয়বস্তু কৃতিত্বসহ ভাগ করা যেতে পারে।</p>
     এই সাইটের চিত্রগুলো এই উদ্যোগের জন্য তৈরি মৌলিক জলরঙ-ধাঁচের শিল্পকর্ম; এগুলো অস্থায়ী চিত্র — প্রথম মাঠ পরিদর্শনের পর আসল ছবি দিয়ে প্রতিস্থাপন করা হবে — এবং এতে কোনো বাস্তব শিশু, স্থান বা ঘটনা চিত্রিত হয়নি। “লক্ষ্য” হিসেবে চিহ্নিত পরিসংখ্যানগুলো লক্ষ্য, ফলাফল নয়।
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>নিউজলেটারের জন্য সাইন আপ করুন</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Bengali" />
+      <label for="nl-email">আপনার ইমেইল</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">সাবস্ক্রাইব করুন</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>ধন্যবাদ — আপনার সাবস্ক্রিপশনের অনুরোধ পাঠানো হয়েছে।</p>
+    <p class="form-note">আমরা আপনাকে ইমেইলে নিউজলেটার পাঠাব। যেকোনো সময় আনসাবস্ক্রাইব করুন; আমরা আপনার ঠিকানা কখনও শেয়ার করি না। নিউজলেটার পরিষেবা নির্বাচিত না হওয়া পর্যন্ত, তালিকাটি আমাদের ইনবক্স থেকে হাতে পরিচালনা করা হয় — কোনো নির্দিষ্ট সময়সূচি নেই এবং প্রথম সংখ্যার কোনো তারিখ এখনও নেই।</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">উপরে ফিরে যান ↑</a>আমাদের এখনও কোনো নিউজলেটার নেই। <a href="/bn/updates/">আপডেটগুলো প্রথমে এখানেই পোস্ট করা হবে।</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">উপরে ফিরে যান ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>RIDES-এর আতিথ্যে চলা একটি কর্মসূচি। এখনও কোনো দেশে স্বাধীন অলাভজনক সংস্থা হিসেবে নিবন্ধিত নয়। <a href="/bn/transparency/">বর্তমান অবস্থা জানতে Transparency দেখুন।</a></p>
     <p id="languages"><strong>ভাষা:</strong> <a href="/get-involved/funder/">English</a> · <a href="/zh/get-involved/funder/">中文</a> · <a href="/hi/get-involved/funder/">हिन्दी</a> · <a href="/es/get-involved/funder/">Español</a> · <a href="/fr/get-involved/funder/">Français</a> · <a href="/ar/get-involved/funder/">العربية</a> · <a href="/bn/get-involved/funder/" aria-current="true" style="color:#fff;font-weight:700">বাংলা</a> · <a href="/pt/get-involved/funder/">Português</a> · <a href="/ru/get-involved/funder/">Русский</a> · <a href="/ur/get-involved/funder/">اردو</a> · <a href="/id/get-involved/funder/">Bahasa Indonesia</a> · <a href="/vi/get-involved/funder/">Tiếng Việt</a></p>
@@ -223,7 +238,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.bn.adeba8f4.js"></script>
+<script src="/assets/site.bn.c6a05e42.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

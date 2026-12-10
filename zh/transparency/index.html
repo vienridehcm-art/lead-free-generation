@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="今后的每一笔拨款都将公开。迄今收到的拨款：无。我们的承诺及其截至今日的状态。" />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -116,6 +116,7 @@
     <table class="mini-table"><thead><tr><th scope="col">捐助方</th><th scope="col">金额</th><th scope="col">用途</th><th scope="col">报告</th></tr></thead><tbody>
       <tr><td colspan="4">尚未收到任何拨款。</td></tr>
     </tbody></table>
+    <p>另请参阅<a href="/zh/financials/">财务</a>。</p>
 
     <h2>进展报告</h2>
     <p>在首份年度报告之前，我们发布简短的进展报告，只列真实数字：我们的<a href="/updates/progress-so-far-december-2026/">首份进展报告（10 December 2026）</a>涵盖一项实测实验室结果、39 篇文章，以及仍为零的四个数字。首份年度报告：日期待确认。年度报告将每年在此公布，包括哪些做得好、哪些没有做好，以及我们学到了什么——包括失败。</p>
@@ -127,6 +128,9 @@
       <li><b>年度报告</b>——尚未公布；首份报告：日期待确认。</li>
       <li><b>儿童保护政策</b>——<a href="/zh/safeguarding/">0.1 版于 10 December 2026 公布</a>（临时）。</li>
     </ul>
+
+    <h2>年度报告</h2>
+    <p>目前还没有年度报告：我们没有完整的一年运营，没有可以报告的收入或支出，也没有任命审计师。第一份年度报告将在我们运营满一年后出现在这里。它将包含我们做了什么、收到了什么、花了什么、什么奏效了、什么没有奏效以及我们学到了什么——包括失败。迄今已发布的报告：无。</p>
 
     <h2 id="corrections">更正</h2>
     <p>尚无更正——如有首次更正，将按日期列于此处。</p>
@@ -175,6 +179,7 @@
         <li><a href="/zh/transparency/">透明度</a></li>
         <li><a href="/zh/updates/">最新动态</a></li>
         <li><a href="/zh/faq/">常见问题</a></li>
+        <li><a href="/zh/careers/">招聘</a></li>
         <li><a href="/zh/sitemap/">网站地图</a></li>
       </ul>
     </div>
@@ -210,8 +215,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation。本页面内容可注明出处后分享。</p>
     本网站的插图是为本倡议创作的原创水彩风格作品；它们是临时插图——将在首次实地考察后替换为真实照片——不描绘任何真实的儿童、地点或事件。标注为“目标”的数字是目标，不是结果。
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>订阅新闻通讯</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Chinese" />
+      <label for="nl-email">您的电子邮箱</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">订阅</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>谢谢——您的订阅申请已发送。</p>
+    <p class="form-note">我们将通过电子邮件向您发送新闻通讯。随时可以取消订阅；我们绝不会分享您的地址。在选定新闻通讯服务之前，名单由我们从收件箱中手工管理——没有固定时间表，首期发布日期也尚未确定。</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">返回顶部 ↑</a>我们目前还没有通讯。 <a href="/zh/updates/">动态将首先发布在这里。</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">返回顶部 ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>一个由 RIDES 托管的项目。尚未在任何国家注册为独立的非营利组织。 <a href="/zh/transparency/">请参阅“透明度”页面，了解当前状态。</a></p>
     <p id="languages"><strong>语言:</strong> <a href="/transparency/">English</a> · <a href="/zh/transparency/" aria-current="true" style="color:#fff;font-weight:700">中文</a> · <a href="/hi/transparency/">हिन्दी</a> · <a href="/es/transparency/">Español</a> · <a href="/fr/transparency/">Français</a> · <a href="/ar/transparency/">العربية</a> · <a href="/bn/transparency/">বাংলা</a> · <a href="/pt/transparency/">Português</a> · <a href="/ru/transparency/">Русский</a> · <a href="/ur/transparency/">اردو</a> · <a href="/id/transparency/">Bahasa Indonesia</a> · <a href="/vi/transparency/">Tiếng Việt</a></p>
@@ -220,7 +238,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.zh.66b1d362.js"></script>
+<script src="/assets/site.zh.6e583b8f.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

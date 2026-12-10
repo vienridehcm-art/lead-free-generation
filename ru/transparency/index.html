@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Каждый будущий грант будет опубликован. Грантов получено на сегодня: нет. Наши обязательства и их статус на сегодня." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -116,6 +116,7 @@
     <table class="mini-table"><thead><tr><th scope="col">Донор</th><th scope="col">Сумма</th><th scope="col">Цель</th><th scope="col">Отчёт</th></tr></thead><tbody>
       <tr><td colspan="4">Грантов пока не получено.</td></tr>
     </tbody></table>
+    <p>См. также <a href="/ru/financials/">Финансы</a>.</p>
 
     <h2>Отчёты о ходе работы</h2>
     <p>До первого годового отчёта мы публикуем краткие отчёты о ходе работы только с реальными цифрами: наш <a href="/updates/progress-so-far-december-2026/">первый отчёт о ходе работы (10 декабря 2026 года)</a> охватывает один измеренный лабораторный результат, 39 статей и четыре показателя, которые пока равны нулю. Первый годовой отчёт: дата будет подтверждена. Годовые отчёты будут публиковаться здесь каждый год, включая то, что сработало, что не сработало и чему мы научились, — включая неудачи.</p>
@@ -127,6 +128,9 @@
       <li><b>Годовой отчёт</b> — пока не опубликован; первый отчёт: дата будет подтверждена.</li>
       <li><b>Политика защиты детей</b> — <a href="/ru/safeguarding/">версия 0.1 опубликована 10 декабря 2026 года</a> (промежуточная).</li>
     </ul>
+
+    <h2>Годовые отчёты</h2>
+    <p>Годового отчёта пока нет: у нас нет ни одного полного года работы, нет доходов и расходов, о которых можно отчитаться, и не назначен аудитор. Первый годовой отчёт появится здесь после нашего первого года работы. Он будет содержать то, что мы сделали, что получили и потратили, что сработало, что не сработало и чему мы научились, — включая неудачи. Опубликованных отчётов на сегодня: ни одного.</p>
 
     <h2 id="corrections">Исправления</h2>
     <p>Исправлений пока нет — первое исправление, если оно появится, будет перечислено здесь с датой.</p>
@@ -175,6 +179,7 @@
         <li><a href="/ru/transparency/">Прозрачность</a></li>
         <li><a href="/ru/updates/">Обновления</a></li>
         <li><a href="/ru/faq/">FAQ</a></li>
+        <li><a href="/ru/careers/">Карьера</a></li>
         <li><a href="/ru/sitemap/">Карта сайта</a></li>
       </ul>
     </div>
@@ -210,8 +215,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. Материалами этой страницы можно делиться с указанием авторства.</p>
     Иллюстрации на этом сайте — оригинальные акварельные работы, созданные для этой инициативы; это временные иллюстрации, которые будут заменены настоящими фотографиями после первого выезда на место, и на них нет настоящих детей, мест или событий. Показатели, помеченные как «цель», — это цели, а не результаты.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>Подписаться на рассылку</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Russian" />
+      <label for="nl-email">Ваш email</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">Подписаться</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Спасибо — ваша заявка на подписку отправлена.</p>
+    <p class="form-note">Мы будем присылать вам рассылку по электронной почте. Отписаться можно в любой момент; мы никогда не передаём ваш адрес. Пока не выбран сервис рассылки, список ведётся вручную из нашего почтового ящика — фиксированного расписания нет, и дата первого выпуска тоже пока не установлена.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Наверх ↑</a>Рассылка у нас пока отсутствует. <a href="/ru/updates/">Обновления будут сначала публиковаться здесь.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">Наверх ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Программа, размещённая на базе RIDES. Пока не зарегистрирована как независимая некоммерческая организация ни в одной стране. <a href="/ru/transparency/">Актуальный статус см. на странице «Прозрачность».</a></p>
     <p id="languages"><strong>Языки:</strong> <a href="/transparency/">English</a> · <a href="/zh/transparency/">中文</a> · <a href="/hi/transparency/">हिन्दी</a> · <a href="/es/transparency/">Español</a> · <a href="/fr/transparency/">Français</a> · <a href="/ar/transparency/">العربية</a> · <a href="/bn/transparency/">বাংলা</a> · <a href="/pt/transparency/">Português</a> · <a href="/ru/transparency/" aria-current="true" style="color:#fff;font-weight:700">Русский</a> · <a href="/ur/transparency/">اردو</a> · <a href="/id/transparency/">Bahasa Indonesia</a> · <a href="/vi/transparency/">Tiếng Việt</a></p>
@@ -220,7 +238,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.ru.e9307c73.js"></script>
+<script src="/assets/site.ru.6fc18953.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

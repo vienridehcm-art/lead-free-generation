@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Ba cách tham gia trung thực trước khi chúng tôi có thể nhận tài trợ: đối tác, thảo luận về một khoản tài trợ trong tương lai, hoặc chia sẻ kiến thức — cùng với việc chia sẻ trang này." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -111,6 +111,17 @@
     <p>Đối với ban cố vấn quốc tế: độc chất học, kỹ thuật ắc quy, nhi khoa, chính sách. Chưa quảng cáo vị trí có trả lương nào — xem <a href="/vi/get-involved/knowledge/">Chia sẻ kiến thức</a>.</p>
     <p>Thời gian xét duyệt: sẽ xác nhận sau khi nhận được các đơn đăng ký đầu tiên.</p>
 
+    <h2>Thêm cách tham gia</h2>
+    <ul>
+      <li><a href="/vi/get-involved/volunteer/">Tình nguyện</a> — chưa có chương trình tình nguyện; tình nguyện sẽ gồm việc gì, và yêu cầu kiểm tra ra sao.</li>
+      <li><a href="/vi/get-involved/fund/">Quỹ cấp lại</a> — một quỹ trong tương lai, theo mẫu điều khoản Opportunity Fund đã công bố; chưa có tiền để cấp lại.</li>
+      <li><a href="/vi/get-involved/donor-pack/">Gói nhà tài trợ</a> — năm quỹ theo kế hoạch, tất cả chưa được tài trợ, mọi chi phí chưa được xác nhận.</li>
+      <li><a href="/vi/network/">Mạng lưới</a> — chưa có thành viên; ai có thể tham gia, và cách nộp đơn.</li>
+      <li><a href="/vi/careers/">Tuyển dụng</a> — chưa có vị trí nào đang mở; chúng tôi dự kiến sẽ cần những vị trí nào.</li>
+      <li><a href="/vi/policy/">Chính sách</a> — một chính sách đã công bố, bốn chính sách vẫn chưa được viết.</li>
+      <li><a href="/vi/data/">Dữ liệu</a> — trung tâm dữ liệu chúng tôi dự định xây; chưa có bộ dữ liệu nào được công bố.</li>
+    </ul>
+
     <div class="share-box reveal">
       <h2 style="margin:0 0 8px">Chia sẻ trang này</h2>
       <p>Bạn cũng có thể giúp bằng cách chia sẻ trang này với người nên xem nó — một cơ quan y tế, một người tái chế, một nhà tài trợ, một giáo viên.</p>
@@ -120,6 +131,7 @@
     <h2>Những điều chúng tôi chưa biết</h2>
     <ul>
       <li>Chưa quảng cáo vị trí có trả lương nào.</li>
+      <li>Chưa có chương trình tình nguyện — xem <a href="/vi/get-involved/volunteer/">Tình nguyện</a>.</li>
       <li>Chưa công bố định hướng chính sách nào — chính phủ và nhà hoạch định chính sách vẫn có thể viết thư cho chúng tôi qua <a href="/vi/contact/?as=policy">biểu mẫu liên hệ</a> (chọn “Tổ chức quốc tế — chính sách / đối tác”).</li>
       <li>Thời gian xét duyệt: sẽ xác nhận sau khi nhận được các đơn đăng ký đầu tiên.</li>
     </ul>
@@ -155,6 +167,7 @@
         <li><a href="/vi/transparency/">Minh bạch</a></li>
         <li><a href="/vi/updates/">Cập nhật</a></li>
         <li><a href="/vi/faq/">FAQ</a></li>
+        <li><a href="/vi/careers/">Tuyển dụng</a></li>
         <li><a href="/vi/sitemap/">Sơ đồ trang</a></li>
       </ul>
     </div>
@@ -190,8 +203,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. Nội dung trên trang này có thể được chia sẻ kèm ghi nguồn.</p>
     Các hình minh họa trên trang này là tác phẩm nghệ thuật gốc theo phong cách màu nước được tạo riêng cho sáng kiến này; đây là hình minh họa tạm thời — sẽ được thay bằng ảnh thật sau chuyến thăm thực địa đầu tiên — và không vẽ trẻ em, địa điểm hay sự kiện thật nào. Các số liệu được gắn nhãn “mục tiêu” là mục tiêu, không phải kết quả.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>Đăng ký nhận bản tin</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Vietnamese" />
+      <label for="nl-email">Email của bạn</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">Đăng ký</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Cảm ơn — yêu cầu đăng ký của bạn đã được gửi.</p>
+    <p class="form-note">Chúng tôi sẽ gửi bản tin qua email. Hủy đăng ký bất cứ lúc nào; chúng tôi không bao giờ chia sẻ địa chỉ của bạn. Cho tới khi chọn được dịch vụ bản tin, danh sách được quản lý thủ công từ hộp thư của chúng tôi — chưa có lịch gửi cố định và chưa có ngày phát hành số đầu tiên.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Về đầu trang ↑</a>Chúng tôi chưa có bản tin. <a href="/vi/updates/">Các cập nhật sẽ được đăng tại đây trước tiên.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">Về đầu trang ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Một chương trình thuộc Viện RIDES, đang hướng tới đăng ký độc lập. Chưa đăng ký thành tổ chức phi lợi nhuận độc lập ở bất kỳ quốc gia nào. <a href="/vi/transparency/">Xem mục Minh bạch để biết tình hình hiện tại.</a></p>
     <p id="languages"><strong>Languages:</strong> <a href="/get-involved/">English</a> · <a href="/zh/get-involved/">中文</a> · <a href="/hi/get-involved/">हिन्दी</a> · <a href="/es/get-involved/">Español</a> · <a href="/fr/get-involved/">Français</a> · <a href="/ar/get-involved/">العربية</a> · <a href="/bn/get-involved/">বাংলা</a> · <a href="/pt/get-involved/">Português</a> · <a href="/ru/get-involved/">Русский</a> · <a href="/ur/get-involved/">اردو</a> · <a href="/id/get-involved/">Bahasa Indonesia</a> · <a href="/vi/get-involved/" aria-current="true" style="color:#fff;font-weight:700">Tiếng Việt</a></p>
@@ -200,7 +226,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.vi.176c4222.js"></script>
+<script src="/assets/site.vi.2c603283.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

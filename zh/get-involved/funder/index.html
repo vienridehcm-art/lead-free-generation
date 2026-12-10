@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="我们尚不能接受拨款：没有法律实体，也没有拨款账户。请与我们商讨未来拨款——以及它将资助什么。" />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -107,6 +107,7 @@
       <details id="can-i-fund-a-specific-item"><summary>我可以资助某个具体项目吗？</summary><p>可以。在任何资金流动之前，我们以书面形式商定用途与报告，并在收到拨款后公布拨款——捐助方、金额、用途及其产生的报告。</p></details>
       <details id="who-is-accountable"><summary>谁负责？</summary><p>在理事会任命之前，决定由创始人 Duong Van Sinh 教授作出，RIDES 托管本项目并代表本项目签署合作伙伴协议。当前状态见<a href="/zh/transparency/">透明度</a>。</p></details>
       <p>我们目前不接受捐赠。当我们能够接受时，我们会在此说明——并附上法律实体、账户与已公布的记录作为证明。</p>
+      <p>为什么我们目前还不能接受捐赠——请参阅<a href="/zh/donate/">捐赠</a>。我们的五项计划中的基金——请参阅<a href="/zh/get-involved/donor-pack/">捐助者资料包</a>。未来的转授基金——请参阅<a href="/zh/get-involved/fund/">转授基金</a>。</p>
       <h2>我们尚不知道什么</h2>
       <ul>
         <li>没有拨款账户、没有经审计的账目、没有注册——见<a href="/zh/transparency/">透明度</a>。</li>
@@ -178,6 +179,7 @@
         <li><a href="/zh/transparency/">透明度</a></li>
         <li><a href="/zh/updates/">最新动态</a></li>
         <li><a href="/zh/faq/">常见问题</a></li>
+        <li><a href="/zh/careers/">招聘</a></li>
         <li><a href="/zh/sitemap/">网站地图</a></li>
       </ul>
     </div>
@@ -213,8 +215,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation。本页面内容可注明出处后分享。</p>
     本网站的插图是为本倡议创作的原创水彩风格作品；它们是临时插图——将在首次实地考察后替换为真实照片——不描绘任何真实的儿童、地点或事件。标注为“目标”的数字是目标，不是结果。
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>订阅新闻通讯</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Chinese" />
+      <label for="nl-email">您的电子邮箱</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">订阅</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>谢谢——您的订阅申请已发送。</p>
+    <p class="form-note">我们将通过电子邮件向您发送新闻通讯。随时可以取消订阅；我们绝不会分享您的地址。在选定新闻通讯服务之前，名单由我们从收件箱中手工管理——没有固定时间表，首期发布日期也尚未确定。</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">返回顶部 ↑</a>我们目前还没有通讯。 <a href="/zh/updates/">动态将首先发布在这里。</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">返回顶部 ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>一个由 RIDES 托管的项目。尚未在任何国家注册为独立的非营利组织。 <a href="/zh/transparency/">请参阅“透明度”页面，了解当前状态。</a></p>
     <p id="languages"><strong>语言:</strong> <a href="/get-involved/funder/">English</a> · <a href="/zh/get-involved/funder/" aria-current="true" style="color:#fff;font-weight:700">中文</a> · <a href="/hi/get-involved/funder/">हिन्दी</a> · <a href="/es/get-involved/funder/">Español</a> · <a href="/fr/get-involved/funder/">Français</a> · <a href="/ar/get-involved/funder/">العربية</a> · <a href="/bn/get-involved/funder/">বাংলা</a> · <a href="/pt/get-involved/funder/">Português</a> · <a href="/ru/get-involved/funder/">Русский</a> · <a href="/ur/get-involved/funder/">اردو</a> · <a href="/id/get-involved/funder/">Bahasa Indonesia</a> · <a href="/vi/get-involved/funder/">Tiếng Việt</a></p>
@@ -223,7 +238,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.zh.66b1d362.js"></script>
+<script src="/assets/site.zh.6e583b8f.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Cada cifra de este sitio, con su fuente, su fecha y su año de referencia." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -321,6 +321,7 @@
         <li><a href="/es/transparency/">Transparencia</a></li>
         <li><a href="/es/updates/">Novedades</a></li>
         <li><a href="/es/faq/">Preguntas frecuentes</a></li>
+        <li><a href="/es/careers/">Empleo</a></li>
         <li><a href="/es/sitemap/">Mapa del sitio</a></li>
       </ul>
     </div>
@@ -356,8 +357,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. El contenido de esta página puede compartirse con atribución.</p>
     Las ilustraciones de este sitio son obras originales estilo acuarela creadas para esta iniciativa; son ilustraciones temporales, que se sustituirán por fotos reales tras la primera visita sobre el terreno, y no representan a ningún niño, lugar ni hecho real. Las cifras etiquetadas como «objetivo» son metas, no resultados.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>Suscríbete al boletín</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Spanish" />
+      <label for="nl-email">Tu correo electrónico</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">Suscribirse</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Gracias: tu solicitud de suscripción ha sido enviada.</p>
+    <p class="form-note">Te enviaremos el boletín por correo. Puedes darte de baja en cualquier momento; nunca compartimos tu dirección. Hasta que se elija un servicio de boletín, la lista se gestiona a mano desde nuestra bandeja de entrada: no hay calendario fijo ni fecha para el primer número.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Volver arriba ↑</a>Aún no tenemos boletín. <a href="/es/updates/">Las novedades se publicarán primero aquí.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">Volver arriba ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Un programa acogido por RIDES. Aún no registrado como organización independiente sin fines de lucro en ningún país. <a href="/es/transparency/">Consulta Transparencia para conocer el estado actual.</a></p>
     <p id="languages"><strong>Idiomas:</strong> <a href="/sources/">English</a> · <a href="/zh/sources/">中文</a> · <a href="/hi/sources/">हिन्दी</a> · <a href="/es/sources/" aria-current="true" style="color:#fff;font-weight:700">Español</a> · <a href="/fr/sources/">Français</a> · <a href="/ar/sources/">العربية</a> · <a href="/bn/sources/">বাংলা</a> · <a href="/pt/sources/">Português</a> · <a href="/ru/sources/">Русский</a> · <a href="/ur/sources/">اردو</a> · <a href="/id/sources/">Bahasa Indonesia</a> · <a href="/vi/sources/">Tiếng Việt</a></p>
@@ -366,7 +380,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.es.e7e2546f.js"></script>
+<script src="/assets/site.es.55f98380.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

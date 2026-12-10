@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Quem fundou a Lead-Free Generation, quem a dirige e seu estatuto jurídico — um programa acolhido pela RIDES, ainda não registrado como organização independente sem fins lucrativos." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -133,6 +133,8 @@
   <h2>O que não somos</h2>
   <p>Não somos a UNICEF nem a OMS, e não somos uma organização registrada. Não temos parceiros de país nem subsídios ainda — consulte <a href="/pt/transparency/">Transparência</a> para ver a lista completa do que fizemos e do que ainda não fizemos. Não reivindicamos qualquer afiliação, apoio ou financiamento de nenhuma outra organização, salvo se existir por escrito.</p>
 
+  <p>Veja <a href="/pt/about/team/">Pessoas</a> para a página da equipe, e <a href="/pt/about/advisory-board/">Conselho consultivo</a> para o conselho consultivo.</p>
+
   <div class="band"><figure class="reveal">
     <img src="/assets/img-04-image-755db040.webp" srcset="/assets/img-04-image-755db040-400w.webp 400w, /assets/img-04-image-755db040-800w.webp 800w, /assets/img-04-image-755db040.webp 1200w" sizes="(max-width:1180px) 100vw, 1180px" width="1200" height="514" loading="lazy" alt="Ilustração em aquarela de famílias, professores e profissionais de saúde comunitários de várias origens caminhando juntos com crianças ao longo de um caminho arborizado num parque" />
     <figcaption>Ilustração temporária — a ser substituída por uma fotografia real após a primeira visita de campo.</figcaption>
@@ -176,6 +178,7 @@
         <li><a href="/pt/transparency/">Transparência</a></li>
         <li><a href="/pt/updates/">Atualizações</a></li>
         <li><a href="/pt/faq/">FAQ</a></li>
+        <li><a href="/pt/careers/">Carreiras</a></li>
         <li><a href="/pt/sitemap/">Mapa do site</a></li>
       </ul>
     </div>
@@ -211,8 +214,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. O conteúdo desta página pode ser compartilhado com atribuição.</p>
     As ilustrações deste site são obras originais em estilo de aquarela criadas para esta iniciativa; são ilustrações temporárias — a serem substituídas por fotos reais após a primeira visita de campo — e não retratam nenhuma criança, local ou evento reais. Os números identificados como “meta” são objetivos, não resultados.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>Assine o boletim</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Portuguese" />
+      <label for="nl-email">Seu e-mail</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">Assinar</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Obrigado — sua solicitação de assinatura foi enviada.</p>
+    <p class="form-note">Enviaremos o boletim por e-mail. Cancele a assinatura quando quiser; nunca compartilhamos seu endereço. Até que um serviço de boletim seja escolhido, a lista é gerenciada manualmente a partir da nossa caixa de entrada — não há cronograma fixo nem data para a primeira edição.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Voltar ao topo ↑</a>Ainda não temos uma newsletter. <a href="/pt/updates/">As atualizações serão publicadas aqui primeiro.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">Voltar ao topo ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Um programa acolhido pela RIDES. Ainda não registrado como organização independente sem fins lucrativos em nenhum país. <a href="/pt/transparency/">Veja Transparência para ver o estado atual.</a></p>
     <p id="languages"><strong>Idiomas:</strong> <a href="/about/">English</a> · <a href="/zh/about/">中文</a> · <a href="/hi/about/">हिन्दी</a> · <a href="/es/about/">Español</a> · <a href="/fr/about/">Français</a> · <a href="/ar/about/">العربية</a> · <a href="/bn/about/">বাংলা</a> · <a href="/pt/about/" aria-current="true" style="color:#fff;font-weight:700">Português</a> · <a href="/ru/about/">Русский</a> · <a href="/ur/about/">اردو</a> · <a href="/id/about/">Bahasa Indonesia</a> · <a href="/vi/about/">Tiếng Việt</a></p>
@@ -221,7 +237,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.pt.ff05a431.js"></script>
+<script src="/assets/site.pt.0acf25fd.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

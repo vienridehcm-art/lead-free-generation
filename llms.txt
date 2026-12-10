@@ -34,7 +34,7 @@
 
 ## Current status (10 December 2026)
 
-- 0 batteries regenerated under the international standard; 0 children screened; 0 country partners; no grants received; no newsletter; no board or advisory board appointed yet.
+- 0 batteries regenerated under the international standard; 0 children screened; 0 country partners; no grants received; newsletter sign-up open (list managed by hand until a service is chosen); no board or advisory board appointed yet.
 - Child safeguarding policy version 0.1 (10 December 2026), interim, pending review by a qualified medical partner.
 - The initiative claims no affiliation, endorsement or funding from UNICEF, WHO, Pure Earth or any other organisation unless it exists in writing. It supports the goal of the Partnership for a Lead-Free Future (launched 23 September 2024 by UNICEF and USAID) to end childhood lead poisoning by 2040.
 
@@ -58,6 +58,17 @@
 - [Frequently asked questions](https://leadfreegeneration.org/faq/): is LFG part of UNICEF or WHO, is it a registered non-profit, can a child be tested now, can an organisation run the programme, how is it funded, does battery regeneration actually work.
 - [Press](https://leadfreegeneration.org/press/): press enquiries, a one-page fact sheet with sourced figures, and the founder's biography. Press coverage so far: none yet.
 - [Search](https://leadfreegeneration.org/search/): search every page and article on this site.
+- [Donate](https://leadfreegeneration.org/donate/): we cannot accept donations yet — no registered legal entity, no bank account, no charitable status.
+- [Financials](https://leadfreegeneration.org/financials/): no financials yet — no grants, no income, no expenditure, no audit.
+- [People](https://leadfreegeneration.org/about/team/): the founder, and the roles still to be appointed.
+- [Careers](https://leadfreegeneration.org/careers/): no open roles yet.
+- [Network](https://leadfreegeneration.org/network/): no members yet; who can join and how to apply.
+- [Re-granting fund](https://leadfreegeneration.org/get-involved/fund/): a future fund, modelled on the published Opportunity Fund terms; no money to re-grant yet.
+- [Advisory board](https://leadfreegeneration.org/about/advisory-board/): no advisers appointed yet.
+- [Volunteer](https://leadfreegeneration.org/get-involved/volunteer/): no volunteer programme yet.
+- [Data](https://leadfreegeneration.org/data/): the data hub we plan to build; no dataset published yet.
+- [Policies](https://leadfreegeneration.org/policy/): child safeguarding v0.1 published; four more policies not yet published.
+- [Donor pack](https://leadfreegeneration.org/get-involved/donor-pack/): five planned funds, all unfunded, all costs to be confirmed.
 - [Updates](https://leadfreegeneration.org/updates/): 39 plain-language explainers on childhood lead poisoning, plus news when there is verified news to share.
 - [Sources](https://leadfreegeneration.org/sources/): every figure on the site, with its source, date and reference year.
 - [Privacy](https://leadfreegeneration.org/privacy/): the site has no server and stores nothing; how the contact form works.
@@ -96,6 +107,30 @@ Every page on this site, in every language, plus every article:
 - https://leadfreegeneration.org/ur/about/
 - https://leadfreegeneration.org/id/about/
 - https://leadfreegeneration.org/vi/about/
+- https://leadfreegeneration.org/about/advisory-board/
+- https://leadfreegeneration.org/zh/about/advisory-board/
+- https://leadfreegeneration.org/hi/about/advisory-board/
+- https://leadfreegeneration.org/es/about/advisory-board/
+- https://leadfreegeneration.org/fr/about/advisory-board/
+- https://leadfreegeneration.org/ar/about/advisory-board/
+- https://leadfreegeneration.org/bn/about/advisory-board/
+- https://leadfreegeneration.org/pt/about/advisory-board/
+- https://leadfreegeneration.org/ru/about/advisory-board/
+- https://leadfreegeneration.org/ur/about/advisory-board/
+- https://leadfreegeneration.org/id/about/advisory-board/
+- https://leadfreegeneration.org/vi/about/advisory-board/
+- https://leadfreegeneration.org/about/team/
+- https://leadfreegeneration.org/zh/about/team/
+- https://leadfreegeneration.org/hi/about/team/
+- https://leadfreegeneration.org/es/about/team/
+- https://leadfreegeneration.org/fr/about/team/
+- https://leadfreegeneration.org/ar/about/team/
+- https://leadfreegeneration.org/bn/about/team/
+- https://leadfreegeneration.org/pt/about/team/
+- https://leadfreegeneration.org/ru/about/team/
+- https://leadfreegeneration.org/ur/about/team/
+- https://leadfreegeneration.org/id/about/team/
+- https://leadfreegeneration.org/vi/about/team/
 - https://leadfreegeneration.org/accessibility/
 - https://leadfreegeneration.org/zh/accessibility/
 - https://leadfreegeneration.org/hi/accessibility/
@@ -108,6 +143,18 @@ Every page on this site, in every language, plus every article:
 - https://leadfreegeneration.org/ur/accessibility/
 - https://leadfreegeneration.org/id/accessibility/
 - https://leadfreegeneration.org/vi/accessibility/
+- https://leadfreegeneration.org/careers/
+- https://leadfreegeneration.org/zh/careers/
+- https://leadfreegeneration.org/hi/careers/
+- https://leadfreegeneration.org/es/careers/
+- https://leadfreegeneration.org/fr/careers/
+- https://leadfreegeneration.org/ar/careers/
+- https://leadfreegeneration.org/bn/careers/
+- https://leadfreegeneration.org/pt/careers/
+- https://leadfreegeneration.org/ru/careers/
+- https://leadfreegeneration.org/ur/careers/
+- https://leadfreegeneration.org/id/careers/
+- https://leadfreegeneration.org/vi/careers/
 - https://leadfreegeneration.org/contact/
 - https://leadfreegeneration.org/zh/contact/
 - https://leadfreegeneration.org/hi/contact/
@@ -120,6 +167,30 @@ Every page on this site, in every language, plus every article:
 - https://leadfreegeneration.org/ur/contact/
 - https://leadfreegeneration.org/id/contact/
 - https://leadfreegeneration.org/vi/contact/
+- https://leadfreegeneration.org/data/
+- https://leadfreegeneration.org/zh/data/
+- https://leadfreegeneration.org/hi/data/
+- https://leadfreegeneration.org/es/data/
+- https://leadfreegeneration.org/fr/data/
+- https://leadfreegeneration.org/ar/data/
+- https://leadfreegeneration.org/bn/data/
+- https://leadfreegeneration.org/pt/data/
+- https://leadfreegeneration.org/ru/data/
+- https://leadfreegeneration.org/ur/data/
+- https://leadfreegeneration.org/id/data/
+- https://leadfreegeneration.org/vi/data/
+- https://leadfreegeneration.org/donate/
+- https://leadfreegeneration.org/zh/donate/
+- https://leadfreegeneration.org/hi/donate/
+- https://leadfreegeneration.org/es/donate/
+- https://leadfreegeneration.org/fr/donate/
+- https://leadfreegeneration.org/ar/donate/
+- https://leadfreegeneration.org/bn/donate/
+- https://leadfreegeneration.org/pt/donate/
+- https://leadfreegeneration.org/ru/donate/
+- https://leadfreegeneration.org/ur/donate/
+- https://leadfreegeneration.org/id/donate/
+- https://leadfreegeneration.org/vi/donate/
 - https://leadfreegeneration.org/evidence/
 - https://leadfreegeneration.org/zh/evidence/
 - https://leadfreegeneration.org/hi/evidence/
@@ -144,6 +215,18 @@ Every page on this site, in every language, plus every article:
 - https://leadfreegeneration.org/ur/faq/
 - https://leadfreegeneration.org/id/faq/
 - https://leadfreegeneration.org/vi/faq/
+- https://leadfreegeneration.org/financials/
+- https://leadfreegeneration.org/zh/financials/
+- https://leadfreegeneration.org/hi/financials/
+- https://leadfreegeneration.org/es/financials/
+- https://leadfreegeneration.org/fr/financials/
+- https://leadfreegeneration.org/ar/financials/
+- https://leadfreegeneration.org/bn/financials/
+- https://leadfreegeneration.org/pt/financials/
+- https://leadfreegeneration.org/ru/financials/
+- https://leadfreegeneration.org/ur/financials/
+- https://leadfreegeneration.org/id/financials/
+- https://leadfreegeneration.org/vi/financials/
 - https://leadfreegeneration.org/get-involved/
 - https://leadfreegeneration.org/zh/get-involved/
 - https://leadfreegeneration.org/hi/get-involved/
@@ -156,6 +239,30 @@ Every page on this site, in every language, plus every article:
 - https://leadfreegeneration.org/ur/get-involved/
 - https://leadfreegeneration.org/id/get-involved/
 - https://leadfreegeneration.org/vi/get-involved/
+- https://leadfreegeneration.org/get-involved/donor-pack/
+- https://leadfreegeneration.org/zh/get-involved/donor-pack/
+- https://leadfreegeneration.org/hi/get-involved/donor-pack/
+- https://leadfreegeneration.org/es/get-involved/donor-pack/
+- https://leadfreegeneration.org/fr/get-involved/donor-pack/
+- https://leadfreegeneration.org/ar/get-involved/donor-pack/
+- https://leadfreegeneration.org/bn/get-involved/donor-pack/
+- https://leadfreegeneration.org/pt/get-involved/donor-pack/
+- https://leadfreegeneration.org/ru/get-involved/donor-pack/
+- https://leadfreegeneration.org/ur/get-involved/donor-pack/
+- https://leadfreegeneration.org/id/get-involved/donor-pack/
+- https://leadfreegeneration.org/vi/get-involved/donor-pack/
+- https://leadfreegeneration.org/get-involved/fund/
+- https://leadfreegeneration.org/zh/get-involved/fund/
+- https://leadfreegeneration.org/hi/get-involved/fund/
+- https://leadfreegeneration.org/es/get-involved/fund/
+- https://leadfreegeneration.org/fr/get-involved/fund/
+- https://leadfreegeneration.org/ar/get-involved/fund/
+- https://leadfreegeneration.org/bn/get-involved/fund/
+- https://leadfreegeneration.org/pt/get-involved/fund/
+- https://leadfreegeneration.org/ru/get-involved/fund/
+- https://leadfreegeneration.org/ur/get-involved/fund/
+- https://leadfreegeneration.org/id/get-involved/fund/
+- https://leadfreegeneration.org/vi/get-involved/fund/
 - https://leadfreegeneration.org/get-involved/funder/
 - https://leadfreegeneration.org/zh/get-involved/funder/
 - https://leadfreegeneration.org/hi/get-involved/funder/
@@ -192,6 +299,42 @@ Every page on this site, in every language, plus every article:
 - https://leadfreegeneration.org/ur/get-involved/partner/
 - https://leadfreegeneration.org/id/get-involved/partner/
 - https://leadfreegeneration.org/vi/get-involved/partner/
+- https://leadfreegeneration.org/get-involved/volunteer/
+- https://leadfreegeneration.org/zh/get-involved/volunteer/
+- https://leadfreegeneration.org/hi/get-involved/volunteer/
+- https://leadfreegeneration.org/es/get-involved/volunteer/
+- https://leadfreegeneration.org/fr/get-involved/volunteer/
+- https://leadfreegeneration.org/ar/get-involved/volunteer/
+- https://leadfreegeneration.org/bn/get-involved/volunteer/
+- https://leadfreegeneration.org/pt/get-involved/volunteer/
+- https://leadfreegeneration.org/ru/get-involved/volunteer/
+- https://leadfreegeneration.org/ur/get-involved/volunteer/
+- https://leadfreegeneration.org/id/get-involved/volunteer/
+- https://leadfreegeneration.org/vi/get-involved/volunteer/
+- https://leadfreegeneration.org/network/
+- https://leadfreegeneration.org/zh/network/
+- https://leadfreegeneration.org/hi/network/
+- https://leadfreegeneration.org/es/network/
+- https://leadfreegeneration.org/fr/network/
+- https://leadfreegeneration.org/ar/network/
+- https://leadfreegeneration.org/bn/network/
+- https://leadfreegeneration.org/pt/network/
+- https://leadfreegeneration.org/ru/network/
+- https://leadfreegeneration.org/ur/network/
+- https://leadfreegeneration.org/id/network/
+- https://leadfreegeneration.org/vi/network/
+- https://leadfreegeneration.org/policy/
+- https://leadfreegeneration.org/zh/policy/
+- https://leadfreegeneration.org/hi/policy/
+- https://leadfreegeneration.org/es/policy/
+- https://leadfreegeneration.org/fr/policy/
+- https://leadfreegeneration.org/ar/policy/
+- https://leadfreegeneration.org/bn/policy/
+- https://leadfreegeneration.org/pt/policy/
+- https://leadfreegeneration.org/ru/policy/
+- https://leadfreegeneration.org/ur/policy/
+- https://leadfreegeneration.org/id/policy/
+- https://leadfreegeneration.org/vi/policy/
 - https://leadfreegeneration.org/press/
 - https://leadfreegeneration.org/zh/press/
 - https://leadfreegeneration.org/hi/press/

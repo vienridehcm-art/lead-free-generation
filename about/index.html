@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Who founded Lead-Free Generation, who runs it, and its legal status — a programme hosted by RIDES, not yet registered as an independent nonprofit." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "url": "https://leadfreegeneration.org/about/", "name": "About us | Lead-Free Generation", "description": "Who founded Lead-Free Generation, who runs it, and its legal status — a programme hosted by RIDES, not yet registered as an independent nonprofit.", "mainEntity": {"@id": "https://leadfreegeneration.org/#organization"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://leadfreegeneration.org/"}, {"@type": "ListItem", "position": 2, "name": "About us"}]}</script></head>
@@ -134,6 +134,8 @@
   <h2>What we are not</h2>
   <p>We are not UNICEF or WHO, and we are not a registered organisation. We have no country partners and no grants yet — see <a href="/transparency/">Transparency</a> for the full list of what we have and have not done. We claim no affiliation, endorsement or funding from any other organisation unless it exists in writing.</p>
 
+  <p>See <a href="/about/team/">People</a> for the team page, and <a href="/about/advisory-board/">Advisory board</a> for the advisory board.</p>
+
   <div class="band"><figure class="reveal">
     <img src="/assets/img-04-image-755db040.webp" srcset="/assets/img-04-image-755db040-400w.webp 400w, /assets/img-04-image-755db040-800w.webp 800w, /assets/img-04-image-755db040.webp 1200w" sizes="(max-width:1180px) 100vw, 1180px" width="1200" height="514" loading="lazy" alt="Watercolour illustration of families, teachers and community health workers from many backgrounds walking together with children along a tree-lined park path" />
     <figcaption>Temporary illustration — to be replaced with a real photo after the first field visit.</figcaption>
@@ -177,6 +179,7 @@
         <li><a href="/transparency/">Transparency</a></li>
         <li><a href="/updates/">Updates</a></li>
         <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/careers/">Careers</a></li>
         <li><a href="/sitemap/">Sitemap</a></li>
       </ul>
     </div>
@@ -212,8 +215,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. Content on this page may be shared with attribution.</p>
     Illustrations on this site are original watercolour-style artwork created for this initiative; they are temporary illustrations — to be replaced with real photos after the first field visit — and depict no real child, site or event. Figures labelled “target” are goals, not results.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>Sign up for the newsletter</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="English" />
+      <label for="nl-email">Your email</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Thank you — your subscription request has been sent.</p>
+    <p class="form-note">We will email you the newsletter. Unsubscribe anytime; we never share your address. Until a newsletter service is chosen, the list is managed by hand from our inbox — there is no fixed schedule and no first issue date yet.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Back to top ↑</a>We do not yet have a newsletter. <a href="/updates/">Updates will be posted here first.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">Back to top ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>A programme hosted by RIDES. Not yet registered as an independent nonprofit organisation in any country. <a href="/transparency/">See Transparency for the current status.</a></p>
     <p id="languages"><strong>Languages:</strong> <a href="/about/" aria-current="true" style="color:#fff;font-weight:700">English</a> · <a href="/zh/about/">中文</a> · <a href="/hi/about/">हिन्दी</a> · <a href="/es/about/">Español</a> · <a href="/fr/about/">Français</a> · <a href="/ar/about/">العربية</a> · <a href="/bn/about/">বাংলা</a> · <a href="/pt/about/">Português</a> · <a href="/ru/about/">Русский</a> · <a href="/ur/about/">اردو</a> · <a href="/id/about/">Bahasa Indonesia</a> · <a href="/vi/about/">Tiếng Việt</a></p>
@@ -222,7 +238,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.c6a2a567.js"></script>
+<script src="/assets/site.8aea20c6.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

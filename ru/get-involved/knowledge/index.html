@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Токсикология, аккумуляторная техника, педиатрия, политика: поделитесь своими знаниями или присоединитесь к международной консультативной группе." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -99,7 +99,7 @@
       </ul>
       <h2>Чего мы пока не знаем</h2>
       <ul>
-        <li>Консультативный совет пока не назначен — см. <a href="/ru/transparency/">«Прозрачность»</a>.</li>
+        <li>Консультативный совет пока не назначен — см. <a href="/ru/transparency/">«Прозрачность»</a>. См. <a href="/ru/about/advisory-board/">Консультативный совет</a>.</li>
         <li>Оплачиваемых должностей пока не объявлено.</li>
         <li>Процесс рецензирования присланных наборов данных пока не опубликован — условия согласовываются с каждым автором.</li>
       </ul>
@@ -168,6 +168,7 @@
         <li><a href="/ru/transparency/">Прозрачность</a></li>
         <li><a href="/ru/updates/">Обновления</a></li>
         <li><a href="/ru/faq/">FAQ</a></li>
+        <li><a href="/ru/careers/">Карьера</a></li>
         <li><a href="/ru/sitemap/">Карта сайта</a></li>
       </ul>
     </div>
@@ -203,8 +204,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. Материалами этой страницы можно делиться с указанием авторства.</p>
     Иллюстрации на этом сайте — оригинальные акварельные работы, созданные для этой инициативы; это временные иллюстрации, которые будут заменены настоящими фотографиями после первого выезда на место, и на них нет настоящих детей, мест или событий. Показатели, помеченные как «цель», — это цели, а не результаты.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>Подписаться на рассылку</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Russian" />
+      <label for="nl-email">Ваш email</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">Подписаться</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Спасибо — ваша заявка на подписку отправлена.</p>
+    <p class="form-note">Мы будем присылать вам рассылку по электронной почте. Отписаться можно в любой момент; мы никогда не передаём ваш адрес. Пока не выбран сервис рассылки, список ведётся вручную из нашего почтового ящика — фиксированного расписания нет, и дата первого выпуска тоже пока не установлена.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Наверх ↑</a>Рассылка у нас пока отсутствует. <a href="/ru/updates/">Обновления будут сначала публиковаться здесь.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">Наверх ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Программа, размещённая на базе RIDES. Пока не зарегистрирована как независимая некоммерческая организация ни в одной стране. <a href="/ru/transparency/">Актуальный статус см. на странице «Прозрачность».</a></p>
     <p id="languages"><strong>Языки:</strong> <a href="/get-involved/knowledge/">English</a> · <a href="/zh/get-involved/knowledge/">中文</a> · <a href="/hi/get-involved/knowledge/">हिन्दी</a> · <a href="/es/get-involved/knowledge/">Español</a> · <a href="/fr/get-involved/knowledge/">Français</a> · <a href="/ar/get-involved/knowledge/">العربية</a> · <a href="/bn/get-involved/knowledge/">বাংলা</a> · <a href="/pt/get-involved/knowledge/">Português</a> · <a href="/ru/get-involved/knowledge/" aria-current="true" style="color:#fff;font-weight:700">Русский</a> · <a href="/ur/get-involved/knowledge/">اردو</a> · <a href="/id/get-involved/knowledge/">Bahasa Indonesia</a> · <a href="/vi/get-involved/knowledge/">Tiếng Việt</a></p>
@@ -213,7 +227,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.ru.e9307c73.js"></script>
+<script src="/assets/site.ru.6fc18953.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

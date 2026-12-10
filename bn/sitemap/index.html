@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="এই সাইটের প্রতিটি পাতা, এক জায়গায়।" />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -86,6 +86,8 @@
       <li><a href="/bn/">হোম</a></li>
       <li><a href="/bn/search/">অনুসন্ধান</a></li>
       <li><a href="/bn/about/">আমাদের সম্পর্কে</a></li>
+      <li><a href="/bn/about/team/">মানুষ</a></li>
+      <li><a href="/bn/about/advisory-board/">উপদেষ্টা বোর্ড</a></li>
     </ul>
     <h2>আমরা যা করি</h2>
     <ul>
@@ -98,14 +100,18 @@
     <ul>
       <li><a href="/bn/evidence/">প্রমাণ</a></li>
       <li><a href="/bn/sources/">উৎস</a></li>
+      <li><a href="/bn/data/">ডেটা</a></li>
     </ul>
     <h2>আমরা যেখানে কাজ করি</h2>
     <ul>
       <li><a href="/bn/where-we-work/">আমরা যেখানে কাজ করি</a></li>
+      <li><a href="/bn/network/">নেটওয়ার্ক</a></li>
     </ul>
     <h2>স্বচ্ছতা</h2>
     <ul>
       <li><a href="/bn/transparency/">স্বচ্ছতা</a></li>
+      <li><a href="/bn/financials/">আর্থিক তথ্য</a></li>
+      <li><a href="/bn/policy/">নীতিমালা</a></li>
       <li><a href="/bn/safeguarding/">শিশু সুরক্ষা</a></li>
     </ul>
     <h2>যুক্ত হোন</h2>
@@ -114,6 +120,11 @@
       <li><a href="/bn/get-involved/partner/">দেশীয় অংশীদার হোন</a></li>
       <li><a href="/bn/get-involved/funder/">তহবিলদাতাদের জন্য</a></li>
       <li><a href="/bn/get-involved/knowledge/">জ্ঞান ভাগ করুন</a></li>
+      <li><a href="/bn/get-involved/fund/">পুনঃঅনুদান তহবিল</a></li>
+      <li><a href="/bn/get-involved/volunteer/">স্বেচ্ছাসেবা</a></li>
+      <li><a href="/bn/get-involved/donor-pack/">দাতা প্যাক</a></li>
+      <li><a href="/bn/careers/">ক্যারিয়ার</a></li>
+      <li><a href="/bn/donate/">দান করুন</a></li>
     </ul>
     <h2>যোগাযোগ</h2>
     <ul>
@@ -203,6 +214,7 @@
         <li><a href="/bn/transparency/">স্বচ্ছতা</a></li>
         <li><a href="/bn/updates/">আপডেট</a></li>
         <li><a href="/bn/faq/">প্রায়শই জিজ্ঞাসিত প্রশ্ন</a></li>
+        <li><a href="/bn/careers/">ক্যারিয়ার</a></li>
         <li><a href="/bn/sitemap/">সাইটম্যাপ</a></li>
       </ul>
     </div>
@@ -238,8 +250,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation। এই পাতার বিষয়বস্তু কৃতিত্বসহ ভাগ করা যেতে পারে।</p>
     এই সাইটের চিত্রগুলো এই উদ্যোগের জন্য তৈরি মৌলিক জলরঙ-ধাঁচের শিল্পকর্ম; এগুলো অস্থায়ী চিত্র — প্রথম মাঠ পরিদর্শনের পর আসল ছবি দিয়ে প্রতিস্থাপন করা হবে — এবং এতে কোনো বাস্তব শিশু, স্থান বা ঘটনা চিত্রিত হয়নি। “লক্ষ্য” হিসেবে চিহ্নিত পরিসংখ্যানগুলো লক্ষ্য, ফলাফল নয়।
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>নিউজলেটারের জন্য সাইন আপ করুন</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Bengali" />
+      <label for="nl-email">আপনার ইমেইল</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">সাবস্ক্রাইব করুন</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>ধন্যবাদ — আপনার সাবস্ক্রিপশনের অনুরোধ পাঠানো হয়েছে।</p>
+    <p class="form-note">আমরা আপনাকে ইমেইলে নিউজলেটার পাঠাব। যেকোনো সময় আনসাবস্ক্রাইব করুন; আমরা আপনার ঠিকানা কখনও শেয়ার করি না। নিউজলেটার পরিষেবা নির্বাচিত না হওয়া পর্যন্ত, তালিকাটি আমাদের ইনবক্স থেকে হাতে পরিচালনা করা হয় — কোনো নির্দিষ্ট সময়সূচি নেই এবং প্রথম সংখ্যার কোনো তারিখ এখনও নেই।</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">উপরে ফিরে যান ↑</a>আমাদের এখনও কোনো নিউজলেটার নেই। <a href="/bn/updates/">আপডেটগুলো প্রথমে এখানেই পোস্ট করা হবে।</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">উপরে ফিরে যান ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>RIDES-এর আতিথ্যে চলা একটি কর্মসূচি। এখনও কোনো দেশে স্বাধীন অলাভজনক সংস্থা হিসেবে নিবন্ধিত নয়। <a href="/bn/transparency/">বর্তমান অবস্থা জানতে Transparency দেখুন।</a></p>
     <p id="languages"><strong>ভাষা:</strong> <a href="/sitemap/">English</a> · <a href="/zh/sitemap/">中文</a> · <a href="/hi/sitemap/">हिन्दी</a> · <a href="/es/sitemap/">Español</a> · <a href="/fr/sitemap/">Français</a> · <a href="/ar/sitemap/">العربية</a> · <a href="/bn/sitemap/" aria-current="true" style="color:#fff;font-weight:700">বাংলা</a> · <a href="/pt/sitemap/">Português</a> · <a href="/ru/sitemap/">Русский</a> · <a href="/ur/sitemap/">اردو</a> · <a href="/id/sitemap/">Bahasa Indonesia</a> · <a href="/vi/sitemap/">Tiếng Việt</a></p>
@@ -248,7 +273,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.bn.adeba8f4.js"></script>
+<script src="/assets/site.bn.c6a05e42.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

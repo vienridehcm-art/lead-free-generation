@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Три честных способа помочь, пока мы не можем получать гранты: стать партнёром, обсудить будущий грант или поделиться знаниями — а также поделиться этой страницей." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -111,6 +111,17 @@
     <p>Для международной консультативной группы: токсикология, аккумуляторная техника, педиатрия, политика. Оплачиваемых должностей пока не объявлено — см. <a href="/ru/get-involved/knowledge/">«Поделиться знаниями»</a>.</p>
     <p>Срок рассмотрения: будет подтверждён после получения первых заявок.</p>
 
+    <h2>Другие способы участвовать</h2>
+    <ul>
+      <li><a href="/ru/get-involved/volunteer/">Волонтёрство</a> — программы волонтёрства пока нет; что она будет включать и какую проверку потребует.</li>
+      <li><a href="/ru/get-involved/fund/">Фонд регрантинга</a> — будущий фонд, построенный по опубликованным условиям Opportunity Fund; денег для регрантинга пока нет.</li>
+      <li><a href="/ru/get-involved/donor-pack/">Пакет для доноров</a> — пять запланированных фондов, все без финансирования, все расходы подлежат уточнению.</li>
+      <li><a href="/ru/network/">Сеть</a> — участников пока нет; кто может присоединиться и как подать заявку.</li>
+      <li><a href="/ru/careers/">Карьера</a> — открытых вакансий пока нет; какие должности мы предполагаем.</li>
+      <li><a href="/ru/policy/">Политики</a> — одна политика опубликована, четыре ещё предстоит написать.</li>
+      <li><a href="/ru/data/">Данные</a> — хаб данных, который мы планируем построить; ни один набор данных пока не опубликован.</li>
+    </ul>
+
     <div class="share-box reveal">
       <h2 style="margin:0 0 8px">Поделиться этой страницей</h2>
       <p>Вы также можете помочь, поделившись этим сайтом с тем, кому он должен быть виден, — учреждением здравоохранения, переработчиком, грантодателем, учителем.</p>
@@ -120,6 +131,7 @@
     <h2>Чего мы пока не знаем</h2>
     <ul>
       <li>Оплачиваемых должностей пока не объявлено.</li>
+      <li>Программы волонтёрства пока нет — см. <a href="/ru/get-involved/volunteer/">Волонтёрство</a>.</li>
       <li>Направления политики пока не опубликованы — правительства и лица, принимающие решения, по-прежнему могут написать нам через <a href="/ru/contact/?as=policy">контактную форму</a> (выберите «Международная организация — политика / партнёрство»).</li>
       <li>Срок рассмотрения: будет подтверждён после получения первых заявок.</li>
     </ul>
@@ -155,6 +167,7 @@
         <li><a href="/ru/transparency/">Прозрачность</a></li>
         <li><a href="/ru/updates/">Обновления</a></li>
         <li><a href="/ru/faq/">FAQ</a></li>
+        <li><a href="/ru/careers/">Карьера</a></li>
         <li><a href="/ru/sitemap/">Карта сайта</a></li>
       </ul>
     </div>
@@ -190,8 +203,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. Материалами этой страницы можно делиться с указанием авторства.</p>
     Иллюстрации на этом сайте — оригинальные акварельные работы, созданные для этой инициативы; это временные иллюстрации, которые будут заменены настоящими фотографиями после первого выезда на место, и на них нет настоящих детей, мест или событий. Показатели, помеченные как «цель», — это цели, а не результаты.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>Подписаться на рассылку</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="Russian" />
+      <label for="nl-email">Ваш email</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">Подписаться</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Спасибо — ваша заявка на подписку отправлена.</p>
+    <p class="form-note">Мы будем присылать вам рассылку по электронной почте. Отписаться можно в любой момент; мы никогда не передаём ваш адрес. Пока не выбран сервис рассылки, список ведётся вручную из нашего почтового ящика — фиксированного расписания нет, и дата первого выпуска тоже пока не установлена.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Наверх ↑</a>Рассылка у нас пока отсутствует. <a href="/ru/updates/">Обновления будут сначала публиковаться здесь.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">Наверх ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Программа, размещённая на базе RIDES. Пока не зарегистрирована как независимая некоммерческая организация ни в одной стране. <a href="/ru/transparency/">Актуальный статус см. на странице «Прозрачность».</a></p>
     <p id="languages"><strong>Языки:</strong> <a href="/get-involved/">English</a> · <a href="/zh/get-involved/">中文</a> · <a href="/hi/get-involved/">हिन्दी</a> · <a href="/es/get-involved/">Español</a> · <a href="/fr/get-involved/">Français</a> · <a href="/ar/get-involved/">العربية</a> · <a href="/bn/get-involved/">বাংলা</a> · <a href="/pt/get-involved/">Português</a> · <a href="/ru/get-involved/" aria-current="true" style="color:#fff;font-weight:700">Русский</a> · <a href="/ur/get-involved/">اردو</a> · <a href="/id/get-involved/">Bahasa Indonesia</a> · <a href="/vi/get-involved/">Tiếng Việt</a></p>
@@ -200,7 +226,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.ru.e9307c73.js"></script>
+<script src="/assets/site.ru.6fc18953.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

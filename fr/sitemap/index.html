@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Toutes les pages de ce site, en un seul endroit." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
+<link rel="stylesheet" href="/assets/site.3797b816.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -86,6 +86,8 @@
       <li><a href="/fr/">Accueil</a></li>
       <li><a href="/fr/search/">Rechercher</a></li>
       <li><a href="/fr/about/">À propos de nous</a></li>
+      <li><a href="/fr/about/team/">Personnes</a></li>
+      <li><a href="/fr/about/advisory-board/">Conseil consultatif</a></li>
     </ul>
     <h2>Ce que nous faisons</h2>
     <ul>
@@ -98,14 +100,18 @@
     <ul>
       <li><a href="/fr/evidence/">Preuves</a></li>
       <li><a href="/fr/sources/">Sources</a></li>
+      <li><a href="/fr/data/">Données</a></li>
     </ul>
     <h2>Où nous travaillons</h2>
     <ul>
       <li><a href="/fr/where-we-work/">Où nous travaillons</a></li>
+      <li><a href="/fr/network/">Réseau</a></li>
     </ul>
     <h2>Transparence</h2>
     <ul>
       <li><a href="/fr/transparency/">Transparence</a></li>
+      <li><a href="/fr/financials/">Finances</a></li>
+      <li><a href="/fr/policy/">Politiques</a></li>
       <li><a href="/fr/safeguarding/">Protection de l'enfance</a></li>
     </ul>
     <h2>Participer</h2>
@@ -114,6 +120,11 @@
       <li><a href="/fr/get-involved/partner/">Devenir partenaire national</a></li>
       <li><a href="/fr/get-involved/funder/">Pour les financeurs</a></li>
       <li><a href="/fr/get-involved/knowledge/">Partager ses connaissances</a></li>
+      <li><a href="/fr/get-involved/fund/">Fonds de redistribution</a></li>
+      <li><a href="/fr/get-involved/volunteer/">Bénévolat</a></li>
+      <li><a href="/fr/get-involved/donor-pack/">Dossier donateur</a></li>
+      <li><a href="/fr/careers/">Carrières</a></li>
+      <li><a href="/fr/donate/">Faire un don</a></li>
     </ul>
     <h2>Contact</h2>
     <ul>
@@ -203,6 +214,7 @@
         <li><a href="/fr/transparency/">Transparence</a></li>
         <li><a href="/fr/updates/">Actualités</a></li>
         <li><a href="/fr/faq/">FAQ</a></li>
+        <li><a href="/fr/careers/">Carrières</a></li>
         <li><a href="/fr/sitemap/">Plan du site</a></li>
       </ul>
     </div>
@@ -238,8 +250,21 @@
     <p style="margin:0 0 8px">© 2026 Lead-Free Generation. Le contenu de cette page peut être partagé avec attribution.</p>
     Les illustrations de ce site sont des œuvres originales de style aquarelle créées pour cette initiative ; ce sont des illustrations temporaires — à remplacer par de vraies photos après la première visite de terrain — et elles ne représentent aucun vrai enfant, lieu ou événement. Les chiffres étiquetés « objectif » sont des buts, pas des résultats.
   </div>
+  <div class="foot-newsletter" id="newsletter">
+    <p><strong>S&#x27;inscrire à la lettre d&#x27;information</strong></p>
+    <form id="newsletter-form" action="/api/contact" method="POST">
+      <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="intent" value="newsletter" />
+      <input type="hidden" name="Preferred language" value="French" />
+      <label for="nl-email">Votre e-mail</label>
+      <input id="nl-email" name="email" type="email" required autocomplete="email" />
+      <button type="submit">S&#x27;inscrire</button>
+    </form>
+    <p class="form-note" id="newsletter-sent" hidden>Merci — votre demande d&#x27;inscription a été envoyée.</p>
+    <p class="form-note">Nous vous enverrons la lettre d&#x27;information par e-mail. Désinscription à tout moment ; nous ne partageons jamais votre adresse. Tant qu&#x27;aucun service de lettre d&#x27;information n&#x27;est choisi, la liste est gérée à la main depuis notre boîte de réception — il n&#x27;y a pas de calendrier fixe ni de date pour le premier numéro.</p>
+  </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Retour en haut ↑</a>Nous n&#x27;avons pas encore de lettre d&#x27;information. <a href="/fr/updates/">Les actualités seront publiées ici en premier.</a> · <a href="/feed.xml">RSS</a></p>
+    <p><a class="to-top" href="#main">Retour en haut ↑</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Un programme hébergé par RIDES. Pas encore enregistré comme organisation indépendante à but non lucratif dans quelque pays que ce soit. <a href="/fr/transparency/">Voir Transparence pour le statut actuel.</a></p>
     <p id="languages"><strong>Langues:</strong> <a href="/sitemap/">English</a> · <a href="/zh/sitemap/">中文</a> · <a href="/hi/sitemap/">हिन्दी</a> · <a href="/es/sitemap/">Español</a> · <a href="/fr/sitemap/" aria-current="true" style="color:#fff;font-weight:700">Français</a> · <a href="/ar/sitemap/">العربية</a> · <a href="/bn/sitemap/">বাংলা</a> · <a href="/pt/sitemap/">Português</a> · <a href="/ru/sitemap/">Русский</a> · <a href="/ur/sitemap/">اردو</a> · <a href="/id/sitemap/">Bahasa Indonesia</a> · <a href="/vi/sitemap/">Tiếng Việt</a></p>
@@ -248,7 +273,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.fr.46e88abf.js"></script>
+<script src="/assets/site.fr.09c4849b.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>
