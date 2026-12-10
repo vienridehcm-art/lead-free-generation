@@ -159,6 +159,97 @@
     });
   }
 
+  /* ---------- site search (/search/?q=) ---------- */
+  /* The index URL comes from window.LFG_SEARCH_INDEX, set by the page
+     template (assets/search-index.<lang>.json). Search is client-side
+     only: with JS off the search page explains that and links to the
+     sitemap instead. */
+  var SEARCH_STRINGS = {
+    noResults: "Không tìm thấy kết quả. Thử một từ khác, hoặc xem sơ đồ trang.",
+    resultsFor: "kết quả cho",
+    resultFor: "kết quả cho"
+  };
+  var searchResults = document.getElementById("search-results"),
+      searchStatus = document.getElementById("search-status"),
+      searchInput = document.getElementById("search-page-q");
+  function searchSnippet(entry, q) {
+    var hay = (entry.lede || "") + " " + (entry.text || "");
+    var i = hay.toLowerCase().indexOf(q.toLowerCase());
+    if (i < 0) return entry.lede || "";
+    var start = Math.max(0, i - 60);
+    return (start > 0 ? "… " : "") + hay.slice(start, start + 200) +
+           (start + 200 < hay.length ? " …" : "");
+  }
+  function runSearch(q) {
+    if (!searchResults || !window.LFG_SEARCH_INDEX) return;
+    if (searchInput) searchInput.value = q;
+    if (!q) return;
+    fetch(window.LFG_SEARCH_INDEX).then(function (res) { return res.json(); }).then(function (entries) {
+      var words = q.toLowerCase().split(/\s+/).filter(Boolean);
+      var hits = entries.filter(function (e) {
+        var hay = ((e.title || "") + " " + (e.lede || "") + " " + (e.text || "")).toLowerCase();
+        return words.every(function (w) { return hay.indexOf(w) >= 0; });
+      });
+      var n = hits.length;
+      if (searchStatus) {
+        searchStatus.textContent = n === 0 ? SEARCH_STRINGS.noResults
+          : n + " " + (n === 1 ? SEARCH_STRINGS.resultFor : SEARCH_STRINGS.resultsFor) +
+            " \u201c" + q + "\u201d.";
+      }
+      searchResults.innerHTML = "";
+      if (!n) return;
+      var ul = document.createElement("ul");
+      ul.className = "search-list";
+      hits.forEach(function (e) {
+        var li = document.createElement("li");
+        var a = document.createElement("a");
+        a.href = e.url; a.textContent = e.title;
+        var p = document.createElement("p");
+        p.className = "search-snippet"; p.textContent = searchSnippet(e, q);
+        li.appendChild(a); li.appendChild(p); ul.appendChild(li);
+      });
+      searchResults.appendChild(ul);
+    }).catch(function () {
+      if (searchStatus) searchStatus.textContent = SEARCH_STRINGS.noResults;
+    });
+  }
+  if (searchResults) {
+    var q0 = "";
+    try { q0 = new URLSearchParams(window.location.search).get("q") || ""; } catch (e) {}
+    runSearch(q0.trim());
+  }
+
+  /* ---------- updates library filters (/updates/) ---------- */
+  /* Buttons carry data-filter-topic (all/invitations/solving/other);
+     the month <select> and every <li> carry data-month. Filtering is
+     client-side; with JS off the full list simply shows. */
+  var filters = document.getElementById("updates-filters");
+  if (filters) {
+    var updatesList = document.getElementById("updates-list");
+    var monthSel = document.getElementById("updates-month");
+    var topic = "all", month = "all";
+    function applyFilters() {
+      if (!updatesList) return;
+      updatesList.querySelectorAll("li[data-topic]").forEach(function (li) {
+        var okTopic = topic === "all" || li.getAttribute("data-topic") === topic;
+        var okMonth = month === "all" || li.getAttribute("data-month") === month;
+        li.hidden = !(okTopic && okMonth);
+      });
+    }
+    filters.querySelectorAll("[data-filter-topic]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        topic = btn.getAttribute("data-filter-topic");
+        filters.querySelectorAll("[data-filter-topic]").forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        applyFilters();
+      });
+    });
+    if (monthSel) monthSel.addEventListener("change", function () { month = monthSel.value; applyFilters(); });
+  }
+
   /* ---------- reveal on scroll (visible by default; JS only animates) ---------- */
   function revealAll() {
     document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });

@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Мы пока не можем получать гранты: нет юридического лица, нет счёта для грантов. Поговорите с нами о будущем гранте — и о том, что он профинансирует." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.c5bdbe5c.css" />
+<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -65,6 +65,7 @@
     </a>
     <nav class="links" id="site-nav" aria-label="Основная">
       <a href="/ru/about/">О нас</a><div class="has-sub"><a href="/ru/what-we-do/">Что мы делаем</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-what-we-do" aria-label="Подменю «Что мы делаем»">▾</button><div class="submenu" id="sub-what-we-do"><a href="/ru/what-we-do/regeneration-network/">Сеть восстановления</a><a href="/ru/what-we-do/testing-child-health/">Тестирование и здоровье детей</a><a href="/ru/what-we-do/country-partnerships/">Партнёрство со странами</a></div></div><a href="/ru/evidence/">Данные</a><a href="/ru/where-we-work/">Где мы работаем</a><a href="/ru/transparency/">Прозрачность</a><div class="has-sub"><a href="/ru/get-involved/" aria-current="true">Присоединиться</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-get-involved" aria-label="Подменю «Присоединиться»">▾</button><div class="submenu" id="sub-get-involved"><a href="/ru/get-involved/partner/">Партнёр</a><a href="/ru/get-involved/funder/" aria-current="page">Грантодатель</a><a href="/ru/get-involved/knowledge/">Знания</a></div></div><a href="/ru/contact/">Контакты</a>
+      <form class="header-search" role="search" action="/ru/search/" method="get"><input type="search" name="q" placeholder="Поиск по страницам и статьям" aria-label="Поиск по сайту" /><button type="submit">Поиск</button></form>
       <a class="cta" href="/ru/get-involved/"><span class="cta-full">Присоединиться</span><span class="cta-short">Поддержать</span></a>
     </nav>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню">
@@ -72,6 +73,7 @@
     </button>
   </div>
   <div class="mobile-menu" id="mobile-menu">
+    <form class="header-search" role="search" action="/ru/search/" method="get"><input type="search" name="q" placeholder="Поиск по страницам и статьям" aria-label="Поиск по сайту" /><button type="submit">Поиск</button></form>
     <a href="/ru/about/">О нас</a><div class="mm-row"><a href="/ru/what-we-do/">Что мы делаем</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-what-we-do" aria-label="Подменю «Что мы делаем»"><span class="chev">▾</span></button></div><div class="mm-submenu" id="mm-sub-what-we-do"><a href="/ru/what-we-do/regeneration-network/">Сеть восстановления</a><a href="/ru/what-we-do/testing-child-health/">Тестирование и здоровье детей</a><a href="/ru/what-we-do/country-partnerships/">Партнёрство со странами</a></div><a href="/ru/evidence/">Данные</a><a href="/ru/where-we-work/">Где мы работаем</a><a href="/ru/transparency/">Прозрачность</a><div class="mm-row"><a href="/ru/get-involved/" aria-current="true">Присоединиться</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-get-involved" aria-label="Подменю «Присоединиться»"><span class="chev">▾</span></button></div><div class="mm-submenu" id="mm-sub-get-involved"><a href="/ru/get-involved/partner/">Партнёр</a><a href="/ru/get-involved/funder/" aria-current="page">Грантодатель</a><a href="/ru/get-involved/knowledge/">Знания</a></div><a href="/ru/contact/">Контакты</a>
   </div>
 </header>
@@ -98,9 +100,12 @@
       <p>Позиции с ценами и первые опубликованные гранты появятся здесь, когда появятся юридическое лицо и счёт для грантов.</p>
       <p><b>Дефицит финансирования: будет подтверждён.</b> Мы не публикуем цифры, пока они не станут реальными.</p>
       <h2>Вопросы, которые задают грантодатели</h2>
-      <details><summary>Вы зарегистрированная некоммерческая организация?</summary><p>Нет — пока ни в одной стране. Мы готовим регистрацию; актуальный статус см. на странице <a href="/ru/transparency/">«Прозрачность»</a>.</p></details>
-      <details><summary>Есть ли у вас благотворительный статус для целей налогообложения?</summary><p>Нет — у нас нет зарегистрированного юридического лица и нет благотворительного статуса нигде, поэтому мы не заявляем о налоговом режиме ни для какого платежа.</p></details>
-      <details><summary>Может ли грантодатель уже сейчас выделить более $20,000?</summary><p>Мы пока не принимаем пожертвования или гранты никакого размера. Что мы можем сейчас — это обсудить будущий грант и письменно согласовать его цель и отчётность, а затем опубликовать его здесь после получения.</p></details>
+      <details id="can-i-donate-now"><summary>Могу ли я пожертвовать сейчас?</summary><p>Нет. Мы пока не принимаем пожертвования или гранты никакого размера: у нас нет зарегистрированного юридического лица и нет счёта для грантов. Что мы можем сейчас — это обсудить будущий грант и письменно согласовать его цель и отчётность.</p></details>
+      <details id="is-a-donation-tax-deductible"><summary>Подлежит ли пожертвование налоговому вычету?</summary><p>Нет. У нас нет благотворительного статуса нигде, поэтому мы не заявляем о налоговом режиме ни для какого платежа.</p></details>
+      <details id="where-would-money-go"><summary>Куда пойдут деньги?</summary><p>Будущий грант мог бы профинансировать один раунд обследования, одну лабораторную проверку или одну сертифицированную мастерскую. Мы не публикуем ни цен, ни сумм, пока они не станут реальными.</p></details>
+      <details id="when-can-you-receive-money"><summary>Когда вы сможете принимать деньги?</summary><p>После того как будут выполнены регистрация, открытие счёта для грантов и аудит. Позиции с ценами и первые опубликованные гранты появятся здесь, когда появятся юридическое лицо и счёт для грантов.</p></details>
+      <details id="can-i-fund-a-specific-item"><summary>Могу ли я профинансировать конкретную позицию?</summary><p>Да. Мы письменно согласовываем цель и отчётность до того, как деньги начнут движение, и публикуем грант — донор, сумма, цель и отчёт, который он дал, — после его получения.</p></details>
+      <details id="who-is-accountable"><summary>Кто несёт ответственность?</summary><p>Пока правление не назначено, решения принимает основатель, Prof. Duong Van Sinh, а RIDES размещает программу и подписывает соглашения о партнёрстве от её имени. См. <a href="/ru/transparency/">«Прозрачность»</a> — актуальный статус.</p></details>
       <p>Мы пока не принимаем пожертвования. Когда сможем, мы скажем об этом здесь — с указанием юридического лица, счёта и опубликованной записи, которая это подтверждает.</p>
       <h2>Чего мы пока не знаем</h2>
       <ul>
@@ -191,6 +196,7 @@
       <ul>
         <li><a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a></li>
         <li><a href="https://leadfreegeneration.org">leadfreegeneration.org</a> · <a href="https://leadfreegeneration.com">leadfreegeneration.com</a></li>
+        <li><a href="/ru/press/">Пресса</a></li>
         <li>Почтовый адрес: пока нет.</li>
         <li>Телефон: пока нет.</li>
       </ul>
@@ -208,7 +214,7 @@
     Иллюстрации на этом сайте — оригинальные акварельные работы, созданные для этой инициативы; это временные иллюстрации, которые будут заменены настоящими фотографиями после первого выезда на место, и на них нет настоящих детей, мест или событий. Показатели, помеченные как «цель», — это цели, а не результаты.
   </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Наверх ↑</a>Рассылка у нас пока отсутствует. <a href="/ru/updates/">Обновления будут сначала публиковаться здесь.</a></p>
+    <p><a class="to-top" href="#main">Наверх ↑</a>Рассылка у нас пока отсутствует. <a href="/ru/updates/">Обновления будут сначала публиковаться здесь.</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Программа, размещённая на базе RIDES. Пока не зарегистрирована как независимая некоммерческая организация ни в одной стране. <a href="/ru/transparency/">Актуальный статус см. на странице «Прозрачность».</a></p>
     <p id="languages"><strong>Языки:</strong> <a href="/get-involved/funder/">English</a> · <a href="/zh/get-involved/funder/">中文</a> · <a href="/hi/get-involved/funder/">हिन्दी</a> · <a href="/es/get-involved/funder/">Español</a> · <a href="/fr/get-involved/funder/">Français</a> · <a href="/ar/get-involved/funder/">العربية</a> · <a href="/bn/get-involved/funder/">বাংলা</a> · <a href="/pt/get-involved/funder/">Português</a> · <a href="/ru/get-involved/funder/" aria-current="true" style="color:#fff;font-weight:700">Русский</a> · <a href="/ur/get-involved/funder/">اردو</a> · <a href="/id/get-involved/funder/">Bahasa Indonesia</a> · <a href="/vi/get-involved/funder/">Tiếng Việt</a></p>
@@ -217,7 +223,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.ru.6e66c0cc.js"></script>
+<script src="/assets/site.ru.48164334.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

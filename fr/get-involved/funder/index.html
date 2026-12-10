@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="Nous ne pouvons pas encore recevoir de subventions : pas d&#x27;entité juridique, pas de compte de subventions. Parlez-nous d&#x27;une future subvention — et de ce qu&#x27;elle financerait." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.c5bdbe5c.css" />
+<link rel="stylesheet" href="/assets/site.3a87e0c6.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -65,6 +65,7 @@
     </a>
     <nav class="links" id="site-nav" aria-label="Principal">
       <a href="/fr/about/">À propos de nous</a><div class="has-sub"><a href="/fr/what-we-do/">Ce que nous faisons</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-what-we-do" aria-label="Sous-menu Ce que nous faisons">▾</button><div class="submenu" id="sub-what-we-do"><a href="/fr/what-we-do/regeneration-network/">Réseau de régénération</a><a href="/fr/what-we-do/testing-child-health/">Dépistage et santé des enfants</a><a href="/fr/what-we-do/country-partnerships/">Partenariats nationaux</a></div></div><a href="/fr/evidence/">Preuves</a><a href="/fr/where-we-work/">Où nous travaillons</a><a href="/fr/transparency/">Transparence</a><div class="has-sub"><a href="/fr/get-involved/" aria-current="true">Participer</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-get-involved" aria-label="Sous-menu Participer">▾</button><div class="submenu" id="sub-get-involved"><a href="/fr/get-involved/partner/">Partenaire</a><a href="/fr/get-involved/funder/" aria-current="page">Financeur</a><a href="/fr/get-involved/knowledge/">Connaissances</a></div></div><a href="/fr/contact/">Contact</a>
+      <form class="header-search" role="search" action="/fr/search/" method="get"><input type="search" name="q" placeholder="Rechercher dans les pages et les articles" aria-label="Rechercher sur le site" /><button type="submit">Rechercher</button></form>
       <a class="cta" href="/fr/get-involved/"><span class="cta-full">Participer</span><span class="cta-short">Soutenir</span></a>
     </nav>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu">
@@ -72,6 +73,7 @@
     </button>
   </div>
   <div class="mobile-menu" id="mobile-menu">
+    <form class="header-search" role="search" action="/fr/search/" method="get"><input type="search" name="q" placeholder="Rechercher dans les pages et les articles" aria-label="Rechercher sur le site" /><button type="submit">Rechercher</button></form>
     <a href="/fr/about/">À propos de nous</a><div class="mm-row"><a href="/fr/what-we-do/">Ce que nous faisons</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-what-we-do" aria-label="Sous-menu Ce que nous faisons"><span class="chev">▾</span></button></div><div class="mm-submenu" id="mm-sub-what-we-do"><a href="/fr/what-we-do/regeneration-network/">Réseau de régénération</a><a href="/fr/what-we-do/testing-child-health/">Dépistage et santé des enfants</a><a href="/fr/what-we-do/country-partnerships/">Partenariats nationaux</a></div><a href="/fr/evidence/">Preuves</a><a href="/fr/where-we-work/">Où nous travaillons</a><a href="/fr/transparency/">Transparence</a><div class="mm-row"><a href="/fr/get-involved/" aria-current="true">Participer</a><button class="mm-sub-btn" type="button" aria-expanded="false" aria-controls="mm-sub-get-involved" aria-label="Sous-menu Participer"><span class="chev">▾</span></button></div><div class="mm-submenu" id="mm-sub-get-involved"><a href="/fr/get-involved/partner/">Partenaire</a><a href="/fr/get-involved/funder/" aria-current="page">Financeur</a><a href="/fr/get-involved/knowledge/">Connaissances</a></div><a href="/fr/contact/">Contact</a>
   </div>
 </header>
@@ -98,9 +100,12 @@
       <p>Les postes chiffrés et les premières subventions publiées apparaîtront ici une fois l'entité juridique et le compte de subventions en place.</p>
       <p><b>Déficit de financement : à confirmer.</b> Nous ne publions aucun chiffre tant qu'il n'est pas réel.</p>
       <h2>Questions que posent les financeurs</h2>
-      <details><summary>Êtes-vous une organisation à but non lucratif enregistrée ?</summary><p>Non — pas encore, dans aucun pays. Nous préparons l'enregistrement ; voir <a href="/fr/transparency/">Transparence</a> pour le statut actuel.</p></details>
-      <details><summary>Avez-vous un statut caritatif à des fins fiscales ?</summary><p>Non — nous n'avons ni entité juridique enregistrée ni statut caritatif où que ce soit, donc nous ne revendiquons aucun traitement fiscal pour aucun paiement.</p></details>
-      <details><summary>Un financeur peut-il s'engager pour plus de $20,000 maintenant ?</summary><p>Nous n'acceptons pas encore de dons ni de subventions, quel que soit le montant. Ce que nous pouvons faire maintenant, c'est discuter d'une future subvention et convenir de son objet et de ses rapports par écrit, puis la publier ici une fois reçue.</p></details>
+      <details id="can-i-donate-now"><summary>Puis-je faire un don maintenant ?</summary><p>Non. Nous n'acceptons pas encore de dons ni de subventions, quel que soit le montant : nous n'avons ni entité juridique enregistrée ni compte de subventions. Ce que nous pouvons faire maintenant, c'est discuter d'une future subvention et convenir de son objet et de ses rapports par écrit.</p></details>
+      <details id="is-a-donation-tax-deductible"><summary>Un don est-il déductible des impôts ?</summary><p>Non. Nous n'avons aucun statut caritatif où que ce soit, donc nous ne revendiquons aucun traitement fiscal pour aucun paiement.</p></details>
+      <details id="where-would-money-go"><summary>À quoi servirait l'argent ?</summary><p>Une future subvention pourrait financer une campagne de dépistage, une vérification en laboratoire, ou un atelier certifié. Nous ne publions ni prix ni montant tant qu'ils ne sont pas réels.</p></details>
+      <details id="when-can-you-receive-money"><summary>Quand pourrez-vous recevoir de l'argent ?</summary><p>Après la mise en place de l'enregistrement, d'un compte de subventions et d'un audit. Les postes chiffrés et les premières subventions publiées apparaîtront ici une fois l'entité juridique et le compte de subventions en place.</p></details>
+      <details id="can-i-fund-a-specific-item"><summary>Puis-je financer un poste précis ?</summary><p>Oui. Nous convenons de l'objet et des rapports par écrit avant tout mouvement d'argent, et nous publions la subvention — donateur, montant, objet et le rapport qu'elle aura produit — une fois reçue.</p></details>
+      <details id="who-is-accountable"><summary>Qui est responsable ?</summary><p>Jusqu'à la nomination d'un conseil d'administration, les décisions sont prises par le fondateur, Prof. Duong Van Sinh, et RIDES héberge le programme et signe les accords de partenariat en son nom. Voir <a href="/fr/transparency/">Transparence</a> pour le statut actuel.</p></details>
       <p>Nous n'acceptons pas encore de dons. Quand nous le pourrons, nous le dirons ici — avec l'entité juridique, le compte, et le registre publié pour le prouver.</p>
       <h2>Ce que nous ne savons pas encore</h2>
       <ul>
@@ -191,6 +196,7 @@
       <ul>
         <li><a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a></li>
         <li><a href="https://leadfreegeneration.org">leadfreegeneration.org</a> · <a href="https://leadfreegeneration.com">leadfreegeneration.com</a></li>
+        <li><a href="/fr/press/">Presse</a></li>
         <li>Adresse postale : aucune pour l&#x27;instant.</li>
         <li>Téléphone : aucun pour l&#x27;instant.</li>
       </ul>
@@ -208,7 +214,7 @@
     Les illustrations de ce site sont des œuvres originales de style aquarelle créées pour cette initiative ; ce sont des illustrations temporaires — à remplacer par de vraies photos après la première visite de terrain — et elles ne représentent aucun vrai enfant, lieu ou événement. Les chiffres étiquetés « objectif » sont des buts, pas des résultats.
   </div>
   <div class="foot-final">
-    <p><a class="to-top" href="#main">Retour en haut ↑</a>Nous n&#x27;avons pas encore de lettre d&#x27;information. <a href="/fr/updates/">Les actualités seront publiées ici en premier.</a></p>
+    <p><a class="to-top" href="#main">Retour en haut ↑</a>Nous n&#x27;avons pas encore de lettre d&#x27;information. <a href="/fr/updates/">Les actualités seront publiées ici en premier.</a> · <a href="/feed.xml">RSS</a></p>
     <!-- social media slot: no accounts yet; add links here only when real accounts exist -->
     <p>Un programme hébergé par RIDES. Pas encore enregistré comme organisation indépendante à but non lucratif dans quelque pays que ce soit. <a href="/fr/transparency/">Voir Transparence pour le statut actuel.</a></p>
     <p id="languages"><strong>Langues:</strong> <a href="/get-involved/funder/">English</a> · <a href="/zh/get-involved/funder/">中文</a> · <a href="/hi/get-involved/funder/">हिन्दी</a> · <a href="/es/get-involved/funder/">Español</a> · <a href="/fr/get-involved/funder/" aria-current="true" style="color:#fff;font-weight:700">Français</a> · <a href="/ar/get-involved/funder/">العربية</a> · <a href="/bn/get-involved/funder/">বাংলা</a> · <a href="/pt/get-involved/funder/">Português</a> · <a href="/ru/get-involved/funder/">Русский</a> · <a href="/ur/get-involved/funder/">اردو</a> · <a href="/id/get-involved/funder/">Bahasa Indonesia</a> · <a href="/vi/get-involved/funder/">Tiếng Việt</a></p>
@@ -217,7 +223,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.fr.85098b2a.js"></script>
+<script src="/assets/site.fr.46d397db.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>
