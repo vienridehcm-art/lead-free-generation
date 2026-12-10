@@ -102,12 +102,9 @@
     </div>
     <div class="contact-card reveal">
       <h3 style="font-family:'Fraunces',Georgia,serif;font-size:1.35rem;font-weight:900">Write to us</h3>
-      <form id="contact-form" action="https://formsubmit.co/contact@leadfreegeneration.org" method="POST">
-        <noscript><p class="form-note">JavaScript is off — the form still sends directly (you will see a confirmation page), or write directly to contact@leadfreegeneration.org.</p></noscript>
+      <form id="contact-form" action="/api/contact" method="POST">
+        <noscript><p class="form-note">JavaScript is off — the form still sends directly and brings you back here with a confirmation, or write directly to contact@leadfreegeneration.org.</p></noscript>
         <p class="form-sent" id="form-sent" hidden>Thank you — your message has been sent.</p>
-        <input type="hidden" name="_subject" value="New message via leadfreegeneration.org contact form" />
-        <input type="hidden" name="_template" value="table" />
-        <input type="hidden" name="_captcha" value="false" />
         <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
         <label for="c-cat">I am writing as</label>
         <select id="c-cat" name="I am writing as" autocomplete="off">
@@ -131,7 +128,7 @@
         <div style="margin-top:16px"><button class="btn green" type="submit" id="form-submit-btn" style="width:100%">Send message</button></div>
         <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
         <p class="form-error" id="form-error" hidden>Sending failed. Please try again, or write to us directly at <a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a>.</p>
-        <p class="form-note">This sends your message directly to contact@leadfreegeneration.org. This site has no server of its own and stores nothing.</p>
+        <p class="form-note">This sends your message directly to contact@leadfreegeneration.org. This site stores nothing.</p>
       </form>
     </div>
   </div>
@@ -209,7 +206,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.6b7ec6fd.js"></script>
+<script src="/assets/site.84936b90.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

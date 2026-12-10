@@ -1,6 +1,6 @@
 /* Lead-Free Generation — shared site script (10 Dec 2026).
    Works with JS off: content is visible by default and the contact form
-   falls back to its plain POST action (FormSubmit confirmation page). */
+   falls back to its plain POST action (which returns you to the page with a confirmation). */
 (function () {
   "use strict";
 
@@ -65,7 +65,7 @@
     toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 5000);
   }
 
-  /* ---------- contact form: preset + FormSubmit ---------- */
+  /* ---------- contact form: preset + submit ---------- */
   var AS_MAP = {
     partner: "Country partner applicant",
     "country-partner": "Country partner applicant",
@@ -94,31 +94,26 @@
 
   var form = document.getElementById("contact-form");
   if (form) {
-    /* _next: send the visitor back to this page with ?sent=1 so we can
-       show the on-page thank-you. Built in JS so each page returns to
-       itself (home, /contact/, /get-involved/partner/, ...). */
-    var nextInput = document.createElement("input");
-    nextInput.type = "hidden";
-    nextInput.name = "_next";
+    /* thank-you / failure after the plain-POST redirect back here
+       (?sent=1 / ?send=failed from /api/contact) */
+    var sent = null, sendFailed = null;
     try {
-      var u = new URL(window.location.href);
-      u.searchParams.set("sent", "1");
-      nextInput.value = u.toString();
-    } catch (e) {
-      nextInput.value = window.location.href.split("#")[0] + "?sent=1";
-    }
-    form.appendChild(nextInput);
-    /* thank-you after FormSubmit redirects back here */
-    var sent = null;
-    try { sent = new URLSearchParams(window.location.search).get("sent"); } catch (e) {}
+      var qs = new URLSearchParams(window.location.search);
+      sent = qs.get("sent");
+      sendFailed = qs.get("send");
+    } catch (e) {}
     if (sent === "1") {
       var thanks = document.getElementById("form-sent");
       if (thanks) thanks.hidden = false;
       showToast("Thank you — your message has been sent.");
     }
+    if (sendFailed === "failed") {
+      var errBox0 = document.getElementById("form-error");
+      if (errBox0) errBox0.hidden = false;
+    }
     /* Submit via fetch when JS is available: immediate feedback while the
-       (slow) form service answers. No-JS browsers still use the plain
-       POST + _next redirect above, so the form keeps working with JS off. */
+       form service answers. No-JS browsers still use the plain
+       POST redirect above, so the form keeps working with JS off. */
     var btn = document.getElementById("form-submit-btn"),
         status = document.getElementById("form-status"),
         errBox = document.getElementById("form-error"),
@@ -141,7 +136,7 @@
       }, 60000);
       fetch(form.action, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
         .then(function (res) {
-          if (!res.ok) throw new Error("FormSubmit HTTP " + res.status);
+          if (!res.ok) throw new Error("Form HTTP " + res.status);
           return res;
         })
         .then(function () {
