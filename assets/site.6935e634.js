@@ -1,6 +1,6 @@
 /* Lead-Free Generation — shared site script (10 Dec 2026).
    Works with JS off: content is visible by default and the contact form
-   falls back to its plain mailto action. */
+   falls back to its plain POST action (FormSubmit confirmation page). */
 (function () {
   "use strict";
 
@@ -65,7 +65,7 @@
     toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 5000);
   }
 
-  /* ---------- contact form: preset + mailto ---------- */
+  /* ---------- contact form: preset + FormSubmit ---------- */
   var AS_MAP = {
     partner: "Country partner applicant",
     "country-partner": "Country partner applicant",
@@ -92,27 +92,30 @@
   applyAsParam();
   window.addEventListener("hashchange", applyAsParam);
 
-  function openMail(url) {
-    var a = document.createElement("a");
-    a.href = url; a.style.display = "none";
-    document.body.appendChild(a); a.click(); document.body.removeChild(a);
-  }
   var form = document.getElementById("contact-form");
   if (form) {
-    form.addEventListener("submit", function (ev) {
-      ev.preventDefault();
-      var cat = document.getElementById("c-cat").value,
-          name = document.getElementById("c-name").value.trim(),
-          email = document.getElementById("c-email").value.trim(),
-          country = document.getElementById("c-country").value.trim(),
-          msg = document.getElementById("c-msg").value.trim(),
-          langEl = document.getElementById("c-lang"),
-          lang = langEl ? langEl.value : "";
-      var subject = encodeURIComponent("[Lead-Free Generation] " + cat + " — " + name + " (" + country + ")");
-      var b = encodeURIComponent("From: " + name + " <" + email + ">\nCountry: " + country + "\nCategory: " + cat + "\nPreferred language: " + lang + "\n\n" + msg);
-      openMail("mailto:contact@leadfreegeneration.org?subject=" + subject + "&body=" + b);
-      showToast("Your email app should open — if nothing happens, write to contact@leadfreegeneration.org");
-    });
+    /* _next: send the visitor back to this page with ?sent=1 so we can
+       show the on-page thank-you. Built in JS so each page returns to
+       itself (home, /contact/, /get-involved/partner/, ...). */
+    var nextInput = document.createElement("input");
+    nextInput.type = "hidden";
+    nextInput.name = "_next";
+    try {
+      var u = new URL(window.location.href);
+      u.searchParams.set("sent", "1");
+      nextInput.value = u.toString();
+    } catch (e) {
+      nextInput.value = window.location.href.split("#")[0] + "?sent=1";
+    }
+    form.appendChild(nextInput);
+    /* thank-you after FormSubmit redirects back here */
+    var sent = null;
+    try { sent = new URLSearchParams(window.location.search).get("sent"); } catch (e) {}
+    if (sent === "1") {
+      var thanks = document.getElementById("form-sent");
+      if (thanks) thanks.hidden = false;
+      showToast("Thank you — your message has been sent.");
+    }
   }
 
   /* ---------- reveal on scroll (visible by default; JS only animates) ---------- */

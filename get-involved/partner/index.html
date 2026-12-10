@@ -23,7 +23,7 @@
 <meta name="twitter:description" content="Apply to run the programme in your country: a 12-month pilot, in one province or city, under a written agreement." />
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.b1c59d20.css" />
+<link rel="stylesheet" href="/assets/site.5a750726.css" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -102,29 +102,34 @@
     </div>
     <div class="contact-card reveal">
       <h3 style="font-family:'Fraunces',Georgia,serif;font-size:1.35rem;font-weight:900">Write to us</h3>
-      <form id="contact-form" action="mailto:contact@leadfreegeneration.org" method="post" enctype="text/plain">
-        <noscript><p class="form-note">JavaScript is off — the form still opens your email app, or write directly to contact@leadfreegeneration.org.</p></noscript>
+      <form id="contact-form" action="https://formsubmit.co/contact@leadfreegeneration.org" method="POST">
+        <noscript><p class="form-note">JavaScript is off — the form still sends directly (you will see a confirmation page), or write directly to contact@leadfreegeneration.org.</p></noscript>
+        <p class="form-sent" id="form-sent" hidden>Thank you — your message has been sent.</p>
+        <input type="hidden" name="_subject" value="New message via leadfreegeneration.org contact form" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
         <label for="c-cat">I am writing as</label>
-        <select id="c-cat" name="category" autocomplete="off">
+        <select id="c-cat" name="I am writing as" autocomplete="off">
           <option value="Country partner applicant" selected>Country partner applicant</option><option value="International organisation — policy / partnership">International organisation — policy / partnership</option><option value="Expert / researcher">Expert / researcher</option><option value="Funder / sponsor">Funder / sponsor</option><option value="Media">Media</option><option value="Other">Other</option>
         </select>
         <label for="c-lang">Preferred language for our reply</label>
-        <select id="c-lang" name="reply-language" autocomplete="off">
+        <select id="c-lang" name="Preferred language" autocomplete="off">
           <option value="English">English</option>
           <option value="Vietnamese">Vietnamese</option>
           <option value="Other — please specify">Other — please specify</option>
         </select>
         <div class="form-grid">
-          <div><label for="c-name">Name &amp; organisation</label><input id="c-name" name="name" autocomplete="name" required /></div>
+          <div><label for="c-name">Name &amp; organisation</label><input id="c-name" name="Name &amp; organisation" autocomplete="name" required /></div>
           <div><label for="c-email">Your email</label><input id="c-email" name="email" type="email" autocomplete="email" required /></div>
         </div>
         <label for="c-country">Country</label>
-        <input id="c-country" name="country" autocomplete="country-name" required />
+        <input id="c-country" name="Country" autocomplete="country-name" required />
         <label for="c-msg">Message</label>
-        <textarea id="c-msg" name="message" required maxlength="1500"></textarea>
-        <p class="form-note">Keep your message under ~1,500 characters so it fits in one email — or write to us directly for longer proposals.</p>
-        <div style="margin-top:16px"><button class="btn green" type="submit" style="width:100%">Open email to send</button></div>
-        <p class="form-note">This opens your own email app addressed to contact@leadfreegeneration.org — this page has no server and stores nothing.</p>
+        <textarea id="c-msg" name="Message" required maxlength="1500"></textarea>
+        <p class="form-note">Keep your message under ~1,500 characters — or write to us directly for longer proposals.</p>
+        <div style="margin-top:16px"><button class="btn green" type="submit" style="width:100%">Send message</button></div>
+        <p class="form-note">This sends your message directly to contact@leadfreegeneration.org. This site has no server of its own and stores nothing.</p>
       </form>
     </div>
   </div>
@@ -202,7 +207,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.c7ad77d4.js"></script>
+<script src="/assets/site.6935e634.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>
