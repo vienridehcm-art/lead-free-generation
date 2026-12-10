@@ -11,13 +11,13 @@
     if (!mobileMenu || !menuBtn) return;
     mobileMenu.classList.remove("open");
     menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.setAttribute("aria-label", "Mở menu");
+    menuBtn.setAttribute("aria-label", "Open menu");
   }
   if (menuBtn && mobileMenu) {
     menuBtn.addEventListener("click", function () {
       var open = mobileMenu.classList.toggle("open");
       menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-      menuBtn.setAttribute("aria-label", open ? "Mở menu" : "Mở menu");
+      menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     });
     mobileMenu.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", closeMenu);
@@ -105,7 +105,7 @@
     if (sent === "1") {
       var thanks = document.getElementById("form-sent");
       if (thanks) thanks.hidden = false;
-      showToast("Cảm ơn bạn — tin nhắn của bạn đã được gửi.");
+      showToast("Thank you — your message has been sent.");
     }
     if (sendFailed === "failed") {
       var errBox0 = document.getElementById("form-error");
@@ -126,13 +126,13 @@
       if (errBox) errBox.hidden = true;
       if (thanksBox) thanksBox.hidden = true;
       var origLabel = btn ? btn.textContent : "";
-      if (btn) { btn.disabled = true; btn.textContent = "Đang gửi…"; }
-      if (status) { status.textContent = "Đang gửi tin nhắn của bạn…"; status.hidden = false; }
+      if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+      if (status) { status.textContent = "Sending your message…"; status.hidden = false; }
       /* After 60s with no answer, say so — but never abort: the
          submission may still complete server-side, and failing early
          risks a duplicate if the visitor resubmits. */
       slowTimer = setTimeout(function () {
-        if (status && submitting) status.textContent = "Vẫn đang gửi — dịch vụ biểu mẫu phản hồi chậm. Vui lòng chờ thêm một chút.";
+        if (status && submitting) status.textContent = "Still sending — the form service is responding slowly. Please wait a little longer.";
       }, 60000);
       fetch(form.action, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
         .then(function (res) {
@@ -146,7 +146,7 @@
           if (thanksBox) thanksBox.hidden = false;
           form.reset();
           if (btn) { btn.disabled = false; btn.textContent = origLabel; }
-          showToast("Cảm ơn bạn — tin nhắn của bạn đã được gửi.");
+          showToast("Thank you — your message has been sent.");
           if (thanksBox && thanksBox.scrollIntoView) { try { thanksBox.scrollIntoView({ block: "nearest" }); } catch (e) {} }
         })
         .catch(function () {
@@ -165,10 +165,25 @@
      only: with JS off the search page explains that and links to the
      sitemap instead. */
   var SEARCH_STRINGS = {
-    noResults: "Không tìm thấy kết quả. Thử một từ khác, hoặc xem sơ đồ trang.",
-    resultsFor: "kết quả cho",
-    resultFor: "kết quả cho"
+    noResults: "No results found. Try another word, or browse the sitemap.",
+    resultsFor: "results for",
+    resultFor: "result for",
+    resultsFew: "results for (few)",
+    pluralRule: "binary"
   };
+  /* Plural rule for the results count. "binary" (default): 1 singular,
+     else plural. "ru": 1 singular, 2-4 few, 5+ plural. "ar": 1 singular,
+     2 dual, 3-10 plural, 11+ singular. resultsFew is only read when the
+     rule is "ru" or "ar", so its English literal is never displayed. */
+  function pluralResults(n) {
+    var r = SEARCH_STRINGS.pluralRule;
+    if (r === "ru") return n === 1 ? SEARCH_STRINGS.resultFor
+      : (n >= 2 && n <= 4 ? SEARCH_STRINGS.resultsFew : SEARCH_STRINGS.resultsFor);
+    if (r === "ar") return n === 1 ? SEARCH_STRINGS.resultFor
+      : (n === 2 ? SEARCH_STRINGS.resultsFew
+      : (n >= 3 && n <= 10 ? SEARCH_STRINGS.resultsFor : SEARCH_STRINGS.resultFor));
+    return n === 1 ? SEARCH_STRINGS.resultFor : SEARCH_STRINGS.resultsFor;
+  }
   var searchResults = document.getElementById("search-results"),
       searchStatus = document.getElementById("search-status"),
       searchInput = document.getElementById("search-page-q");
@@ -193,7 +208,7 @@
       var n = hits.length;
       if (searchStatus) {
         searchStatus.textContent = n === 0 ? SEARCH_STRINGS.noResults
-          : n + " " + (n === 1 ? SEARCH_STRINGS.resultFor : SEARCH_STRINGS.resultsFor) +
+          : n + " " + pluralResults(n) +
             " \u201c" + q + "\u201d.";
       }
       searchResults.innerHTML = "";

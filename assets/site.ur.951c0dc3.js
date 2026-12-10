@@ -167,8 +167,23 @@
   var SEARCH_STRINGS = {
     noResults: "کوئی نتائج نہیں ملے۔ کوئی اور لفظ آزمائیں، یا سائٹ میپ دیکھیں۔",
     resultsFor: "نتائج برائے",
-    resultFor: "نتیجہ برائے"
+    resultFor: "نتیجہ برائے",
+    resultsFew: "نتائج برائے",
+    pluralRule: "binary"
   };
+  /* Plural rule for the results count. "binary" (default): 1 singular,
+     else plural. "ru": 1 singular, 2-4 few, 5+ plural. "ar": 1 singular,
+     2 dual, 3-10 plural, 11+ singular. resultsFew is only read when the
+     rule is "ru" or "ar", so its English literal is never displayed. */
+  function pluralResults(n) {
+    var r = SEARCH_STRINGS.pluralRule;
+    if (r === "ru") return n === 1 ? SEARCH_STRINGS.resultFor
+      : (n >= 2 && n <= 4 ? SEARCH_STRINGS.resultsFew : SEARCH_STRINGS.resultsFor);
+    if (r === "ar") return n === 1 ? SEARCH_STRINGS.resultFor
+      : (n === 2 ? SEARCH_STRINGS.resultsFew
+      : (n >= 3 && n <= 10 ? SEARCH_STRINGS.resultsFor : SEARCH_STRINGS.resultFor));
+    return n === 1 ? SEARCH_STRINGS.resultFor : SEARCH_STRINGS.resultsFor;
+  }
   var searchResults = document.getElementById("search-results"),
       searchStatus = document.getElementById("search-status"),
       searchInput = document.getElementById("search-page-q");
@@ -193,7 +208,7 @@
       var n = hits.length;
       if (searchStatus) {
         searchStatus.textContent = n === 0 ? SEARCH_STRINGS.noResults
-          : n + " " + (n === 1 ? SEARCH_STRINGS.resultFor : SEARCH_STRINGS.resultsFor) +
+          : n + " " + pluralResults(n) +
             " \u201c" + q + "\u201d.";
       }
       searchResults.innerHTML = "";

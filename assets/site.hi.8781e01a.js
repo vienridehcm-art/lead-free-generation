@@ -11,13 +11,13 @@
     if (!mobileMenu || !menuBtn) return;
     mobileMenu.classList.remove("open");
     menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.setAttribute("aria-label", "Abrir menu");
+    menuBtn.setAttribute("aria-label", "मेनू खोलें");
   }
   if (menuBtn && mobileMenu) {
     menuBtn.addEventListener("click", function () {
       var open = mobileMenu.classList.toggle("open");
       menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-      menuBtn.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+      menuBtn.setAttribute("aria-label", open ? "मेनू बंद करें" : "मेनू खोलें");
     });
     mobileMenu.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", closeMenu);
@@ -105,7 +105,7 @@
     if (sent === "1") {
       var thanks = document.getElementById("form-sent");
       if (thanks) thanks.hidden = false;
-      showToast("Obrigado — sua mensagem foi enviada.");
+      showToast("धन्यवाद — आपका संदेश भेज दिया गया है।");
     }
     if (sendFailed === "failed") {
       var errBox0 = document.getElementById("form-error");
@@ -126,13 +126,13 @@
       if (errBox) errBox.hidden = true;
       if (thanksBox) thanksBox.hidden = true;
       var origLabel = btn ? btn.textContent : "";
-      if (btn) { btn.disabled = true; btn.textContent = "Enviando…"; }
-      if (status) { status.textContent = "Enviando sua mensagem…"; status.hidden = false; }
+      if (btn) { btn.disabled = true; btn.textContent = "भेजा जा रहा है…"; }
+      if (status) { status.textContent = "आपका संदेश भेजा जा रहा है…"; status.hidden = false; }
       /* After 60s with no answer, say so — but never abort: the
          submission may still complete server-side, and failing early
          risks a duplicate if the visitor resubmits. */
       slowTimer = setTimeout(function () {
-        if (status && submitting) status.textContent = "Ainda enviando — o serviço do formulário está respondendo lentamente. Aguarde um pouco mais.";
+        if (status && submitting) status.textContent = "अभी भी भेजा जा रहा है — फ़ॉर्म सेवा धीरे जवाब दे रही है। कृपया थोड़ा और प्रतीक्षा करें।";
       }, 60000);
       fetch(form.action, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
         .then(function (res) {
@@ -146,7 +146,7 @@
           if (thanksBox) thanksBox.hidden = false;
           form.reset();
           if (btn) { btn.disabled = false; btn.textContent = origLabel; }
-          showToast("Obrigado — sua mensagem foi enviada.");
+          showToast("धन्यवाद — आपका संदेश भेज दिया गया है।");
           if (thanksBox && thanksBox.scrollIntoView) { try { thanksBox.scrollIntoView({ block: "nearest" }); } catch (e) {} }
         })
         .catch(function () {
@@ -165,10 +165,25 @@
      only: with JS off the search page explains that and links to the
      sitemap instead. */
   var SEARCH_STRINGS = {
-    noResults: "Nenhum resultado encontrado. Tente outra palavra, ou navegue pelo mapa do site.",
-    resultsFor: "resultados para",
-    resultFor: "resultado para"
+    noResults: "कोई परिणाम नहीं मिला। कोई और शब्द आज़माएँ, या साइटमैप देखें।",
+    resultsFor: "के लिए परिणाम",
+    resultFor: "के लिए परिणाम",
+    resultsFew: "के लिए परिणाम",
+    pluralRule: "binary"
   };
+  /* Plural rule for the results count. "binary" (default): 1 singular,
+     else plural. "ru": 1 singular, 2-4 few, 5+ plural. "ar": 1 singular,
+     2 dual, 3-10 plural, 11+ singular. resultsFew is only read when the
+     rule is "ru" or "ar", so its English literal is never displayed. */
+  function pluralResults(n) {
+    var r = SEARCH_STRINGS.pluralRule;
+    if (r === "ru") return n === 1 ? SEARCH_STRINGS.resultFor
+      : (n >= 2 && n <= 4 ? SEARCH_STRINGS.resultsFew : SEARCH_STRINGS.resultsFor);
+    if (r === "ar") return n === 1 ? SEARCH_STRINGS.resultFor
+      : (n === 2 ? SEARCH_STRINGS.resultsFew
+      : (n >= 3 && n <= 10 ? SEARCH_STRINGS.resultsFor : SEARCH_STRINGS.resultFor));
+    return n === 1 ? SEARCH_STRINGS.resultFor : SEARCH_STRINGS.resultsFor;
+  }
   var searchResults = document.getElementById("search-results"),
       searchStatus = document.getElementById("search-status"),
       searchInput = document.getElementById("search-page-q");
@@ -193,7 +208,7 @@
       var n = hits.length;
       if (searchStatus) {
         searchStatus.textContent = n === 0 ? SEARCH_STRINGS.noResults
-          : n + " " + (n === 1 ? SEARCH_STRINGS.resultFor : SEARCH_STRINGS.resultsFor) +
+          : n + " " + pluralResults(n) +
             " \u201c" + q + "\u201d.";
       }
       searchResults.innerHTML = "";
