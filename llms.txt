@@ -69,7 +69,7 @@
 - [Data](https://leadfreegeneration.org/data/): the data hub we plan to build; no dataset published yet.
 - [Policies](https://leadfreegeneration.org/policy/): child safeguarding v0.1 published; four more policies not yet published.
 - [Donor pack](https://leadfreegeneration.org/get-involved/donor-pack/): five planned funds, all unfunded, all costs to be confirmed.
-- [Updates](https://leadfreegeneration.org/updates/): 39 plain-language explainers on childhood lead poisoning, plus news when there is verified news to share.
+- [Updates](https://leadfreegeneration.org/updates/): 59 plain-language explainers on childhood lead poisoning, plus news when there is verified news to share.
 - [Sources](https://leadfreegeneration.org/sources/): every figure on the site, with its source, date and reference year.
 - [Privacy](https://leadfreegeneration.org/privacy/): the site has no server and stores nothing; how the contact form works.
 - [Terms of use](https://leadfreegeneration.org/terms/): how content may be shared; targets are targets, not results.
@@ -542,3 +542,23 @@ Every page on this site, in every language, plus every article:
 - https://leadfreegeneration.org/updates/how-lead-moves-through-the-body/
 - https://leadfreegeneration.org/updates/lead-and-the-heart/
 - https://leadfreegeneration.org/updates/progress-so-far-december-2026/
+- https://leadfreegeneration.org/updates/invitation-to-battery-manufacturers-and-recyclers/
+- https://leadfreegeneration.org/updates/invitation-to-schools-and-teachers/
+- https://leadfreegeneration.org/updates/invitation-to-journalists-and-media/
+- https://leadfreegeneration.org/updates/invitation-to-international-organisations/
+- https://leadfreegeneration.org/updates/invitation-to-students-and-young-people/
+- https://leadfreegeneration.org/updates/invitation-to-trade-unions-and-workers-organisations/
+- https://leadfreegeneration.org/updates/lead-in-ceramics-and-glazed-cookware/
+- https://leadfreegeneration.org/updates/lead-in-aviation-fuel/
+- https://leadfreegeneration.org/updates/lead-and-pregnancy/
+- https://leadfreegeneration.org/updates/lead-in-childrens-products-and-toys/
+- https://leadfreegeneration.org/updates/lead-safe-renovation-and-repair/
+- https://leadfreegeneration.org/updates/how-laboratory-blood-lead-testing-works/
+- https://leadfreegeneration.org/updates/what-to-do-with-a-dead-battery/
+- https://leadfreegeneration.org/updates/peru-la-oroya/
+- https://leadfreegeneration.org/updates/zambia-kabwe/
+- https://leadfreegeneration.org/updates/senegal-dakar-2008/
+- https://leadfreegeneration.org/updates/mexico-lead-glazed-pottery/
+- https://leadfreegeneration.org/updates/lead-and-the-kidneys/
+- https://leadfreegeneration.org/updates/how-lead-is-measured-in-the-environment/
+- https://leadfreegeneration.org/updates/news-brief-eu-black-mass-export-ban/
