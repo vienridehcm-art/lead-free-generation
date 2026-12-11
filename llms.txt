@@ -27,7 +27,7 @@
 
 ## What has actually been measured
 
-- Independent testing at ABTC (Ho Chi Minh City), 24 November – 6 December 2026, on 50 used 12V 70Ah batteries: the adaptive-pulse group reached internal resistance Z ≤ 5.0 mΩ within 72 minutes in 25 of 25 batteries (100%), with recovered capacity 65.69 Ah (93.8% of rated capacity), compared with 7 of 25 (28%) and 52.14 Ah (74.5%) in the control group.
+- Laboratory testing at ABTC (Ho Chi Minh City), 24 November – 6 December 2026, on 50 used 12V 70Ah batteries: the adaptive-pulse group reached internal resistance Z ≤ 5.0 mΩ within 72 minutes in 25 of 25 batteries (100%), with recovered capacity 65.69 Ah (93.8% of rated capacity), compared with 7 of 25 (28%) and 52.14 Ah (74.5%) in the control group.
 - Limits: sample size 50 batteries; one laboratory; one battery type (12V 70Ah); independent verification of the test file is still pending.
 - In Đông Mai village, Viet Nam, a clean-up and education programme cut the median blood lead level of children under six by 67% — from 40.4 to 13.3 µg/dL (Ericson et al., 2018).
 - The regeneration method is covered by Vietnamese Patent No. 23009. The method, not the machine circuit, is shared with country partners — the machine circuit remains an undisclosed trade secret.
