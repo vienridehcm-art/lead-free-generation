@@ -1,0 +1,12 @@
+Lead-Free Generation (RIDES) — leadfreegeneration.org — contact@leadfreegeneration.org
+Licence: CC BY 4.0. Copy, translate and adapt with credit; keep the date; say what you changed.
+Version 1.0 — 11 December 2026. Phase 1: advice, recognising environmental lead sources, safe collection routes, training and communication. We do not test, diagnose or treat children in phase 1 and do not promise any child's blood lead will fall in phase 1.
+Figures: 815 million children with blood lead >=5 ug/dL (WHO, October 2026); more than 3.5 million deaths in 2023 associated with lead (IHME/GBD 2023 via WHO); Dong Mai median blood lead in children under six fell 67%, 40.4 to 13.3 ug/dL, after pollution clean-up and education (Ericson et al., 2018). Targets (1,000,000 batteries; 500,000 t CO2e by 2030) are targets, not results. ABTC laboratory results: independent verification pending.
+
+LOCAL GOVERNMENT PACK
+1. Recognise sources: old paint, dust/soil near workshops and scrap, used batteries, some spices/cosmetics/traditional medicines, work dust carried home.
+2. Receive community reports without naming-and-shaming: record area (commune level or coarser), source type, date, who reported, what was observed. No household pins.
+3. Coordinate health-environment-education: schools run the schools pack; health facilities receive referrals; environment officers route dead batteries to licensed collectors.
+4. Dead or broken batteries: keep upright away from children, never open or drain, hand to licensed collector/formal recycler.
+5. One-page local action plan: sources found / actions this quarter / owner / indicator / correction channel.
+6. Publish indicators and corrections, including disappointing ones. No data does not mean safe.

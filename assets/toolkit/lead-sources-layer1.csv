@@ -1,0 +1,5 @@
+area_blurred,published_finding,source,source_date,method_type,limits,geometry_note
+"Dong Mai area, Viet Nam (village area)",Median blood lead children under six fell 67% from 40.4 to 13.3 ug/dL after clean-up and education,Ericson et al. https://pubmed.ncbi.nlm.nih.gov/29154175/,2018,measured local,One village/programme then; not current value,null - no household pins
+Global,815 million children blood lead >=5 ug/dL,WHO https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health,2026-10,modelled estimate,Not a count of tested children,null
+Global,More than 3.5 million deaths in 2023 associated with lead,IHME/GBD 2023 via WHO,2023 (via WHO 2026),modelled estimate,Mainly cardiovascular adults,null
+Global,15.6 Mt waste batteries 2024; 43% no safe-treatment record; >22 Mt/yr by 2030 forecast,UNITAR Global Batteries Monitor,2026-12-03,global flow estimate,Nothing about a single workshop,null

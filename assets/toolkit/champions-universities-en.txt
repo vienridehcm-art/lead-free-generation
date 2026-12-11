@@ -1,0 +1,12 @@
+Lead-Free Generation (RIDES) — leadfreegeneration.org — contact@leadfreegeneration.org
+Licence: CC BY 4.0. Copy, translate and adapt with credit; keep the date; say what you changed.
+Version 1.0 — 11 December 2026. Phase 1: advice, recognising environmental lead sources, safe collection routes, training and communication. We do not test, diagnose or treat children in phase 1 and do not promise any child's blood lead will fall in phase 1.
+Figures: 815 million children with blood lead >=5 ug/dL (WHO, October 2026); more than 3.5 million deaths in 2023 associated with lead (IHME/GBD 2023 via WHO); Dong Mai median blood lead in children under six fell 67%, 40.4 to 13.3 ug/dL, after pollution clean-up and education (Ericson et al., 2018). Targets (1,000,000 batteries; 500,000 t CO2e by 2030) are targets, not results. ABTC laboratory results: independent verification pending.
+
+CHAMPIONS & UNIVERSITIES - INTRODUCTION PACK AND TEMPLATE LETTERS
+Honest status (do not remove): Lead-Free Generation is a programme hosted by RIDES, not yet registered independently, with no grants and no partners yet. Phase 1 is advice, source recognition, training and communication; it does not test children. No fee or commitment is asked of the recipient.
+Champion tier 1: share open toolkit/courses, model home routine, refer families to qualified medical services. Champions do not test/diagnose/sell or speak for the programme. No fee, franchise or territory.
+Universities: bounded student projects from published data, supervised internships, CC BY teaching use. Formal cooperation needs written agreement + university ethics + safeguarding gate. No university is a partner yet.
+TEMPLATE LETTER (adapt freely, keep honest-status paragraph):
+Subject: Free open materials on protecting children from lead - introduction
+Dear [name], I am writing from Lead-Free Generation (hosted by RIDES) to introduce free CC BY 4.0 materials and open courses on protecting children and their environment from lead: leadfreegeneration.org/toolkit/ and /learn/. [Honest-status paragraph above.] We ask for no fee and no commitment. If useful, we would welcome [a conversation / a student project proposal / sharing the materials in your community]. Contact: contact@leadfreegeneration.org. Yours sincerely, [name, role]
