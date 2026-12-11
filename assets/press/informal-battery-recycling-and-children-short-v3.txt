@@ -1,0 +1,49 @@
+Informal battery recycling and children
+
+Lead-Free Generation - article for republication
+Version: 11 December 2026
+Originally published: https://leadfreegeneration.org/updates/informal-battery-recycling-and-children/
+Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part. Credit line to print with the article:
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
+Short version (600-800 words) of the full article; figures and sources unchanged.
+
+---
+
+Millions of used car batteries are taken apart by hand and smelted in backyards and small workshops. The lead they contain does not stay in the workshop — it settles into the soil, dust and air where children live and play.
+
+“Fewer batteries broken open and smelted near homes means less lead where children live and play — that is the change we are working for.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+
+What a lead-acid battery is
+
+Almost every car, truck, motorbike and solar system that stores power uses a lead-acid battery. Inside a heavy plastic case are plates made of lead, bathed in sulphuric acid. A single car battery contains several kilograms of lead. When the battery can no longer hold a charge, that lead is still valuable — and that value is the reason used batteries are collected, traded and recycled all over the world.
+
+What informal recycling means
+
+Informal recycling means recycling that happens outside licensed, regulated facilities: in backyards, small workshops and open yards, without the controls that keep lead out of the air, soil and water. It ranges from a person collecting used batteries door to door, to a small yard breaking batteries open, to a crude furnace melting down the recovered lead.
+
+Why children nearby are exposed
+
+Children living near informal recycling are exposed through the ordinary routes by which lead enters a child's body: swallowing dust and soil, and breathing air. The furnace releases lead fumes into the air around the yard. The breaking and pouring spill lead dust and acid into the soil. A child playing on the ground picks it up on their hands and swallows it, and a child breathing the air near a smelter breathes it in.
+
+What the published numbers say
+
+The clearest published evidence that removing the source works comes from a clean-up in Viet Nam. In Đông Mai village, a clean-up and education programme cut the median blood lead level of children under six by 67% — from 40.4 to 13.3 µg/dL (Ericson et al., 2018). It is one village, and it does not prove that every clean-up will work the same way — but it shows that children's blood lead can fall substantially when the source is taken away.
+
+No blame — a safer livelihood
+
+The people who recycle batteries informally are not the cause of the problem; they are working in the only way available to them. More than 12 million people do this work, and for many of them it is their livelihood — the money that feeds their families. They need a safer livelihood, not blame. The work exists because used batteries have value, because licensed collection often does not reach them, and because no safer job has been offered.
+
+Sources
+
+- UNICEF and Pure Earth. The Toxic Truth: Children's exposure to lead pollution undermines a generation of potential (2020). https://www.unicef.org/reports/toxic-truth-childrens-exposure-to-lead-pollution-2020
+- World Health Organization. Lead poisoning and health (fact sheet, October 2025). https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health
+- World Health Organization (October 2026 release): 815 million children with blood lead at or above 5 µg/dL.
+- Ericson, B. et al. (2018). Đông Mai, Viet Nam: clean-up and education programme; median blood lead of children under six fell 67%, from 40.4 to 13.3 µg/dL. https://pubmed.ncbi.nlm.nih.gov/29154175/
+- United Nations Institute for Training and Research (UNITAR). Global Batteries Monitor (3 December 2026). https://unitar.org/about/news-stories/press/unitar-documents-huge-surge-waste-batteries-evs-renewables-digital-technologies-boom
+- Lead-Free Generation. What we do and Transparency (10 December 2026): programme targets and verified counts. https://leadfreegeneration.org
+
+About Lead-Free Generation
+Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+
+---
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
