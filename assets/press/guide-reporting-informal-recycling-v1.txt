@@ -1,0 +1,50 @@
+Reporting on informal battery recycling without blaming the recyclers
+
+Lead-Free Generation - guide for journalists
+Version: 11 December 2026
+Published at: https://leadfreegeneration.org/press/
+Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part. Credit line to print with the article:
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
+
+---
+
+Informal battery recycling poisons children, and it is also how millions of poor families eat. Both facts belong in the same story — without turning the workers into villains.
+
+“The recycler breaking a battery by hand is not the enemy of the child living beside the yard — often that child is his own. Blame the method and the missing system, not the man feeding his family.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+
+The scale, with sources
+
+More than 12 million people worldwide work in informal battery recycling (Pure Earth, via UNICEF and Pure Earth, The Toxic Truth, 2020). Up to 50% of lead-acid batteries in low- and middle-income countries are recycled informally — broken open and smelted in backyards and small workshops, outside licensed facilities (UNICEF and Pure Earth, 2020), a leading contributor to childhood lead poisoning there. Keep the attributions and years; do not upgrade “up to 50%” into “half of all batteries everywhere”.
+
+Who the recyclers are
+
+They are low-paid workers in a value chain, not criminals running it. Used batteries have value because the lead inside them has value; collectors and small workshops exist because that value reaches them and safer work often does not. The harm comes from the method — cases broken open by hand, acid poured out, lead smelted in open furnaces near homes — and the absence of a safer alternative, not from the people's character. Many live beside the yard; their own children breathe the same air.
+
+Language to avoid
+
+Do not call recyclers “polluters”, “poisoners” or “illegal operators” as a label for people. If an operation breaks a specific law, say which law and who enforces it; otherwise describe the work, not the worker. Avoid captions presenting a named worker as the cause of a child's illness — exposure usually has several sources. And do not write that recyclers “don't care”: you do not know that, and their own families bear the highest exposure.
+
+Ask about the system, not only the yard
+
+The questions that explain informal recycling are mostly not for the recycler. Where does formal collection fail to reach, and why? Who buys the recovered lead, and at what price? What responsibility do battery producers and importers carry for the batteries they sell — for example through producer-responsibility or take-back arrangements — and is it enforced? What safer work, protective equipment, health checks and income would let the same people stop smelting beside their homes? A story that only photographs the furnace and quotes the worker leaves the system that created the yard unexamined.
+
+Working safely and fairly on site
+
+Ask permission before photographing or filming, and explain where the material will appear. Do not identify children: no names, no school, no recognisable image of a child as a victim, and never stage a child beside a furnace for illustration. Do not publish a family's exact address where that could bring punishment rather than help. Keep visits short and upwind of smelting, wash hands and shoes afterwards, and never ask workers to repeat a dangerous step for the camera. A child's blood-lead result is private medical information, not a prop.
+
+Tell the clean-up story, not only the punishment story
+
+There is published evidence that removing the source works. In Đông Mai village in Viet Nam, a clean-up and education programme cut the median blood lead level of children under six by 67% — from 40.4 to 13.3 µg/dL (Ericson et al., 2018). That is one village, not a promise that every clean-up works the same way, and 13.3 µg/dL is still well above the 5 µg/dL level at which WHO says action is required (WHO, 2021). But it points reporting in the right direction: towards collection, licensed recycling, safer livelihoods and remediation — the changes that lower children's blood lead — rather than towards raids and blame that leave the batteries, and the poverty, exactly where they were.
+
+Sources
+
+- UNICEF and Pure Earth, The Toxic Truth (2020) — more than 12 million informal recyclers (Pure Earth, via The Toxic Truth); up to 50% of lead-acid batteries in low- and middle-income countries recycled informally.
+- Ericson, B. et al. (2018) — Đông Mai, Viet Nam: median blood lead in children under six fell 67%, from 40.4 to 13.3 µg/dL, after clean-up.
+- World Health Organization, Guideline for clinical management of exposure to lead (2021) — identify and end the source of exposure at blood lead of 5 µg/dL or more.
+- World Health Organization, Lead poisoning and health (fact sheet, October 2025) — no known safe level of lead exposure.
+
+About Lead-Free Generation
+Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+
+---
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
