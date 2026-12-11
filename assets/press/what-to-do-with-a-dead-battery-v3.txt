@@ -1,6 +1,7 @@
 What to do with a dead battery
 
 Lead-Free Generation - article for republication
+Version: 11 December 2026
 Originally published: https://leadfreegeneration.org/updates/what-to-do-with-a-dead-battery/
 Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part. Credit line to print with the article:
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
@@ -9,13 +10,13 @@ Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
 
 A car or motorbike battery that no longer holds a charge is not household waste. It contains lead and sulphuric acid, and it needs to go to a retailer or a licensed collection point — whole, upright and unopened.
 
-“A dead battery should stay whole, closed and upright until it reaches a retailer or licensed collection point. Lead poisoning begins with the battery, so that is where we begin.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+“A dead battery should stay whole, closed and upright until it reaches a retailer or licensed collection point. That simple trip is prevention a household can do today.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
 
-A lead-acid battery is the heavy box under the bonnet of a car, or under the seat of a motorbike. It holds its charge with lead plates sitting in sulphuric acid. When it can no longer start the vehicle, it is finished as a battery — but it is not finished as a hazard. A dead battery can still carry enough charge to give a shock or start a fire, and the acid inside can burn skin and eyes. It also still contains lead, which is worth recovering and dangerous to leave lying around. The good news is that a used battery is a hazardous item a household can deal with in a straightforward way, because the route from your home to a proper recycler is short and well established.
+A lead-acid battery is the heavy box under the bonnet of a car, or under the seat of a motorbike. It holds its charge with lead plates sitting in sulphuric acid. When it can no longer start the vehicle, it is finished as a battery — but it is not finished as a hazard. A dead battery can still carry enough charge to give a shock or start a fire, and the acid inside can burn skin and eyes. It also still contains lead, which is worth recovering and dangerous to leave lying around. The good news is that a used battery is a hazardous item a household can deal with in a straightforward way, because in many places the route from your home to a proper recycler is short and well established — though, as this article notes below, that is not yet true everywhere.
 
 First, leave it alone until you are ready
 
-Do not break a battery open, drain it, or take it apart. That is the first rule in this article, and it applies even to a battery that looks completely dead. Breaking a battery open releases lead dust and acid. In many parts of the world, informal battery breaking is a leading cause of childhood lead poisoning: in the suburbs of Dakar, Senegal, between November 2007 and March 2008, the informal breaking and melting of used car batteries poisoned a whole neighbourhood and killed 18 children (Haefliger et al., 2009). That was industrial-scale breaking done for a living, not a single household battery — but the chemistry is the same, and the rule is the same. The breaking and the melting belong at a licensed recycler, not at home.
+Do not break a battery open, drain it, or take it apart. That is the first rule in this article, and it applies even to a battery that looks completely dead. Breaking a battery open releases lead dust and acid. In many parts of the world, informal battery breaking is described by UNICEF and Pure Earth as a leading contributor to childhood lead poisoning (UNICEF and Pure Earth, 2020): in the suburbs of Dakar, Senegal, between November 2007 and March 2008, the informal breaking and melting of used car batteries poisoned a whole neighbourhood and killed 18 children (Haefliger et al., 2009). That was industrial-scale breaking done for a living, not a single household battery — but the chemistry is the same, and the rule is the same. The breaking and the melting belong at a licensed recycler, not at home.
 
 If you have to remove the battery from the vehicle yourself, follow the vehicle's manual. Wear eye protection and gloves, and take off metal jewellery. Disconnect the negative cable first, then the positive, and lift the battery straight up, keeping it upright. Do not lift it by its terminals. If you are unsure at any point, ask a mechanic to remove it for you. Do not leave a battery sitting at home for months: the longer it sits, the more likely it is to leak, to be knocked over, or to be picked up by a child. Plan to move it on within a few days.
 
@@ -37,7 +38,7 @@ If informal collection is the only option where you live, ask the buyer directly
 
 Different batteries, different routes
 
-Not every battery in a household is a lead-acid battery, and the routes differ. Small rechargeable batteries — from phones, laptops, power tools and torches — should also never go in the bin: tape over their terminals, or put each one in its own plastic bag, and take them to a battery recycler or a hazardous waste collection point (US EPA, 2026). Ordinary single-use alkaline batteries can go in household waste in most communities, though the EPA still recommends sending them to a recycler where one exists. The large drive battery of an electric or hybrid car is not a do-it-yourself item at all: contact the dealer, the manufacturer or a specialist handler, and do not try to remove it yourself (US EPA, 2026).
+Not every battery in a household is a lead-acid battery, and the routes differ. Small rechargeable batteries — from phones, laptops, power tools and torches — should also never go in the bin: tape over their terminals, or put each one in its own plastic bag, and take them to a battery recycler or a hazardous waste collection point (US EPA, 2026). In the United States, ordinary single-use alkaline batteries can go in household waste in most communities, though the EPA still recommends sending them to a recycler where one exists. Rules differ by country — check your local authority; where no licensed collection exists yet, keep the battery whole, upright and out of children's reach until one is available. The large drive battery of an electric or hybrid car is not a do-it-yourself item at all: contact the dealer, the manufacturer or a specialist handler, and do not try to remove it yourself (US EPA, 2026).
 
 Motorbike batteries, boat batteries and the batteries in solar home systems are lead-acid batteries, and the same rules apply to them: keep them whole and upright, and take them to a retailer or a licensed collection point.
 
@@ -53,9 +54,13 @@ A dead battery is a small job done well, and a serious problem done badly. The d
 
 Sources
 
+- UNICEF and Pure Earth. The Toxic Truth: Children's exposure to lead pollution undermines a generation of potential (2020). https://www.unicef.org/reports/toxic-truth-childrens-exposure-to-lead-pollution-2020
 - Haefliger, P. et al. (2009) — Mass lead intoxication from informal used lead-acid battery recycling in Dakar, Senegal: 18 children died between November 2007 and March 2008; Environmental Health Perspectives, 117(10), 1535–1540.
 - US Environmental Protection Agency, Used Household Batteries (2026) — return used lead-acid batteries to a battery retailer or household hazardous waste collection programme; do not put them in household trash or municipal recycling bins; tape terminals of rechargeable batteries; contact the dealer or manufacturer for electric and hybrid vehicle drive batteries.
 - US Environmental Protection Agency, Advancing Sustainable Materials Management: 2018 Fact Sheet (2020) — about 2.9 million tons of lead-acid batteries recycled in the United States in 2018, a 99% recycling rate.
+
+About Lead-Free Generation
+Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

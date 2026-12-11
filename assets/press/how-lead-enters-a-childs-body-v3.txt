@@ -1,6 +1,7 @@
 How lead gets into a child's body
 
 Lead-Free Generation - article for republication
+Version: 11 December 2026
 Originally published: https://leadfreegeneration.org/updates/how-lead-enters-a-childs-body/
 Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part. Credit line to print with the article:
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
@@ -25,7 +26,7 @@ Lead dust settles on floors, windowsills, toys and furniture. It comes from peel
 
 Soil matters in the same way. Children play in soil, dig in it, and swallow small amounts of it. Where soil is contaminated — near a smelter, a battery recycling yard, a mine, a road that once carried leaded petrol, or a house with peeling lead paint — that soil is a daily source of lead. Young children may absorb up to four to five times as much lead as adults from an ingested dose (WHO, October 2025), so the same handful of soil harms a small child far more than it harms an adult.
 
-Lead paint is a special case of this route, and it has its own article in this series. Paint that is peeling, chipping or flaking creates lead dust and chips that a child can swallow directly, or pick up on their hands. Sanding or burning old paint turns it into dust and fumes that can be swallowed and breathed in.
+Lead paint is a special case of this route. Paint that is peeling, chipping or flaking creates lead dust and chips that a child can swallow directly, or pick up on their hands. Sanding or burning old paint turns it into dust and fumes that can be swallowed and breathed in.
 
 Drinking water
 
@@ -61,6 +62,9 @@ Sources
 - World Health Organization (October 2026 release): 815 million children with blood lead at or above 5 µg/dL.
 - UNICEF and Pure Earth. The Toxic Truth: Children's exposure to lead pollution undermines a generation of potential (2020). https://www.unicef.org/reports/toxic-truth-childrens-exposure-to-lead-pollution-2020
 - Agency for Toxic Substances and Disease Registry (ATSDR), US Centers for Disease Control and Prevention. ToxFAQs: Lead (2007).
+
+About Lead-Free Generation
+Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

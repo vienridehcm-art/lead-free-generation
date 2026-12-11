@@ -1,6 +1,7 @@
 The global scale of childhood lead poisoning
 
 Lead-Free Generation - article for republication
+Version: 11 December 2026
 Originally published: https://leadfreegeneration.org/updates/the-global-scale-of-childhood-lead-poisoning/
 Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part. Credit line to print with the article:
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
@@ -9,9 +10,9 @@ Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
 
 815 million children — roughly one child in three — carry lead in their blood at levels that call for action. This article sets out the size of the problem, in numbers, and what those numbers mean.
 
-“Behind a figure such as 815 million children are individual homes, workshops and batteries. Lead poisoning begins with the battery, so that is where we begin.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+“Behind a figure such as 815 million children are individual homes, workshops and batteries; our work starts with the battery in front of us.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
 
-Lead poisoning is a large health problem that most people have never heard of. It builds up quietly, child by child, in homes near smelters, in food cooked in a contaminated pot, in dust from a battery broken open in a backyard. Because low-level lead poisoning usually has no obvious symptoms, its scale was barely measured until UNICEF and Pure Earth published the first global analysis in 2020. This article brings those numbers together — what they are, where they come from, and what they mean.
+Lead poisoning is a large health problem that most people have never heard of. It builds up quietly, child by child, in homes near smelters, in food cooked in a contaminated pot, in dust from a battery broken open in a backyard. Because low-level lead poisoning usually has no obvious symptoms, its scale was barely measured until UNICEF and Pure Earth published a global analysis in 2020. This article brings those numbers together — what they are, where they come from, and what they mean.
 
 One child in three
 
@@ -45,7 +46,7 @@ Lead poisoning also carries a financial cost, and one figure gives its size. The
 
 Why the world is acting now
 
-The Partnership for a Lead-Free Future, launched on 23 September 2024 by UNICEF and USAID, brings together 26 countries and 38 partner organisations, with US$150 million in seed funding, behind a goal to end childhood lead poisoning by 2040 (Partnership for a Lead-Free Future, 2024). Lead-Free Generation supports that goal and claims no affiliation with the Partnership. The numbers in this article explain why it was set: 815 million children affected, 765 million IQ points lost in a single year, more than 3.5 million deaths associated with lead in a single year, and a cost measured in trillions.
+The Partnership for a Lead-Free Future, launched on 23 September 2024 by UNICEF and USAID, brought together, at its launch, 26 countries and 38 partner organisations, with US$150 million in seed funding, behind a goal to end childhood lead poisoning by 2040 (Partnership for a Lead-Free Future, 2024). Lead-Free Generation supports that goal and claims no affiliation with the Partnership. The numbers in this article explain why it was set: 815 million children affected, 765 million IQ points lost in a single year, more than 3.5 million deaths associated with lead in a single year, and a cost measured in trillions.
 
 None of those numbers is a reason for despair. Every one of them comes from sources that can be removed. Lead does not have to be in a child's blood. It is there because lead is used, released and recycled in ways that let it escape — and each of those ways can be changed. The scale of the problem is the scale of the opportunity: a preventable loss, and one that can be changed.
 
@@ -59,6 +60,9 @@ Sources
 - World Health Organization, Lead poisoning and health (fact sheet, October 2025) — no level of lead exposure known to be without harmful effects; children absorb four to five times as much lead as adults from an ingested dose; lead permanently affects brain development, IQ, attention and educational attainment.
 - World Health Organization (October 2026 release) — 815 million children with blood lead at or above 5 µg/dL.
 - World Health Organization, Guideline for clinical management of exposure to lead (2021) — identify and end the source of exposure at blood lead of 5 µg/dL or more.
+
+About Lead-Free Generation
+Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

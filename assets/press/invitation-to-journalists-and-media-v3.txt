@@ -1,6 +1,7 @@
 An invitation to journalists and the media
 
 Lead-Free Generation - article for republication
+Version: 11 December 2026
 Originally published: https://leadfreegeneration.org/updates/invitation-to-journalists-and-media/
 Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part. Credit line to print with the article:
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
@@ -21,9 +22,9 @@ Part of the reason is that lead poisoning is hard to photograph. A child with le
 
 What we can offer journalists
 
-We can offer access and evidence, not a press release. Our founder, Prof. Duong Van Sinh, is available for interview about the programme, the battery regeneration method, and the evidence behind it. We can share our test data: independent testing at ABTC in Ho Chi Minh City (24 November–6 December 2026) on 50 used 12V 70Ah batteries found the adaptive-pulse group reached Z ≤ 5.0 mΩ within 72 minutes in 25 of 25 batteries (100%), with recovered capacity of 65.69 Ah (93.8%), against 7 of 25 (28%) and 52.14 Ah (74.5%) in the control group. We publish a summary of that evidence openly, with its limits stated: 50 batteries, one laboratory, one battery type. The full report is available on request.
+Our first press release was issued on 11 December 2026 and is published on our Press page (leadfreegeneration.org/press/). We can also offer access and evidence. Our founder, Prof. Duong Van Sinh, is available for interview about the programme, the battery regeneration method, and the evidence behind it. We can share our test data: laboratory testing at ABTC in Ho Chi Minh City (24 November–6 December 2026) on 50 used 12V 70Ah batteries found the adaptive-pulse group reached an internal resistance (Z) of 5.0 mΩ or less within 72 minutes in 25 of 25 batteries (100%), with recovered capacity of 65.69 Ah (93.8%), against 7 of 25 (28%) and 52.14 Ah (74.5%) in the control group. Independent verification of the test file is still pending. We publish a summary of that evidence openly, with its limits stated: 50 batteries, one laboratory, one battery type. The full report is available on request.
 
-We can also point you to the published sources behind every figure we use, so you can check them yourself rather than taking our word for it. And we will answer difficult questions — including questions about what we have not yet done. As of 10 December 2026, we have screened 0 children, signed 0 country partnerships and received 0 grants. Our targets — 1,000,000 batteries regenerated and 500,000 tonnes of CO2e avoided by 2030 — are targets, not achievements, and we will not present them as anything else.
+We can also point you to the published sources behind every figure we use, so you can check them yourself rather than taking our word for it. And we will answer difficult questions — including questions about what we have not yet done. As of 10 December 2026, we have screened 0 children, signed 0 country partnerships and received 0 grants. Our targets — 1,000,000 batteries regenerated and 500,000 tonnes of CO₂e (carbon dioxide equivalent) avoided by 2030 — are targets, not achievements, and we will not present them as anything else.
 
 What we will not do
 
@@ -33,15 +34,18 @@ We also ask journalists to take care with children. Any reporting that involves 
 
 How to get in touch
 
-Write to us through the contact form at leadfreegeneration.org/contact/. Tell us who you are, which outlet you work for, and what you are working on. We aim to reply promptly to media enquiries, and we will say plainly if we cannot help with a particular request or if we do not have the information you need.
+Write to us at contact@leadfreegeneration.org (subject: Press), or through the contact form at leadfreegeneration.org/contact/. Tell us who you are, which outlet you work for, and what you are working on. We aim to reply promptly to media enquiries, and we will say plainly if we cannot help with a particular request or if we do not have the information you need.
 
 Sources
 
 - World Health Organization (October 2026) — 815 million children with blood lead ≥ 5 µg/dL.
 - World Health Organization, Lead poisoning fact sheet (updated 10 June 2026) — more than 3.5 million deaths globally in 2023 attributed to lead exposure (IHME/GBD 2023).
 - Larsen and Sánchez-Triana, The Lancet Planetary Health (2023) — 765 million IQ points lost by children under five to lead in 2019 (modelled estimate, GBD 2019 data).
-- ABTC test report, Run 1 + A/B 50 batteries, 24 November–6 December 2026 — 25 of 25 (100%) vs 7 of 25 (28%) reaching Z ≤ 5.0 mΩ within 72 minutes; recovered capacity 65.69 Ah (93.8%) vs 52.14 Ah (74.5%).
-- Lead-Free Generation, Evidence page (leadfreegeneration.org, 10 December 2026) — current status: 0 children screened, 0 country partnerships signed, 0 grants received; targets of 1,000,000 batteries and 500,000 t CO2e by 2030.
+- ABTC test report, Run 1 + A/B 50 batteries, 24 November–6 December 2026 — 25 of 25 (100%) vs 7 of 25 (28%) reaching an internal resistance (Z) of 5.0 mΩ or less within 72 minutes; recovered capacity 65.69 Ah (93.8%) vs 52.14 Ah (74.5%).
+- Lead-Free Generation, Evidence page (leadfreegeneration.org, 10 December 2026) — current status: 0 children screened, 0 country partnerships signed, 0 grants received; targets of 1,000,000 batteries and 500,000 t CO₂e by 2030.
+
+About Lead-Free Generation
+Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

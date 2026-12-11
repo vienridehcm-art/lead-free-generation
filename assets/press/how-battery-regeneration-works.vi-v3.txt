@@ -1,6 +1,7 @@
 Tái sinh ắc quy hoạt động như thế nào, nói bằng lời dễ hiểu
 
 Lead-Free Generation - bài viết cho báo đăng lại
+Phiên bản: 11 tháng 12 năm 2026
 Đăng lần đầu: https://leadfreegeneration.org/updates/how-battery-regeneration-works/
 Giấy phép: CC BY 4.0 - đăng lại miễn phí, kể cả trên báo thương mại, toàn bộ hoặc một phần. Dòng ghi nguồn in kèm bài:
 Nguồn: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
@@ -25,7 +26,7 @@ Tái sinh, theo cách Lead-Free Generation mô tả, gồm bốn bước.
 
 2. Phục hồi. Một ắc quy ứng viên được xử lý bằng một chuỗi xung điện có kiểm soát. Các xung được tạo ra bởi một máy được chế tạo cho mục đích này, theo phương pháp được bảo hộ bởi Bằng sáng chế Việt Nam số 23009, do Prof. Duong Van Sinh nắm giữ. Bằng sáng chế bảo hộ phương pháp và dải tần số mà nó sử dụng — 75 đến 120 kilohertz (kHz) — và chỉ có hiệu lực tại Việt Nam. Thiết kế của chính chiếc máy không được công bố: mạch điện là bí mật thương mại không được tiết lộ, và bài viết này không mô tả nó. Điều quan trọng đối với người đọc là nguyên lý, không phải hệ thống dây dẫn: ắc quy được xử lý bằng điện, tại chỗ, mà không bị mở ra, và axit không bị lấy ra hay thay thế.
 
-3. Xác minh. Sau khi xử lý, ắc quy được đo lại, bằng cùng các phép kiểm tra như trước. Một ắc quy chỉ được tính là đã tái sinh nếu các số đo của nó đáp ứng một tiêu chuẩn cố định — trong công việc phòng thí nghiệm được mô tả dưới đây, tiêu chuẩn đó là điện trở trong từ 5.0 milliohms (mΩ) trở xuống, đạt được trong vòng 72 phút, cùng với dung lượng thu hồi được đo lường. Một ắc quy không đáp ứng tiêu chuẩn sẽ không được đưa trở lại sử dụng.
+3. Xác minh. Sau khi xử lý, ắc quy được đo lại, bằng cùng các phép kiểm tra như trước. Một ắc quy chỉ được tính là đã tái sinh nếu các số đo của nó đáp ứng một tiêu chuẩn cố định — trong công việc phòng thí nghiệm được mô tả dưới đây, tiêu chuẩn đó là điện trở trong từ 5,0 milliohms (mΩ) trở xuống, đạt được trong vòng 72 phút, cùng với dung lượng thu hồi được đo lường. Một ắc quy không đáp ứng tiêu chuẩn sẽ không được đưa trở lại sử dụng.
 
 4. Đưa trở lại sử dụng. Một ắc quy vượt qua xác minh sẽ trở lại sử dụng — ví dụ, trong một phương tiện hoặc một hệ thống điện dự phòng. Nó vẫn là một ắc quy đã qua sử dụng, và một ngày nào đó nó vẫn sẽ đến cuối vòng đời. Khi điều đó xảy ra, nó phải được thu gom và tái chế an toàn. Tái sinh trì hoãn ngày đó; nó không loại bỏ ngày đó.
 
@@ -45,13 +46,13 @@ Kết quả tái sinh duy nhất mà Lead-Free Generation đã đo lường cho 
 
 Kết quả, nhận được ngày 10 tháng 12 năm 2026, là:
 
-- Trong nhóm xung thích ứng, 25/25 ắc quy (100%) đạt điện trở trong từ 5.0 mΩ trở xuống trong vòng 72 phút, với dung lượng thu hồi 65.69 Ah (93.8% dung lượng định mức).
-- Trong nhóm đối chứng, 7/25 ắc quy (28%) đạt cùng tiêu chuẩn, với dung lượng thu hồi 52.14 Ah (74.5%).
+- Trong nhóm xung thích ứng, 25/25 ắc quy (100%) đạt điện trở trong từ 5,0 mΩ trở xuống trong vòng 72 phút, với dung lượng thu hồi 65,69 Ah (93,8% dung lượng định mức).
+- Trong nhóm đối chứng, 7/25 ắc quy (28%) đạt cùng tiêu chuẩn, với dung lượng thu hồi 52,14 Ah (74,5%).
 Đây là kết quả đo lường từ một phòng thí nghiệm, một loại ắc quy, và 50 ắc quy. Kiểm chứng độc lập đối với hồ sơ thử nghiệm vẫn đang chờ trước khi các kết quả này được sử dụng trong bất kỳ hồ sơ nộp nào, và chưa có nghiên cứu bình duyệt nào của chính chương trình được công bố. Các kết quả cho thấy những ắc quy được xử lý hoạt động tốt hơn trong thử nghiệm này. Tự chúng, chúng không chứng minh có bao nhiêu ắc quy có thể được tái sinh trong các xưởng thực tế, ắc quy đã tái sinh bền được bao lâu khi sử dụng, hay có bao nhiêu trẻ em sẽ được bảo vệ. Đó là những câu hỏi riêng, và chúng cần bằng chứng riêng.
 
 Chương trình hướng tới điều gì — và điều gì chương trình chưa làm được
 
-Mục tiêu của Lead-Free Generation là tái sinh 1,000,000 ắc quy vào năm 2030 và tránh 500,000 tấn carbon dioxide tương đương (CO₂e) vào năm 2030. Đây là các mục tiêu, không phải kết quả. Để nói rõ tình hình hiện nay: 0 ắc quy đã được tái sinh theo tiêu chuẩn quốc tế của chương trình, 0 trẻ em đã được sàng lọc, và 0 quan hệ đối tác quốc gia đã được ký kết. Chương trình do RIDES chủ trì và chưa phải là một tổ chức phi lợi nhuận đã đăng ký. Chưa có khoản tài trợ nào được nhận.
+Mục tiêu của Lead-Free Generation là tái sinh 1.000.000 ắc quy vào năm 2030 và tránh 500.000 tấn carbon dioxide tương đương (CO₂e) vào năm 2030. Đây là các mục tiêu, không phải kết quả. Để nói rõ tình hình hiện nay: 0 ắc quy đã được tái sinh trong vận hành thực tế theo chương trình (công việc tại ABTC nêu trên là thử nghiệm phòng thí nghiệm, chưa phải tái sinh trong vận hành), 0 trẻ em đã được sàng lọc, và 0 quan hệ đối tác quốc gia đã được ký kết. Chương trình do RIDES chủ trì và chưa phải là một tổ chức phi lợi nhuận đã đăng ký. Chưa có khoản tài trợ nào được nhận.
 
 Sự trung thực đó là một phần của ý nghĩa. Một ắc quy thực sự được phục hồi và xác minh là một điều có thật, hữu ích — nhưng khẳng định đó chỉ có ý nghĩa nếu việc kiểm tra là thật, tiêu chuẩn được cố định từ trước, và các trường hợp thất bại được báo cáo cùng với các trường hợp thành công. Đó là tiêu chuẩn mà chương trình này tự đặt ra cho mình, và là tiêu chuẩn để đánh giá các kết quả tương lai của nó.
 
@@ -60,6 +61,9 @@ Nguồn
 - Báo cáo thử nghiệm ABTC, Run 1 + A/B 50 ắc quy (24 tháng 11 – 6 tháng 12 năm 2026), nhận ngày 10 tháng 12 năm 2026. Báo cáo đầy đủ có sẵn theo yêu cầu.
 - UNICEF and Pure Earth, The Toxic Truth: Children's Exposure to Lead Pollution and the Promise of Prevention (2020). https://www.unicef.org/reports/toxic-truth-childrens-exposure-to-lead-pollution-2020
 - Lead-Free Generation, trang Evidence và trang Sources, leadfreegeneration.org.
+
+Giới thiệu Lead-Free Generation
+Được sáng lập năm 2026 bởi Prof. Duong Van Sinh, nhà khoa học môi trường Việt Nam, Giám đốc R&D và nhà sáng chế công nghệ tái sinh ắc quy bằng xung điện theo Bằng sáng chế Việt Nam 23009. Lead-Free Generation thuộc RIDES, một pháp nhân Việt Nam hiện hữu, và đang hướng tới đăng ký độc lập; chương trình chưa đăng ký độc lập. Tìm hiểu thêm: leadfreegeneration.org · Liên hệ báo chí: contact@leadfreegeneration.org
 
 ---
 Nguồn: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

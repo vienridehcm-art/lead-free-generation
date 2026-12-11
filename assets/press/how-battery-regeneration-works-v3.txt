@@ -1,6 +1,7 @@
 How battery regeneration works, in plain language
 
 Lead-Free Generation - article for republication
+Version: 11 December 2026
 Originally published: https://leadfreegeneration.org/updates/how-battery-regeneration-works/
 Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part. Credit line to print with the article:
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
@@ -51,7 +52,7 @@ These are measured results from one laboratory, one battery type, and 50 batteri
 
 What the programme aims to do — and what it has not done
 
-Lead-Free Generation's targets are to regenerate 1,000,000 batteries by 2030 and to avoid 500,000 tonnes of carbon dioxide equivalent (CO₂e) by 2030. These are targets, not results. To be clear about where things stand today: 0 batteries have been regenerated under the programme's international standard, 0 children have been screened, and 0 country partnerships have been signed. The programme is hosted by RIDES and is not yet a registered non-profit. No grants have been received.
+Lead-Free Generation's targets are to regenerate 1,000,000 batteries by 2030 and to avoid 500,000 tonnes of carbon dioxide equivalent (CO₂e) by 2030. These are targets, not results. To be clear about where things stand today: 0 batteries have been regenerated in service under the programme yet (the ABTC work above was a laboratory test, not in-service regeneration), 0 children have been screened, and 0 country partnerships have been signed. The programme is hosted by RIDES and is not yet a registered non-profit. No grants have been received.
 
 That honesty is part of the point. A battery that is genuinely restored and verified is a real, useful thing — but the claim only means something if the testing is real, the standard is fixed in advance, and the failures are reported alongside the successes. That is the standard this programme holds itself to, and the standard against which its future results should be judged.
 
@@ -60,6 +61,9 @@ Sources
 - ABTC test report, Run 1 + A/B 50 batteries (24 November – 6 December 2026), received 10 December 2026. Full report available on request.
 - UNICEF and Pure Earth, The Toxic Truth: Children's Exposure to Lead Pollution and the Promise of Prevention (2020). https://www.unicef.org/reports/toxic-truth-childrens-exposure-to-lead-pollution-2020
 - Lead-Free Generation, Evidence page and Sources page, leadfreegeneration.org.
+
+About Lead-Free Generation
+Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

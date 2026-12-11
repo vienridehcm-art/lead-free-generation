@@ -1,6 +1,7 @@
 Myths about lead poisoning
 
 Lead-Free Generation - article for republication
+Version: 11 December 2026
 Originally published: https://leadfreegeneration.org/updates/myths-about-lead-poisoning/
 Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part. Credit line to print with the article:
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
@@ -35,7 +36,7 @@ Myth 4: "Chelation fixes everything"
 
 Chelation is a medical treatment in which a drug binds to lead in the blood and carries it out of the body. It sounds like a cure: remove the lead, undo the damage. For children with very high blood lead levels, chelation can be life-saving, and it remains part of medical care for severe poisoning under a doctor's supervision.
 
-But chelation does not undo the harm lead has already done to a child's brain. That was shown by the largest trial ever run on the question. The Treatment of Lead-Exposed Children (TLC) trial, published in the New England Journal of Medicine in 2001, enrolled 780 children aged 12 to 33 months with blood lead levels of 20 to 44 µg/dL, and gave half of them the chelator succimer and half a placebo. The drug lowered blood lead — in the first six months, treated children's levels were on average 4.5 µg/dL lower than the placebo group's. But when the children were tested again at 36 months, there was no improvement in IQ, cognition or behaviour. The authors concluded that chelation therapy is not indicated for children with blood lead levels below 45 µg/dL (Rogan et al., 2001).
+But chelation does not undo the harm lead has already done to a child's brain. That was shown by a large randomised trial, the Treatment of Lead-Exposed Children (TLC) trial, published in the New England Journal of Medicine in 2001, enrolled 780 children aged 12 to 33 months with blood lead levels of 20 to 44 µg/dL, and gave half of them the chelator succimer and half a placebo. The drug lowered blood lead — in the first six months, treated children's levels were on average 4.5 µg/dL lower than the placebo group's. But when the children were tested again at 36 months, there was no improvement in IQ, cognition or behaviour. The authors concluded that chelation therapy is not indicated for children with blood lead levels below 45 µg/dL (Rogan et al., 2001).
 
 Myth 5: "Lead poisoning is a problem of the past"
 
@@ -45,7 +46,7 @@ It was not. More than 3.5 million deaths globally in 2023 were attributed to lea
 
 Myth 6: "Below 5 µg/dL, a child is safe"
 
-The number 5 µg/dL appears everywhere in lead work, and it is often misunderstood. It is the threshold the WHO uses to trigger action: at or above 5 µg/dL, find the source and stop the exposure (WHO, 2021). It is also close to the figure used by Lead-Free Generation as its referral threshold.
+The number 5 µg/dL appears everywhere in lead work, and it is often misunderstood. It is the threshold the WHO uses to trigger action: at or above 5 µg/dL, find the source and stop the exposure (WHO, 2021). Lead-Free Generation uses the same 5 µg/dL figure as its referral threshold: the programme screens, advises and refers children to medical care; it does not diagnose or treat.
 
 But 5 µg/dL is not a safe level, and no authority presents it as one. In the United States, the CDC uses a blood lead reference value of 3.5 µg/dL for children, updated in 2021 — and the CDC states explicitly that this value is not health-based and is not a regulatory standard. It is simply the level above which a child has more lead in their blood than 97.5% of American children aged 1 to 5. In other words, it is a statistical marker, not a line between safe and unsafe.
 
@@ -66,6 +67,9 @@ Sources
 - US Centers for Disease Control and Prevention, Update of the blood lead reference value — United States, 2021, MMWR 70(43): 1509–1512 (2021).
 - US Environmental Protection Agency, Protect Your Family from Exposures to Lead (2026).
 - US Centers for Disease Control and Prevention / Agency for Toxic Substances and Disease Registry, Lead exposure and toxicity: information for health care professionals.
+
+About Lead-Free Generation
+Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
