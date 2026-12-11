@@ -1,0 +1,67 @@
+Lead in spices, cosmetics and traditional medicines
+
+Lead-Free Generation - article for republication
+Version: 11 December 2026
+Originally published: https://leadfreegeneration.org/updates/lead-in-spices-cosmetics-and-traditional-medicines/
+Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part. Credit line to print with the article:
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
+
+---
+
+Lead does not only come from batteries and paint. It can also hide in everyday things bought in a market or online: a spice, an eyeliner, a traditional remedy. This article explains how it gets there, who is most at risk, and what to look out for.
+
+“Lead does not only come from a battery or a wall. It can hide in a spice, an eyeliner or a remedy a family trusts, so labels and testing matter.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+
+Most people, asked where lead comes from, think of old paint, petrol or a battery smelter. Those are real sources. But lead also reaches children through things that look harmless and familiar: the turmeric in a family curry, the black eyeliner put on a baby's eyes, a traditional medicine taken to feel better. The lead gets there in three ways: it is added to improve colour, it is the main ingredient of a traditional preparation, or it contaminates a product nobody tested. Low-level lead poisoning usually has no obvious symptoms, so families often have no idea it is happening. The World Health Organization (WHO) states that there is no level of lead exposure known to be without harmful effects, and that young children can absorb four to five times as much lead as adults from the same ingested dose (WHO, 2025).
+
+Spices: when bright yellow means lead
+
+Turmeric should be yellow because of curcumin, the natural pigment in the root. But in parts of South Asia, some traders have added a bright yellow industrial pigment, lead chromate, to turmeric roots during polishing — to make dull roots look brighter and more attractive to buyers. UNICEF and Pure Earth reported in 2020 that lead chromate added to turmeric was contributing to raised blood lead levels in children and adults in Bangladesh, and that some samples exceeded the national limit by up to 500 times (UNICEF and Pure Earth, 2020).
+
+Bangladesh also shows that this problem can be fixed. After research by Stanford University and icddr,b (International Centre for Diarrhoeal Disease Research, Bangladesh) traced lead in people's blood to adulterated turmeric, the government acted: the Bangladesh Food Safety Authority inspected markets, penalised illegal colour mixing and trained turmeric mill owners. The share of market turmeric samples containing detectable lead fell from 47% in 2019 to 0% in 2021 (Pure Earth, Bangladesh case study, 2026). Loose, unlabelled spice powder sold in informal markets is the most likely to be adulterated, because nobody has tested it.
+
+Cosmetics: kohl, kajal and surma
+
+Kohl — also called kajal, surma, al-kahal or tiro — is a traditional black eyeliner used for thousands of years across Asia, North and West Africa and the Middle East, and in some families it is applied to the eyes of babies and young children. The United States Food and Drug Administration (FDA) explains that traditional kohl is often made by grinding galena, a mineral that is lead sulfide, into a fine powder — and that lead sulfide can sometimes make up more than half of the product by weight. The FDA does not permit kohl as a colour additive in cosmetics in the United States, and it recommends a maximum of 10 parts per million (ppm) of lead in externally applied cosmetics (FDA).
+
+That is not a theoretical risk. In 2025, Pure Earth bought 56 kohl, kajal and surma eyeliners sold in the United States, mostly from online marketplaces, and had them tested in a laboratory. More than half — 29 of 56 samples — contained lead above the FDA's recommended 10 ppm level. Nine samples contained more than 100,000 ppm of lead, and three contained more than 350,000 ppm. The highest reading, 380,000 ppm — 38% lead — was in a powder sold as "lead-free" (Pure Earth, 2025). Pure Earth notes this was a small scoping sample, not representative of the whole market — but it shows dangerous products are on sale, including ones labelled "lead-free" and ones marketed for children. Health authorities in the United States have also found high lead levels in some samples of sindoor, a red powder used in Hindu religious practice.
+
+Traditional medicines: some contain lead by design
+
+Some traditional and herbal medicines also carry lead — and in some cases the lead is not contamination at all. The California Department of Public Health explains that many Ayurvedic remedies have been found contaminated with lead, arsenic and mercury, and that some preparations, in the rasa shastra tradition, intentionally contain minerals and sometimes heavy metals (California Department of Public Health).
+
+The FDA warned consumers on 2 December 2025 that there are no FDA-approved Ayurvedic products, and that some unapproved Ayurvedic products can contain heavy metals such as lead, mercury and arsenic, typically without labelling them. An FDA laboratory test of a product sold online as Rheumacare found high levels of lead and mercury, as well as strychnine, brucine and arsenic (FDA, 2025).
+
+California's health department has documented cases of lead poisoning linked to Ayurvedic remedies, mostly in adults including pregnant women, but also in children and infants, with laboratory testing finding lead levels as high as 200,000 micrograms per gram in some remedies. One product sold as a tonic pill for babies, Balguti Kesaria, was found to contain 3,700 to 4,000 ppm of lead and was linked to lead poisoning in infants in several California counties (California Department of Public Health). But a remedy bought abroad or online, with no label and no testing, can carry a large dose of lead in every pill.
+
+Who is most at risk
+
+Children are at the centre of this story. Their brains are still developing, and lead can permanently reduce intelligence, shorten attention span and make learning harder, even at levels that cause no obvious illness (WHO, 2025). Small children also absorb more lead from what they swallow than adults do. These are daily exposures — a spice eaten every day, an eyeliner applied to a baby, a tonic given to an infant — so a small amount of lead, taken every day for months, adds up. Pregnant women are also at particular risk, because lead stored in bone can move back into the blood during pregnancy and reach the developing baby (WHO, 2021).
+
+What to look out for
+
+There is no home test that can reliably tell you whether a spice, cosmetic or medicine contains lead. But there are practical steps that reduce the risk:
+
+- Buy spices packaged and branded from regulated sellers, and be wary of loose, unlabelled powders from informal markets, especially turmeric that looks an unnaturally bright yellow.
+- Do not use traditional kohl, kajal or surma on children unless it is a regulated cosmetic product. Do not trust a "lead-free" claim on an unregulated product: Pure Earth's 2025 testing found the highest lead level in a product carrying exactly that label.
+- Treat unlabelled traditional medicines with caution, especially ones bought abroad or online, and especially any remedy given to a baby or a pregnant woman. Ask a qualified doctor or pharmacist before use.
+- If you think you or your child may have been exposed, ask a doctor about a blood lead test. WHO recommends identifying and ending the source of exposure for anyone with a blood lead level of 5 micrograms per decilitre (µg/dL) or more (WHO, 2021).
+Lead in food, cosmetics and medicines is not the largest source of childhood lead poisoning — informal battery recycling is far bigger — but it is one of the most easily missed, because it hides in things families trust.
+
+Sources
+
+- California Department of Public Health, Lead in Ayurvedic Remedies: A Warning to Clinicians — Ayurvedic remedies found with lead up to 200,000 micrograms per gram; Balguti Kesaria at 3,700–4,000 ppm linked to infant cases.
+- Pure Earth, Lead in Traditional Eyeliner: Sampling within the United States Cosmetics Market (2025) — 29 of 56 kohl, kajal and surma samples above the FDA's 10 ppm level; highest 380,000 ppm in a product labelled "lead-free".
+- Pure Earth, How Bangladesh Built a National Response to Address Lead Poisoning (case study, 2026) — lead in market turmeric fell from 47% of samples in 2019 to 0% in 2021.
+- UNICEF and Pure Earth, The Toxic Truth: Children's exposure to lead pollution undermines a generation of potential (2020) — lead chromate in turmeric contributing to raised blood lead; some samples exceeding the national limit by up to 500 times.
+- Shah, M. P. et al., "Lead Content of Sindoor, a Hindu Religious Powder and Cosmetic: New Jersey and India, 2014–2015", American Journal of Public Health (2017) — about one-third of 118 sindoor samples exceeded the FDA limit of 20 µg/g; maximum lead content above 300,000 µg/g.
+- U.S. Food and Drug Administration, Kohl, Kajal, Al-Kahal, or Surma: By Any Name, a Source of Lead Poisoning — traditional kohl made from galena (lead sulfide), sometimes more than half the product by weight; not permitted as a colour additive in U.S. cosmetics.
+- U.S. Food and Drug Administration, warning on unapproved Ayurvedic products (2 December 2025) — no FDA-approved Ayurvedic products; Rheumacare tested with high levels of lead and mercury.
+- World Health Organization, Lead poisoning and health (fact sheet, October 2025) — no level of lead exposure known to be without harmful effects; children absorb four to five times as much lead as adults from an ingested dose.
+- World Health Organization, Guideline for clinical management of exposure to lead (2021) — action to identify and end the source of exposure at blood lead of 5 µg/dL or more.
+
+About Lead-Free Generation
+Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+
+---
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

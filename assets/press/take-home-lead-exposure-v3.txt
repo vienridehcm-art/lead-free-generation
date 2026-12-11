@@ -1,0 +1,82 @@
+Take-home lead: when work follows a parent home
+
+Lead-Free Generation - article for republication
+Version: 11 December 2026
+Originally published: https://leadfreegeneration.org/updates/take-home-lead-exposure/
+Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part. Credit line to print with the article:
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
+
+---
+
+A parent who works with lead can carry it home on clothes, shoes and skin — and the person most harmed is often the child waiting at the door. This article explains how that happens, and what stops it.
+
+“Lead poisoning can begin at work and follow a parent home on clothes and shoes. Changing, washing and leaving work shoes outside protect the child waiting at the door.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+
+The dust that travels
+
+Lead does not stay at work. It is a fine dust, and it clings to almost everything: work clothes, shoes, skin, hair, gloves, tools, lunch boxes and car seats. A worker who has spent the day breaking batteries, smelting metal, sanding old paint or cutting lead pipe can walk out carrying lead on their body without knowing it — and carry it into the car, and into the home.
+
+This is called take-home lead. The US National Institute for Occupational Safety and Health (NIOSH) describes it plainly: "You can carry lead home from work on your skin, hair, clothes, shoes, and personal items. If this happens, it is called take-home lead and can contaminate your car and home" (NIOSH, Leave Lead at Work, 2023). And because lead does not break down, once it is in a car or a home it can stay there, as a source of exposure for everyone who lives there, for a long time.
+
+The jobs are ordinary: battery recycling and smelting, painting and paint removal, construction and demolition, plumbing and welding. In low- and middle-income countries, much of this work is informal, with no changing room, no shower and no laundry.
+
+Why children are the ones harmed
+
+The worker is exposed too. But the child at home is exposed in a worse way, for three reasons.
+
+First, small children live close to the floor. They crawl, they play on floors and carpets where dust settles, and they put their hands, toys and food in their mouths. Lead dust on a floor becomes lead in a child's mouth. The US Centers for Disease Control and Prevention (CDC) notes that lead poisoning has happened in children whose parents accidentally brought home lead dust (CDC, 2024).
+
+Second, children absorb more of the lead they swallow, and their developing brains are far more sensitive to it. Lead exposure in children can damage the brain and nervous system, slow growth and development, and cause hearing and speech problems (NIOSH, 2023). There is no level of lead exposure known to be without harmful effects (WHO, October 2025).
+
+Third, the exposure is invisible. A child with lead poisoning usually does not look or feel sick. There is no cough, no rash, no fever to warn a parent that something is wrong. The harm shows up later, in learning and behaviour — and by then it cannot be undone.
+
+The scale of the underlying risk is large. A review of published studies from 37 developing countries found that the average worker blood lead level was 47 micrograms per decilitre (µg/dL) in battery manufacturing plants and 64 µg/dL in battery recycling facilities (Gottesfeld and Pokhrel, 2011). For comparison, the World Health Organization recommends action to find and remove the source of exposure for anyone at or above 5 µg/dL (WHO, 2021). Workers carrying that much lead are carrying a serious risk home.
+
+How it happens, step by step
+
+Take-home lead is a chain, and it can be broken at any link.
+
+It starts at work, where lead dust settles on clothes and skin. It travels in the car, on the seat and the floor mat. It arrives at home on shoes walked across the living-room floor, on a work jacket hung over a chair, on hands that pick up a child before they are washed. Once inside, it spreads onto furniture, bedding and carpets, and into the washing machine when work clothes are washed with the family's clothes.
+
+Personal items matter too. A phone, a watch, car keys or a hat taken into the work area can all pick up lead dust — exactly the small objects a toddler may put in their mouth (NIOSH, 2023).
+
+What stops it
+
+The good news is that take-home lead is preventable. The steps below come from NIOSH and CDC guidance.
+
+Before work. Bring as few personal items to work as possible. Anything taken to work can pick up lead. Food and water are best brought in containers that can be thrown away at work (NIOSH, 2023).
+
+At work. Change into work clothes and shoes that stay at the workplace, and store clean clothes and personal items in a clean locker away from lead. Always wash hands with soap designed to remove lead before eating, drinking or touching your face, and eat only in approved places away from lead dust. Clean dust with wet methods or a vacuum with a high-efficiency particulate air (HEPA) filter — never dry sweep, and never use compressed air, which throws dust back into the air (NIOSH, 2023).
+
+Before leaving work. Change out of work clothes and shoes before getting into the car or going home, and put dirty work clothes and shoes in a plastic bag. Wash face and hands before leaving. If the workplace has a shower, use it; if it does not, shower and wash hair immediately on arriving home (CDC, 2024).
+
+At home. Never wear work shoes inside the home. Take them off outside and store them in a closed plastic bag. Wash work clothes separately from the family's clothes, and run the washing machine again afterwards to rinse out residual lead — or, better, have the employer wash work clothes at work. Clean floors and furniture often with wet methods or a HEPA-filter vacuum (CDC, 2024).
+
+Tell your doctor. Everyone in the household should tell their healthcare provider that they live with someone who works with lead — and parents should tell their children's doctors too (CDC, 2024).
+
+Two points deserve emphasis. First, keeping lead out of the home is easier than cleaning it up afterwards. NIOSH puts it bluntly: "Keeping lead out of your home and car is easier than cleaning it up. Cleaning up lead is hard and can be expensive" (NIOSH, 2023). Second, the steps only work if the workplace makes them possible — a worker cannot change or shower without the facilities.
+
+What this article does not cover
+
+This article is about children at home, not about training workers: how workers are trained and how workshops are run belong in separate articles.
+
+It is also worth saying plainly what this article is not based on. Lead-Free Generation has no workforce data of its own: no survey of workers, no interviews, no incident log, and no blood lead measurements from any workshop it works with. Nothing here describes conditions in any particular workplace, and no reader should assume it does.
+
+Why it matters for lead programmes
+
+Lead programmes usually focus on the child: the test, the result, the referral. Take-home lead is a reminder that the child's exposure often starts with an adult's working day — and that protecting the child can mean changing what happens at the end of a shift, in a car, and at a front door. The fix costs little: a change of clothes, a shower, a separate wash — if someone tells the family, and the workplace makes it possible.
+
+Sources
+
+- National Institute for Occupational Safety and Health (NIOSH), Leave Lead at Work (2023).
+- US Centers for Disease Control and Prevention, Protect your family and household from work-related lead (published 15 May 2024; updated 28 October 2026).
+- Gottesfeld, P., and Pokhrel, A. K., "Review: Lead exposure in battery manufacturing and recycling in developing countries and among children in nearby communities," Journal of Occupational and Environmental Hygiene 8(9): 520–532 (2011).
+- World Health Organization, Lead poisoning and health (fact sheet, October 2025). https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health
+- World Health Organization, Guideline for clinical management of exposure to lead (2021).
+- US Centers for Disease Control and Prevention / Agency for Toxic Substances and Disease Registry, Lead exposure and toxicity: information for health care professionals.
+
+About Lead-Free Generation
+Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+
+---
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
