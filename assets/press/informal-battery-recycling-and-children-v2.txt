@@ -9,6 +9,8 @@ Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
 
 Millions of used car batteries are taken apart by hand and smelted in backyards and small workshops. The lead they contain does not stay in the workshop — it settles into the soil, dust and air where children live and play.
 
+“Lead poisoning begins with the battery, so that is where we begin: fewer batteries broken open and smelted near homes means less lead where children live and play.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+
 What a lead-acid battery is
 
 Almost every car, truck, motorbike and solar system that stores power uses a lead-acid battery. Inside a heavy plastic case are plates made of lead, bathed in sulphuric acid. A single car battery contains several kilograms of lead. When the battery can no longer hold a charge, that lead is still valuable — and that value is the reason used batteries are collected, traded and recycled all over the world.

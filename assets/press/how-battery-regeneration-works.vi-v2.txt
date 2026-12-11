@@ -9,6 +9,8 @@ Nguồn: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
 
 Ắc quy chì-axit không nhất thiết phải bị nấu chảy ngay khi chúng ngừng giữ được điện. Nhiều chiếc có thể được kiểm tra, phục hồi và kiểm tra lại — rồi đưa trở lại sử dụng. Bài viết này giải thích quy trình đó là gì, không phải là gì, và những gì thực sự đã được đo lường cho đến nay.
 
+“Nhiễm độc chì bắt đầu từ ắc quy, vì vậy chúng tôi bắt đầu từ đó. Tái sinh gồm kiểm tra ban đầu, phục hồi và kiểm chứng sau phục hồi, thay vì đưa ắc quy thẳng đi nấu chảy; kết quả phòng thí nghiệm của chúng tôi vẫn đang chờ kiểm chứng độc lập.” — Prof. Duong Van Sinh, người sáng lập Lead-Free Generation
+
 Ắc quy hết điện không phải lúc nào cũng là ắc quy đã hỏng hẳn
 
 Ắc quy chì-axit lưu trữ năng lượng trong một phản ứng hóa học giữa các bản cực và axit bên trong. Theo thời gian, và đặc biệt sau những khoảng thời gian dài không được sử dụng hoặc chỉ được sạc một phần, ắc quy có thể mất khả năng giữ điện. Nó vẫn có thể còn nguyên vẹn — vỏ còn tốt, các bản cực không hư hại — nhưng không còn làm được công việc của mình. Ở nhiều nơi, chiếc ắc quy đó bị vứt bỏ hoặc gửi thẳng tới lò nấu chảy, nơi nó bị nấu chảy để thu hồi chì.

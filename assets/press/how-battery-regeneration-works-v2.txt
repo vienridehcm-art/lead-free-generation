@@ -9,6 +9,8 @@ Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
 
 Lead-acid batteries do not have to be melted down the moment they stop holding a charge. Many can be tested, restored and checked again — and returned to service. This article explains what that process is, what it is not, and what has actually been measured so far.
 
+“Lead poisoning begins with the battery, so that is where we begin. Regeneration tests, restores and verifies a battery instead of sending it straight to be melted down; our laboratory results are still awaiting independent verification.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+
 A battery that has gone flat is not always a dead battery
 
 A lead-acid battery stores energy in a chemical reaction between its plates and the acid inside it. Over time, and especially after long periods sitting unused or partly charged, a battery can lose its ability to hold a charge. It may still be sound — its case intact, its plates undamaged — but it can no longer do its job. In many places, that battery is thrown away or sent straight to a smelter, where it is melted down to recover the lead.
