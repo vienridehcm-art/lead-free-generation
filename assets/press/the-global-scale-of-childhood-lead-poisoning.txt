@@ -1,0 +1,62 @@
+The global scale of childhood lead poisoning
+
+Lead-Free Generation - article for republication
+Originally published: https://leadfreegeneration.org/updates/the-global-scale-of-childhood-lead-poisoning/
+Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part. Credit line to print with the article:
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
+
+---
+
+815 million children — roughly one child in three — carry lead in their blood at levels that call for action. This article sets out the size of the problem, in numbers, and what those numbers mean.
+
+Lead poisoning is a large health problem that most people have never heard of. It builds up quietly, child by child, in homes near smelters, in food cooked in a contaminated pot, in dust from a battery broken open in a backyard. Because low-level lead poisoning usually has no obvious symptoms, its scale was barely measured until UNICEF and Pure Earth published the first global analysis in 2020. This article brings those numbers together — what they are, where they come from, and what they mean.
+
+One child in three
+
+The headline figure is this: 815 million children worldwide — roughly one in three — have blood lead levels of 5 micrograms per decilitre (µg/dL) or more (WHO, October 2026). That figure is an estimate, not a count of children individually tested — no country has tested every child. The 5 µg/dL line is not a "safe" level. The World Health Organization states that there is no level of lead exposure known to be without harmful effects, and its 2021 clinical guideline recommends that the source of exposure should be identified and action taken to reduce or end it for anyone at or above 5 µg/dL (WHO, 2021; WHO, 2025). Below that level, harm is still possible: WHO notes that blood lead concentrations as low as 3.5 µg/dL have been associated with reduced intelligence in children.
+
+A note on the number: an earlier UNICEF and Pure Earth report (The Toxic Truth, 2020) gave about 800 million children; the WHO October 2026 release figure of 815 million supersedes it, so this article uses the newer figure throughout.
+
+Nearly half of the affected children live in South Asia (UNICEF and Pure Earth, 2020), and about 90% live in low- and middle-income countries. Lead poisoning is not evenly spread. It follows poverty, informal work and weak regulation — the places where a battery is most likely to be broken open by hand, where paint still contains lead, and where nobody is testing the water, the soil or the spice.
+
+What lead does to a child's brain
+
+The reason these numbers matter is what lead does inside a child's body. Young children are especially vulnerable: their brains and nervous systems are still developing, they absorb four to five times as much lead as adults from the same ingested dose, and their hand-to-mouth behaviour brings them into contact with contaminated dust and soil far more often (WHO, 2025). At very high levels, lead can cause coma, convulsions and death. At the lower levels most affected children experience, there may be no symptoms at all — and yet the damage is real and largely permanent. WHO states that lead can permanently affect children's brain development, resulting in reduced intelligence quotient (IQ), behavioural changes including reduced attention span and increased antisocial behaviour, and reduced educational attainment (WHO, 2025). Lead also causes anaemia, and later in life it contributes to high blood pressure, kidney damage and heart disease.
+
+765 million IQ points lost
+
+In 2019, children under five worldwide lost an estimated 765 million IQ points to lead exposure — and about 95% of that loss happened in low- and middle-income countries (World Bank, 2023, reported via Pure Earth). It means millions of children who learn more slowly, leave school earlier and earn less as adults than they otherwise would. Pure Earth, reporting the World Bank's analysis, notes that children in low- and middle-income countries lost on average 5.9 IQ points each (Pure Earth, via World Bank, 2023). These are modelled estimates, not measurements of individual children — but they point in the same direction: the loss is concentrated exactly where children already have the fewest opportunities.
+
+More than 3.5 million deaths
+
+Lead also kills. More than 3.5 million deaths globally in 2023 were attributed to lead exposure, primarily cardiovascular effects, according to the Institute for Health Metrics and Evaluation's Global Burden of Disease 2023 study, as reported by WHO in its lead fact sheet updated 10 June 2026 (IHME / Global Burden of Disease 2023, via WHO, 2026). Most of those deaths are in adults, from heart disease, stroke and kidney disease linked to long-term lead exposure. WHO has identified lead as one of ten chemicals of major public health concern (WHO, 2025).
+
+Where the lead comes from
+
+A single global number hides many different sources, and the mix changes from place to place. One of the largest is the informal recycling of lead-acid batteries — the ordinary batteries in cars, motorbikes and solar systems. Up to 50% of lead-acid batteries in low- and middle-income countries are recycled informally, broken open and smelted in backyards and small workshops (UNICEF and Pure Earth, 2020). More than 12 million people worldwide work in informal battery recycling (Pure Earth, via The Toxic Truth, 2020). They are not villains; they are people earning a living from the only work available, and their children breathe the same smoke and play in the same dust.
+
+Other sources matter in different places: lead paint, lead in spices and cosmetics, contaminated cookware and water pipes, mining and smelting, and lead in soil around old industrial sites. In Đông Mai village in Viet Nam, a clean-up and education programme cut the median blood lead level of children under six by 67% — from 40.4 to 13.3 µg/dL (Ericson et al., 2018). That single village shows that removing the source works — and that it has to be done where children live.
+
+The cost, in money
+
+Lead poisoning also carries a financial cost, and one figure gives its size. The World Bank estimated that lead exposure cost about USD 6 trillion in 2019 — 6.9% of global GDP (World Bank, 2023). That is a modelled estimate, not a counted sum of money spent: it combines the value of lost intelligence and lost earnings with the cost of disease and early death. It is included here only to show the scale of the loss.
+
+Why the world is acting now
+
+The Partnership for a Lead-Free Future, launched on 23 September 2024 by UNICEF and USAID, brings together 26 countries and 38 partner organisations, with US$150 million in seed funding, behind a goal to end childhood lead poisoning by 2040 (Partnership for a Lead-Free Future, 2024). Lead-Free Generation supports that goal and claims no affiliation with the Partnership. The numbers in this article explain why it was set: 815 million children affected, 765 million IQ points lost in a single year, more than 3.5 million deaths associated with lead in a single year, and a cost measured in trillions.
+
+None of those numbers is a reason for despair. Every one of them comes from sources that can be removed. Lead does not have to be in a child's blood. It is there because lead is used, released and recycled in ways that let it escape — and each of those ways can be changed. The scale of the problem is the scale of the opportunity: a preventable loss, and one that can be changed.
+
+Sources
+
+- Ericson, B. et al. (2018) — Đông Mai, Viet Nam: median blood lead in children under six fell 67%, from 40.4 to 13.3 µg/dL, after a clean-up and education programme.
+- Institute for Health Metrics and Evaluation, Global Burden of Disease 2023, via World Health Organization lead fact sheet (updated 10 June 2026) — more than 3.5 million deaths globally in 2023 attributed to lead exposure, primarily cardiovascular effects.
+- Partnership for a Lead-Free Future (launched 23 September 2024 by UNICEF and USAID) — goal to end childhood lead poisoning by 2040; 26 countries, 38 partner organisations, US$150 million in seed funding.
+- UNICEF and Pure Earth, The Toxic Truth: Children's exposure to lead pollution undermines a generation of potential (2020) — nearly half of affected children in South Asia; up to 50% of lead-acid batteries in low- and middle-income countries recycled informally; more than 12 million informal recyclers.
+- World Bank (2023), reported via Pure Earth — 765 million IQ points lost by children under five to lead in 2019, about 95% in low- and middle-income countries; lead exposure cost about USD 6 trillion in 2019, 6.9% of global GDP (modelled estimate).
+- World Health Organization, Lead poisoning and health (fact sheet, October 2025) — no level of lead exposure known to be without harmful effects; children absorb four to five times as much lead as adults from an ingested dose; lead permanently affects brain development, IQ, attention and educational attainment.
+- World Health Organization (October 2026 release) — 815 million children with blood lead at or above 5 µg/dL.
+- World Health Organization, Guideline for clinical management of exposure to lead (2021) — identify and end the source of exposure at blood lead of 5 µg/dL or more.
+
+---
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

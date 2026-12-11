@@ -1,0 +1,59 @@
+What to do with a dead battery
+
+Lead-Free Generation - article for republication
+Originally published: https://leadfreegeneration.org/updates/what-to-do-with-a-dead-battery/
+Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part. Credit line to print with the article:
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
+
+---
+
+A car or motorbike battery that no longer holds a charge is not household waste. It contains lead and sulphuric acid, and it needs to go to a retailer or a licensed collection point — whole, upright and unopened.
+
+A lead-acid battery is the heavy box under the bonnet of a car, or under the seat of a motorbike. It holds its charge with lead plates sitting in sulphuric acid. When it can no longer start the vehicle, it is finished as a battery — but it is not finished as a hazard. A dead battery can still carry enough charge to give a shock or start a fire, and the acid inside can burn skin and eyes. It also still contains lead, which is worth recovering and dangerous to leave lying around. The good news is that a used battery is a hazardous item a household can deal with in a straightforward way, because the route from your home to a proper recycler is short and well established.
+
+First, leave it alone until you are ready
+
+Do not break a battery open, drain it, or take it apart. That is the first rule in this article, and it applies even to a battery that looks completely dead. Breaking a battery open releases lead dust and acid. In many parts of the world, informal battery breaking is a leading cause of childhood lead poisoning: in the suburbs of Dakar, Senegal, between November 2007 and March 2008, the informal breaking and melting of used car batteries poisoned a whole neighbourhood and killed 18 children (Haefliger et al., 2009). That was industrial-scale breaking done for a living, not a single household battery — but the chemistry is the same, and the rule is the same. The breaking and the melting belong at a licensed recycler, not at home.
+
+If you have to remove the battery from the vehicle yourself, follow the vehicle's manual. Wear eye protection and gloves, and take off metal jewellery. Disconnect the negative cable first, then the positive, and lift the battery straight up, keeping it upright. Do not lift it by its terminals. If you are unsure at any point, ask a mechanic to remove it for you. Do not leave a battery sitting at home for months: the longer it sits, the more likely it is to leak, to be knocked over, or to be picked up by a child. Plan to move it on within a few days.
+
+Store it safely until you can move it
+
+Keep the battery upright, on a flat surface, somewhere dry and out of direct sun. Put it where children cannot reach it and where it cannot be knocked over — a garage floor or a shaded corner, not a bedroom or a kitchen. Do not stack anything heavy on it, and do not store it next to sparks, flames or a hot engine. If the battery has a cap, leave the cap on. If it is leaking or the case is cracked, set it upright inside a sturdy plastic container that acid cannot eat through, and do not carry it to an ordinary shop drop-off without calling first.
+
+Take it to a retailer or a collection point
+
+The standard route, recommended by the United States Environmental Protection Agency, is to return a used lead-acid battery to a battery retailer or to a local household hazardous waste collection programme (US EPA, 2026). It does not go in the household bin and it does not go in the curbside recycling bin. Many places ban lead-acid batteries from landfill outright.
+
+The simplest moment to do this is when you buy the replacement. Hand the old battery to the shop that sells you the new one. If a garage or mechanic is fitting the replacement for you, ask them to keep the old battery for recycling — that is part of their job. If you have an old battery and no purchase to make, call a battery retailer or your local waste authority and ask where to take it. Some retailers take old batteries without a purchase; others will point you to the nearest collection point. In rural areas, the collection point may be a municipal depot or a scheduled collection day rather than a shop, so check before you travel.
+
+This is also the route that makes the lead useful again. Lead-acid batteries are recycled at very high rates around the world: in the United States in 2018, about 2.9 million tons of lead-acid batteries were recycled, a recycling rate of 99% (US EPA, 2020). The lead, the plastic case and the acid can all be recovered at a proper recycling plant and made into new batteries. A battery handed to a retailer enters that system. A battery dumped in a ditch or handed to an unlicensed breaker does not.
+
+What if someone offers to buy it?
+
+If informal collection is the only option where you live, ask the buyer directly where the battery is going and whether the recycling is licensed. If they cannot answer, do not sell it to them. Contact your local authority and ask for the nearest licensed route, even if it takes longer.
+
+Different batteries, different routes
+
+Not every battery in a household is a lead-acid battery, and the routes differ. Small rechargeable batteries — from phones, laptops, power tools and torches — should also never go in the bin: tape over their terminals, or put each one in its own plastic bag, and take them to a battery recycler or a hazardous waste collection point (US EPA, 2026). Ordinary single-use alkaline batteries can go in household waste in most communities, though the EPA still recommends sending them to a recycler where one exists. The large drive battery of an electric or hybrid car is not a do-it-yourself item at all: contact the dealer, the manufacturer or a specialist handler, and do not try to remove it yourself (US EPA, 2026).
+
+Motorbike batteries, boat batteries and the batteries in solar home systems are lead-acid batteries, and the same rules apply to them: keep them whole and upright, and take them to a retailer or a licensed collection point.
+
+What to do if acid spills
+
+If acid leaks onto skin, wash the area with plenty of clean water for at least 15 minutes and remove any clothing that has been splashed. If it gets into eyes, rinse with clean water for at least 15 minutes and seek medical care promptly. If acid spills on the ground, keep children and animals away, do not touch it with bare hands, and call your local hazardous waste programme for advice. Do not try to neutralise a spill with household chemicals unless a professional tells you to.
+
+A short checklist
+
+Keep the battery whole, closed and upright. Store it out of children's reach and away from heat. Do not open it, drain it or break it apart. Take it to a battery retailer or a licensed collection point, ideally when you buy the replacement. Never put it in the bin, the curbside recycling, or a ditch. If it is cracked or leaking, put it in a sturdy plastic container and call ahead.
+
+A dead battery is a small job done well, and a serious problem done badly. The difference is one trip to the right place.
+
+Sources
+
+- Haefliger, P. et al. (2009) — Mass lead intoxication from informal used lead-acid battery recycling in Dakar, Senegal: 18 children died between November 2007 and March 2008; Environmental Health Perspectives, 117(10), 1535–1540.
+- US Environmental Protection Agency, Used Household Batteries (2026) — return used lead-acid batteries to a battery retailer or household hazardous waste collection programme; do not put them in household trash or municipal recycling bins; tape terminals of rechargeable batteries; contact the dealer or manufacturer for electric and hybrid vehicle drive batteries.
+- US Environmental Protection Agency, Advancing Sustainable Materials Management: 2018 Fact Sheet (2020) — about 2.9 million tons of lead-acid batteries recycled in the United States in 2018, a 99% recycling rate.
+
+---
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

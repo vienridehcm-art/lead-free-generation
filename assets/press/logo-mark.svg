@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Lead-Free Generation — a child protected in a green circle">
+  <!-- Deep green circle: protection, regeneration, life -->
+  <circle cx="60" cy="60" r="56" fill="#14532d"/>
+  <!-- Amber sun: warmth, life, a lead-free future -->
+  <circle cx="92" cy="28" r="9" fill="#f59e0b"/>
+  <!-- Child: head -->
+  <circle cx="60" cy="48" r="12" fill="#ffffff"/>
+  <!-- Child: shoulders -->
+  <path d="M34 96 A26 26 0 0 1 86 96 Z" fill="#ffffff"/>
+</svg>

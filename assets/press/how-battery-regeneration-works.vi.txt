@@ -1,0 +1,63 @@
+Tái sinh ắc quy hoạt động như thế nào, nói bằng lời dễ hiểu
+
+Lead-Free Generation - bài viết cho báo đăng lại
+Đăng lần đầu: https://leadfreegeneration.org/updates/how-battery-regeneration-works/
+Giấy phép: CC BY 4.0 - đăng lại miễn phí, kể cả trên báo thương mại, toàn bộ hoặc một phần. Dòng ghi nguồn in kèm bài:
+Nguồn: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
+
+---
+
+Ắc quy chì-axit không nhất thiết phải bị nấu chảy ngay khi chúng ngừng giữ được điện. Nhiều chiếc có thể được kiểm tra, phục hồi và kiểm tra lại — rồi đưa trở lại sử dụng. Bài viết này giải thích quy trình đó là gì, không phải là gì, và những gì thực sự đã được đo lường cho đến nay.
+
+Ắc quy hết điện không phải lúc nào cũng là ắc quy đã hỏng hẳn
+
+Ắc quy chì-axit lưu trữ năng lượng trong một phản ứng hóa học giữa các bản cực và axit bên trong. Theo thời gian, và đặc biệt sau những khoảng thời gian dài không được sử dụng hoặc chỉ được sạc một phần, ắc quy có thể mất khả năng giữ điện. Nó vẫn có thể còn nguyên vẹn — vỏ còn tốt, các bản cực không hư hại — nhưng không còn làm được công việc của mình. Ở nhiều nơi, chiếc ắc quy đó bị vứt bỏ hoặc gửi thẳng tới lò nấu chảy, nơi nó bị nấu chảy để thu hồi chì.
+
+Tái sinh là một hướng khác. Thay vì nấu chảy ắc quy, ắc quy được kiểm tra, xử lý, rồi kiểm tra lại. Nếu đạt, nó trở lại làm việc. Nếu không đạt, nó được gửi tới một đơn vị tái chế được cấp phép. Không điều gì trong quy trình thay đổi bản chất của ắc quy: nó vẫn là một ắc quy chì-axit đã qua sử dụng, và vẫn chứa chì và axit. Nó vẫn phải được xử lý cẩn thận, bởi những người đã được đào tạo, trong một xưởng phù hợp.
+
+Bốn bước: kiểm tra, phục hồi, xác minh, đưa trở lại sử dụng
+
+Tái sinh, theo cách Lead-Free Generation mô tả, gồm bốn bước.
+
+1. Kiểm tra. Ắc quy được kiểm tra và đo lường trước khi bất cứ điều gì được thực hiện với nó. Điện áp, điện trở trong — một thước đo tình trạng ắc quy, trong đó thấp hơn là tốt hơn — và dung lượng của nó được ghi lại. Lần kiểm tra đầu tiên này quan trọng vì nó quyết định liệu ắc quy có phải là ứng viên cho tái sinh hay không. Một ắc quy có vỏ nứt hoặc rò rỉ, thân phồng hoặc hư hại, hoặc thiếu axit thì không phải là ứng viên. Nó được gửi thẳng tới một đơn vị tái chế được cấp phép.
+
+2. Phục hồi. Một ắc quy ứng viên được xử lý bằng một chuỗi xung điện có kiểm soát. Các xung được tạo ra bởi một máy được chế tạo cho mục đích này, theo phương pháp được bảo hộ bởi Bằng sáng chế Việt Nam số 23009, do Prof. Duong Van Sinh nắm giữ. Bằng sáng chế bảo hộ phương pháp và dải tần số mà nó sử dụng — 75 đến 120 kilohertz (kHz) — và chỉ có hiệu lực tại Việt Nam. Thiết kế của chính chiếc máy không được công bố: mạch điện là bí mật thương mại không được tiết lộ, và bài viết này không mô tả nó. Điều quan trọng đối với người đọc là nguyên lý, không phải hệ thống dây dẫn: ắc quy được xử lý bằng điện, tại chỗ, mà không bị mở ra, và axit không bị lấy ra hay thay thế.
+
+3. Xác minh. Sau khi xử lý, ắc quy được đo lại, bằng cùng các phép kiểm tra như trước. Một ắc quy chỉ được tính là đã tái sinh nếu các số đo của nó đáp ứng một tiêu chuẩn cố định — trong công việc phòng thí nghiệm được mô tả dưới đây, tiêu chuẩn đó là điện trở trong từ 5.0 milliohms (mΩ) trở xuống, đạt được trong vòng 72 phút, cùng với dung lượng thu hồi được đo lường. Một ắc quy không đáp ứng tiêu chuẩn sẽ không được đưa trở lại sử dụng.
+
+4. Đưa trở lại sử dụng. Một ắc quy vượt qua xác minh sẽ trở lại sử dụng — ví dụ, trong một phương tiện hoặc một hệ thống điện dự phòng. Nó vẫn là một ắc quy đã qua sử dụng, và một ngày nào đó nó vẫn sẽ đến cuối vòng đời. Khi điều đó xảy ra, nó phải được thu gom và tái chế an toàn. Tái sinh trì hoãn ngày đó; nó không loại bỏ ngày đó.
+
+Tái sinh không phải là tái chế — và không phải là giải pháp cho mọi vấn đề
+
+Sẽ hữu ích nếu giữ ba điều này tách biệt.
+
+Nấu chảy làm tan chảy một ắc quy để thu hồi chì của nó. Đó là điểm kết thúc vòng đời của chiếc ắc quy đó, và khi được thực hiện kém — trong lửa hở hoặc lò thô sơ — nó là một trong những nguồn phơi nhiễm chì nguy hiểm nhất đối với trẻ em. Tới 50% ắc quy chì-axit ở các nước thu nhập thấp và trung bình được tái chế không chính thức (UNICEF và Pure Earth, The Toxic Truth, 2020), và việc tái chế không chính thức đó là một nguồn chính gây phơi nhiễm chì ở trẻ em.
+
+Tái sinh không phải là nấu chảy. Nó giữ ắc quy nguyên vẹn và tiếp tục được sử dụng lâu hơn, điều đó có nghĩa là ít ắc quy cần bị nấu chảy hơn trong một năm nhất định — với điều kiện ắc quy đã tái sinh thực sự hoạt động, và với điều kiện nó được thu gom an toàn khi cuối cùng nó hỏng.
+
+Nhưng tái sinh cũng không phải là giải pháp cho mọi vấn đề. Không phải mọi ắc quy đều có thể tái sinh. Những ắc quy bị hư hại vật lý, rò rỉ, hoặc đã bị sử dụng quá tệ không thể được cứu bằng xung điện, và giả vờ khác đi sẽ là nguy hiểm. Những ắc quy đó chỉ thuộc về các đơn vị tái chế được cấp phép. Tái sinh tự nó cũng không làm gì được đối với cách ắc quy được thu gom, điều kiện trong các xưởng, hay sự phơi nhiễm của trẻ em sống gần các địa điểm tái chế. Những vấn đề đó cần những câu trả lời riêng, và Lead-Free Generation làm việc về chúng một cách riêng biệt.
+
+Những gì thực sự đã được đo lường
+
+Kết quả tái sinh duy nhất mà Lead-Free Generation đã đo lường cho đến nay đến từ một thử nghiệm phòng thí nghiệm. Trong Run 1, được thực hiện tại ABTC ở Thành phố Hồ Chí Minh từ 24 tháng 11 đến 6 tháng 12 năm 2026, 50 ắc quy đã qua sử dụng loại 12V 70Ah được chia thành hai nhóm, mỗi nhóm 25 chiếc. Một nhóm nhận xử lý xung thích ứng; nhóm còn lại, nhóm đối chứng, thì không.
+
+Kết quả, nhận được ngày 10 tháng 12 năm 2026, là:
+
+- Trong nhóm xung thích ứng, 25/25 ắc quy (100%) đạt điện trở trong từ 5.0 mΩ trở xuống trong vòng 72 phút, với dung lượng thu hồi 65.69 Ah (93.8% dung lượng định mức).
+- Trong nhóm đối chứng, 7/25 ắc quy (28%) đạt cùng tiêu chuẩn, với dung lượng thu hồi 52.14 Ah (74.5%).
+Đây là kết quả đo lường từ một phòng thí nghiệm, một loại ắc quy, và 50 ắc quy. Kiểm chứng độc lập đối với hồ sơ thử nghiệm vẫn đang chờ trước khi các kết quả này được sử dụng trong bất kỳ hồ sơ nộp nào, và chưa có nghiên cứu bình duyệt nào của chính chương trình được công bố. Các kết quả cho thấy những ắc quy được xử lý hoạt động tốt hơn trong thử nghiệm này. Tự chúng, chúng không chứng minh có bao nhiêu ắc quy có thể được tái sinh trong các xưởng thực tế, ắc quy đã tái sinh bền được bao lâu khi sử dụng, hay có bao nhiêu trẻ em sẽ được bảo vệ. Đó là những câu hỏi riêng, và chúng cần bằng chứng riêng.
+
+Chương trình hướng tới điều gì — và điều gì chương trình chưa làm được
+
+Mục tiêu của Lead-Free Generation là tái sinh 1,000,000 ắc quy vào năm 2030 và tránh 500,000 tấn carbon dioxide tương đương (CO₂e) vào năm 2030. Đây là các mục tiêu, không phải kết quả. Để nói rõ tình hình hiện nay: 0 ắc quy đã được tái sinh theo tiêu chuẩn quốc tế của chương trình, 0 trẻ em đã được sàng lọc, và 0 quan hệ đối tác quốc gia đã được ký kết. Chương trình do RIDES chủ trì và chưa phải là một tổ chức phi lợi nhuận đã đăng ký. Chưa có khoản tài trợ nào được nhận.
+
+Sự trung thực đó là một phần của ý nghĩa. Một ắc quy thực sự được phục hồi và xác minh là một điều có thật, hữu ích — nhưng khẳng định đó chỉ có ý nghĩa nếu việc kiểm tra là thật, tiêu chuẩn được cố định từ trước, và các trường hợp thất bại được báo cáo cùng với các trường hợp thành công. Đó là tiêu chuẩn mà chương trình này tự đặt ra cho mình, và là tiêu chuẩn để đánh giá các kết quả tương lai của nó.
+
+Nguồn
+
+- Báo cáo thử nghiệm ABTC, Run 1 + A/B 50 ắc quy (24 tháng 11 – 6 tháng 12 năm 2026), nhận ngày 10 tháng 12 năm 2026. Báo cáo đầy đủ có sẵn theo yêu cầu.
+- UNICEF and Pure Earth, The Toxic Truth: Children's Exposure to Lead Pollution and the Promise of Prevention (2020). https://www.unicef.org/reports/toxic-truth-childrens-exposure-to-lead-pollution-2020
+- Lead-Free Generation, trang Evidence và trang Sources, leadfreegeneration.org.
+
+---
+Nguồn: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

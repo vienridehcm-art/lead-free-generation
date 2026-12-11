@@ -56,7 +56,8 @@
 - [Share knowledge](https://leadfreegeneration.org/get-involved/knowledge/): for researchers, laboratories and health agencies.
 - [Contact us](https://leadfreegeneration.org/contact/): one inbox for every country; the contact form and direct email.
 - [Frequently asked questions](https://leadfreegeneration.org/faq/): is LFG part of UNICEF or WHO, is it a registered non-profit, can a child be tested now, can an organisation run the programme, how is it funded, does battery regeneration actually work.
-- [Press](https://leadfreegeneration.org/press/): press enquiries, a one-page fact sheet with sourced figures, and the founder's biography. Press coverage so far: none yet.
+- [Press](https://leadfreegeneration.org/press/): press room — contact, fact sheet, founder biography, logo downloads, and articles newspapers may republish free under CC BY 4.0. Press coverage so far: none yet.
+- [Articles for republication](https://leadfreegeneration.org/press/republish/): eight ready-to-publish articles on childhood lead poisoning, free for newspapers to republish under CC BY 4.0 with attribution; plain-text downloads in English, four also in Vietnamese.
 - [Search](https://leadfreegeneration.org/search/): search every page and article on this site.
 - [Donate](https://leadfreegeneration.org/donate/): we cannot accept donations yet — no registered legal entity, no bank account, no charitable status.
 - [Financials](https://leadfreegeneration.org/financials/): no financials yet — no grants, no income, no expenditure, no audit.
@@ -347,6 +348,18 @@ Every page on this site, in every language, plus every article:
 - https://leadfreegeneration.org/ur/press/
 - https://leadfreegeneration.org/id/press/
 - https://leadfreegeneration.org/vi/press/
+- https://leadfreegeneration.org/press/republish/
+- https://leadfreegeneration.org/zh/press/republish/
+- https://leadfreegeneration.org/hi/press/republish/
+- https://leadfreegeneration.org/es/press/republish/
+- https://leadfreegeneration.org/fr/press/republish/
+- https://leadfreegeneration.org/ar/press/republish/
+- https://leadfreegeneration.org/bn/press/republish/
+- https://leadfreegeneration.org/pt/press/republish/
+- https://leadfreegeneration.org/ru/press/republish/
+- https://leadfreegeneration.org/ur/press/republish/
+- https://leadfreegeneration.org/id/press/republish/
+- https://leadfreegeneration.org/vi/press/republish/
 - https://leadfreegeneration.org/privacy/
 - https://leadfreegeneration.org/zh/privacy/
 - https://leadfreegeneration.org/hi/privacy/

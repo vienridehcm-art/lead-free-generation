@@ -1,0 +1,62 @@
+Informal battery recycling and children
+
+Lead-Free Generation - article for republication
+Originally published: https://leadfreegeneration.org/updates/informal-battery-recycling-and-children/
+Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part. Credit line to print with the article:
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
+
+---
+
+Millions of used car batteries are taken apart by hand and smelted in backyards and small workshops. The lead they contain does not stay in the workshop — it settles into the soil, dust and air where children live and play.
+
+What a lead-acid battery is
+
+Almost every car, truck, motorbike and solar system that stores power uses a lead-acid battery. Inside a heavy plastic case are plates made of lead, bathed in sulphuric acid. A single car battery contains several kilograms of lead. When the battery can no longer hold a charge, that lead is still valuable — and that value is the reason used batteries are collected, traded and recycled all over the world.
+
+What informal recycling means
+
+Informal recycling means recycling that happens outside licensed, regulated facilities: in backyards, small workshops and open yards, without the controls that keep lead out of the air, soil and water. It ranges from a person collecting used batteries door to door, to a small yard breaking batteries open, to a crude furnace melting down the recovered lead.
+
+UNICEF and Pure Earth describe the process plainly in The Toxic Truth (2020): workers in dangerous and often illegal recycling operations break open battery cases, spill acid and lead dust in the soil, and smelt the recovered lead in crude, open-air furnaces that emit toxic fumes poisoning the surrounding community. The battery is cut open, the acid is poured out — often onto the ground — the lead plates are pulled out, and the lead is melted in an open furnace. Each step releases lead: as dust when the case is broken, as fumes when the metal is smelted, and as waste left in the soil afterwards.
+
+Informal recycling is common. Up to 50% of lead-acid batteries in low- and middle-income countries are recycled informally — unsafely, in the informal economy — according to UNICEF and Pure Earth (2020). More than 12 million people worldwide recycle batteries informally (Pure Earth, via UNICEF and Pure Earth, 2020). The number of vehicles in these countries has risen sharply — a three-fold increase since 2000 (UNICEF and Pure Earth, 2020) — so the number of used batteries has risen with it.
+
+The waste stream is growing too. There were 15.6 million tonnes of waste batteries in 2024, and 6.7 million tonnes of them — 43% — had no record of safe treatment; the stream is expected to pass 22 million tonnes a year by 2030 (UNITAR, Global Batteries Monitor, 3 December 2026). Those figures cover all batteries, not only lead-acid ones.
+
+Why children nearby are exposed
+
+Children living near informal recycling are exposed through the ordinary routes by which lead enters a child's body: swallowing dust and soil, and breathing air. The furnace releases lead fumes into the air around the yard. The breaking and pouring spill lead dust and acid into the soil. A child playing on the ground picks it up on their hands and swallows it, and a child breathing the air near a smelter breathes it in.
+
+Exposure does not stop at the yard fence. Parents whose occupations involve working with lead often bring contaminated dust home on their clothes, hair, hands and shoes, thus inadvertently exposing their children (UNICEF and Pure Earth, 2020). A child can therefore be exposed even if they never go near the recycling yard — through a parent's clothes, through dust tracked into the house, and through soil and water contaminated by waste from the yard. There is no level of exposure to lead that is known to be without harmful effects (WHO, October 2025), and lead can permanently affect children's brain development.
+
+What the published numbers say
+
+The clearest published evidence that removing the source works comes from a clean-up in Viet Nam. In Đông Mai village, a clean-up and education programme cut the median blood lead level of children under six by 67% — from 40.4 to 13.3 µg/dL (Ericson et al., 2018). It is one village, and it does not prove that every clean-up will work the same way — but it shows that children's blood lead can fall substantially when the source is taken away.
+
+The global figures put that single result in context. 815 million children worldwide — roughly one in three — have blood lead levels of 5 µg/dL or more, the level at which WHO says action is required (WHO, October 2026). Informal battery recycling is described by UNICEF and Pure Earth as a leading contributor to lead poisoning in children living in low- and middle-income countries (UNICEF and Pure Earth, 2020) — one source among several, including lead paint, leaded pipes and contaminated soil, and one that is closely tied to where children live.
+
+No blame — a safer livelihood
+
+The people who recycle batteries informally are not the cause of the problem; they are working in the only way available to them. More than 12 million people do this work, and for many of them it is their livelihood — the money that feeds their families. They need a safer livelihood, not blame. The work exists because used batteries have value, because no licensed recycler collects them, and because no safer job has been offered.
+
+Blaming recyclers also misses where the lead escapes. The harm comes from the method — breaking cases open, spilling acid, smelting in open furnaces — not from the people doing it. Change the method and the workplace, and the same workers can earn a living without poisoning their children and neighbours. That is why the alternatives that matter are practical ones: keeping batteries out of backyards, regenerating batteries that can still be used so they never need smelting, and sending batteries that cannot be regenerated to licensed recyclers.
+
+Lead-Free Generation works on regeneration instead: testing used batteries, restoring the ones that can still serve, and returning them to use, so fewer reach a smelter. Its programme target is one million batteries regenerated by 2030 — a target, not a result. Verified to date, no batteries have been regenerated under its international standard, and no country partnership has been signed.
+
+What helps, in plain terms
+
+For a family living near informal recycling, the most important step is the same as for any lead exposure: find the source and reduce contact with it. Keep children away from breaking and smelting yards. Wash children's hands and faces often, and keep work clothes and shoes out of living and sleeping areas. If a child's blood lead is tested and found to be high, a doctor should be involved, and the source of exposure should be identified and removed.
+
+For a community, the change is bigger: collection that reaches every used battery, licensed recycling for batteries that cannot be used again, and safer work for the people who collect them today. None of that happens by telling recyclers to stop. It happens by giving them a better way to earn the same living, and by making sure the batteries they collect go somewhere safe. Until that exists, the honest thing to say is that the risk is real, the numbers are large, and the people most exposed — children living nearby — did not choose any of it.
+
+Sources
+
+- UNICEF and Pure Earth. The Toxic Truth: Children's exposure to lead pollution undermines a generation of potential (2020). https://www.unicef.org/reports/toxic-truth-childrens-exposure-to-lead-pollution-2020
+- World Health Organization. Lead poisoning and health (fact sheet, October 2025). https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health
+- World Health Organization (October 2026 release): 815 million children with blood lead at or above 5 µg/dL.
+- Ericson, B. et al. (2018). Đông Mai, Viet Nam: clean-up and education programme; median blood lead of children under six fell 67%, from 40.4 to 13.3 µg/dL. https://pubmed.ncbi.nlm.nih.gov/29154175/
+- United Nations Institute for Training and Research (UNITAR). Global Batteries Monitor (3 December 2026). https://unitar.org/about/news-stories/press/unitar-documents-huge-surge-waste-batteries-evs-renewables-digital-technologies-boom
+- Lead-Free Generation. What we do and Transparency (10 December 2026): programme targets and verified counts. https://leadfreegeneration.org
+
+---
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
