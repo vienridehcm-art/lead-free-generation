@@ -155,7 +155,12 @@
     document.getElementById('lfg-quiz-check').addEventListener('click',function(){var s=0;for(var k in ans){var el=document.querySelector('input[name="'+k+'"]:checked');if(el&&el.value===ans[k])s++;}passed=s>=5;document.getElementById('lfg-quiz-result').textContent='Score: '+s+' / 6 — '+(passed?'passed. You may make your certificate below.':'not yet: re-read the tracks and try again (pass is 5 of 6).');});
     document.getElementById('lfg-cert-make').addEventListener('click',function(){var n=document.getElementById('lfg-cert-name').value.trim();var t=document.getElementById('lfg-cert-track').value;var box=document.getElementById('lfg-cert');if(!passed){box.style.display='block';box.textContent='Please pass the quiz first (5 of 6), then make your certificate.';return;}if(!n){box.style.display='block';box.textContent='Please type your name first.';return;}var d=new Date().toISOString().slice(0,10);box.style.display='block';box.innerHTML='<h3>Lead-Free Generation — internal completion certificate</h3><p>This records that <b></b> completed <span></span> and passed the course quiz on '+d+'.</p><p><b>This is an internal completion record only. It is not a professional licence, not a university certificate, and does not qualify the holder to test, diagnose or treat any child.</b></p><p>Lead-Free Generation (RIDES) · leadfreegeneration.org · contact@leadfreegeneration.org</p>';box.querySelector('b').textContent=n;box.querySelector('span').textContent=t;});})();
     </script>
-  </div>
+  
+    <!-- external-fix-2026-12-11 -->
+    <h2>What this material cannot do — and where to go instead</h2>
+    <p>This material does not test children, does not identify contamination at a specific place, does not clean up a contaminated site, and does not replace medical advice or action by local authorities. A child can be exposed to lead without clear symptoms, so having no symptoms does not rule out exposure. If you suspect exposure, contact your local health facility or your provincial/city Centre for Disease Control (CDC) and your commune/ward authorities; in Viet Nam, the child-protection hotline 111 can also help when a child may be at risk. This programme does not examine or treat children in phase 1.</p>
+    <p><b>Last reviewed: 11 December 2026.</b> Found an error or out-of-date information on this page? Please report it to <a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a> so we can check and correct it.</p>
+</div>
 </div>
 <div class="wrap end-cta"><div class="cta-band reveal"><div>
       <h2>Your country could be next.</h2>

@@ -149,7 +149,12 @@
     document.getElementById('lfg-quiz-check').addEventListener('click',function(){var s=0;for(var k in ans){var el=document.querySelector('input[name="'+k+'"]:checked');if(el&&el.value===ans[k])s++;}passed=s>=5;document.getElementById('lfg-quiz-result').textContent='Điểm: '+s+' / 6 — '+(passed?'đạt. Bạn có thể tạo chứng nhận bên dưới.':'chưa đạt: đọc lại các tuyến rồi thử lại (đạt từ 5/6).');});
     document.getElementById('lfg-cert-make').addEventListener('click',function(){var n=document.getElementById('lfg-cert-name').value.trim();var t=document.getElementById('lfg-cert-track').value;var box=document.getElementById('lfg-cert');if(!passed){box.style.display='block';box.textContent='Hãy đạt bài kiểm tra trước (5/6), rồi tạo chứng nhận.';return;}if(!n){box.style.display='block';box.textContent='Hãy nhập họ tên trước.';return;}var d=new Date().toISOString().slice(0,10);box.style.display='block';box.innerHTML='<h3>Lead-Free Generation — chứng nhận hoàn thành nội bộ</h3><p>Ghi nhận <b></b> đã hoàn thành <span></span> và đạt bài kiểm tra khóa học ngày '+d+'.</p><p><b>Đây chỉ là ghi nhận hoàn thành nội bộ. Không phải chứng chỉ hành nghề, không phải chứng chỉ đại học, và không cho phép người giữ xét nghiệm, chẩn đoán hay điều trị bất kỳ trẻ nào.</b></p><p>Lead-Free Generation (RIDES) · leadfreegeneration.org · contact@leadfreegeneration.org</p>';box.querySelector('b').textContent=n;box.querySelector('span').textContent=t;});})();
     </script>
-  </div>
+  
+    <!-- external-fix-2026-12-11 -->
+    <h2>Tài liệu này không làm được gì — và nên đi đâu thay vào đó</h2>
+    <p>Tài liệu này không xét nghiệm trẻ em, không xác định ô nhiễm tại một nơi cụ thể, không xử lý điểm ô nhiễm, và không thay thế tư vấn y tế hay hành động của chính quyền địa phương. Trẻ có thể đã phơi nhiễm chì mà không có triệu chứng rõ, nên không có triệu chứng không có nghĩa là không phơi nhiễm. Nếu nghi ngờ phơi nhiễm, hãy liên hệ cơ sở y tế địa phương hoặc Trung tâm Kiểm soát bệnh tật (CDC) tỉnh, thành phố và chính quyền xã, phường nơi bạn ở; tại Việt Nam, tổng đài bảo vệ trẻ em 111 cũng có thể hỗ trợ khi trẻ có nguy cơ. Chương trình này không khám hay điều trị cho trẻ em ở giai đoạn 1.</p>
+    <p><b>Rà soát lần cuối: 11 tháng 12 năm 2026.</b> Bạn thấy lỗi hoặc thông tin đã cũ trên trang này? Hãy báo về <a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a> để chúng tôi kiểm tra và sửa.</p>
+</div>
 </div>
 <div class="wrap end-cta"><div class="cta-band reveal"><div>
       <h2>Đất nước của bạn có thể là nơi tiếp theo.</h2>
