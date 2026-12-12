@@ -341,7 +341,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .skip-link:focus{top:0}
 
 /* breadcrumb */
-.crumbs{padding:14px 0 0;font-size:.85rem;color:var(--ink2)}
+.crumbs{padding-top:14px;font-size:.85rem;color:var(--ink2)}
 .crumbs ol{list-style:none;margin:0;padding:0;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .crumbs li{display:flex;gap:8px;align-items:center}
 .crumbs li+li::before{content:"›";color:var(--ink2)}
@@ -351,7 +351,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 @media(max-width:640px){.crumbs .crumb-mid{display:none}}
 
 /* subpage hero (small) */
-.page-hero{padding:34px 0 8px}
+.page-hero{padding-top:34px;padding-bottom:8px}
 .page-hero .lede{color:var(--ink2);font-size:1.08rem;max-width:780px;margin-top:12px}
 .page-hero h1{font-size:clamp(2rem,4.6vw,2.9rem);font-weight:900}
 .page-hero .hero-img{margin-top:26px;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
@@ -370,7 +370,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .key-facts li b{color:var(--ink)}
 
 /* page body */
-.page-body{padding:26px 0 8px}
+.page-body{padding-top:26px;padding-bottom:8px}
 .page-body h2{margin:34px 0 12px}
 .page-body h3{margin:24px 0 8px}
 .page-body p,.page-body li{color:var(--ink2)}
@@ -507,3 +507,20 @@ footer a:focus-visible,.hero a:focus-visible{outline-color:#f3c98a}
 .founder-block .wrap{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
 .founder-block figure{margin:0}
 .founder-block p{max-width:640px;font-size:1.05rem}
+
+/* ---- queue3 job2 13 Dec 2026: mobile render fixes ----
+   .crumbs/.page-hero/.page-body padding shorthand was overriding .wrap
+   horizontal padding (same specificity, later in file): all 593 subpages
+   rendered flush to the screen edge at <=1180px. Fixed above by using
+   padding-top/bottom only. Tap targets measured <24px in real render: */
+.prog .pb p a,.mission .founder a{display:inline-flex;align-items:center;min-height:44px}
+.foot-sources .src-more a,.foot-final a{display:inline-flex;align-items:center;min-height:36px}
+@media(max-width:640px){.page-body li a{display:inline-block;padding-top:6px;padding-bottom:6px;max-width:100%}}
+/* grid blowout measured on /contact/ 360px: .split item min-content
+   (contact email line) forced column to 338.7px in a 316px wrap */
+.split>*,.prog-grid>*,.crisis-grid>*,.paths>*,.process>*,.impact-card>*,.cta-band>*,.form-grid>*,.foot-grid>*{min-width:0}
+.contact-line a{overflow-wrap:anywhere}
+/* inline/standalone text links measured 17-20px tall: vertical padding
+   expands the tap area without changing line layout */
+@media(max-width:640px){.sec-head p a,.sec-head li a,.section p a,.split p a,.page-body p a,.why-box p a,main td a{padding-top:10px;padding-bottom:10px}}
+@media(max-width:640px){.contact-card{padding:22px}.contact-line a{font-size:.92rem}}
