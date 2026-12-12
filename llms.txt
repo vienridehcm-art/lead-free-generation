@@ -4,7 +4,7 @@
 
 ## What this initiative is
 
-- An international initiative founded by Prof Duong Van Sinh, environmental scientist — Chairman of the Scientific Council and Director of the Ho Chi Minh City Branch, RIDES; holder of Vietnamese Patent No. 23009 (lead-acid battery regeneration, valid in Viet Nam only); author of *Lead — The Silent Poison*. ORCID: https://orcid.org/0009-0000-7223-0188
+- An international initiative. Founder Lead-Free Generation, Prof Duong Van Sinh, environmental scientist; holder of Vietnamese Patent No. 23009 (lead-acid battery regeneration, valid in Viet Nam only); author of *Lead — The Silent Poison*. ORCID: https://orcid.org/0009-0000-7223-0188
 - Not yet a registered non-profit organisation in any country. Until registration is complete it is hosted by RIDES, an existing Vietnamese legal entity, which hosts and signs partnership agreements on its behalf.
 - Tagline: "Keeping Lead Out of Children's Blood".
 - Contact: contact@leadfreegeneration.org
@@ -32,7 +32,7 @@
 - In Đông Mai village, Viet Nam, a clean-up and education programme cut the median blood lead level of children under six by 67% — from 40.4 to 13.3 µg/dL (Ericson et al., 2018).
 - The regeneration method is covered by Vietnamese Patent No. 23009. The method, not the machine circuit, is shared with country partners — the machine circuit remains an undisclosed trade secret.
 
-## Current status (10 December 2026)
+## Current status (12 December 2026)
 
 - 0 batteries regenerated under the international standard; phase 1 does not test children; 0 country pilot partners signed; 1 Country Representative (BatteryLife2, India — agreement and figures company-reported); no grants received; GAHP and CIVICUS Associate applications submitted 11 December 2026, decisions pending, not members yet; newsletter sign-up open (list managed by hand until a service is chosen); no board or advisory board appointed yet.
 - Child safeguarding policy version 0.1 (10 December 2026), interim, pending review by a qualified medical partner.
@@ -60,7 +60,7 @@
 - [Articles for republication](https://leadfreegeneration.org/press/republish/): ten ready-to-publish articles on childhood lead poisoning, plus a technology explainer and a background briefing for journalists, free for newspapers to republish under CC BY 4.0 with attribution; plain-text downloads in English, ten also in Vietnamese.
 - [Search](https://leadfreegeneration.org/search/): search every page and article on this site.
 - [Donate](https://leadfreegeneration.org/donate/): we cannot accept donations yet — no registered legal entity, no bank account, no charitable status.
-- [Financials](https://leadfreegeneration.org/financials/): no financials yet — no grants, no income, no expenditure, no audit.
+- [Financials](https://leadfreegeneration.org/financials/): no grants or income received yet; expenditure not yet published or independently accounted for; no audit yet.
 - [People](https://leadfreegeneration.org/about/team/): the founder, and the roles still to be appointed.
 - [Careers](https://leadfreegeneration.org/careers/): no open roles yet.
 - [Network](https://leadfreegeneration.org/network/): first Country Representative BatteryLife2 in India; who can join and how to apply.
