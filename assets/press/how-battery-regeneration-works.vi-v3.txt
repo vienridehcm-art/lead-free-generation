@@ -10,7 +10,7 @@ Nguồn: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
 
 Ắc quy chì-axit không nhất thiết phải bị nấu chảy ngay khi chúng ngừng giữ được điện. Nhiều chiếc có thể được kiểm tra, phục hồi và kiểm tra lại — rồi đưa trở lại sử dụng. Bài viết này giải thích quy trình đó là gì, không phải là gì, và những gì thực sự đã được đo lường cho đến nay.
 
-“Nhiễm độc chì bắt đầu từ ắc quy, vì vậy chúng tôi bắt đầu từ đó. Tái sinh gồm kiểm tra ban đầu, phục hồi và kiểm chứng sau phục hồi, thay vì đưa ắc quy thẳng đi nấu chảy; kết quả phòng thí nghiệm của chúng tôi vẫn đang chờ kiểm chứng độc lập.” — Prof. Duong Van Sinh, người sáng lập Lead-Free Generation
+“Nhiễm độc chì bắt đầu từ ắc quy, vì vậy chúng tôi bắt đầu từ đó. Tái sinh gồm kiểm tra ban đầu, phục hồi và kiểm chứng sau phục hồi, thay vì đưa ắc quy thẳng đi nấu chảy; kết quả phòng thí nghiệm của chúng tôi vẫn đang chờ kiểm chứng độc lập.” — Prof Duong Van Sinh, người sáng lập Lead-Free Generation
 
 Ắc quy hết điện không phải lúc nào cũng là ắc quy đã hỏng hẳn
 
@@ -24,7 +24,7 @@ Tái sinh, theo cách Lead-Free Generation mô tả, gồm bốn bước.
 
 1. Kiểm tra. Ắc quy được kiểm tra và đo lường trước khi bất cứ điều gì được thực hiện với nó. Điện áp, điện trở trong — một thước đo tình trạng ắc quy, trong đó thấp hơn là tốt hơn — và dung lượng của nó được ghi lại. Lần kiểm tra đầu tiên này quan trọng vì nó quyết định liệu ắc quy có phải là ứng viên cho tái sinh hay không. Một ắc quy có vỏ nứt hoặc rò rỉ, thân phồng hoặc hư hại, hoặc thiếu axit thì không phải là ứng viên. Nó được gửi thẳng tới một đơn vị tái chế được cấp phép.
 
-2. Phục hồi. Một ắc quy ứng viên được xử lý bằng một chuỗi xung điện có kiểm soát. Các xung được tạo ra bởi một máy được chế tạo cho mục đích này, theo phương pháp được bảo hộ bởi Bằng sáng chế Việt Nam số 23009, do Prof. Duong Van Sinh nắm giữ. Bằng sáng chế bảo hộ phương pháp và dải tần số mà nó sử dụng — 75 đến 120 kilohertz (kHz) — và chỉ có hiệu lực tại Việt Nam. Thiết kế của chính chiếc máy không được công bố: mạch điện là bí mật thương mại không được tiết lộ, và bài viết này không mô tả nó. Điều quan trọng đối với người đọc là nguyên lý, không phải hệ thống dây dẫn: ắc quy được xử lý bằng điện, tại chỗ, mà không bị mở ra, và axit không bị lấy ra hay thay thế.
+2. Phục hồi. Một ắc quy ứng viên được xử lý bằng một chuỗi xung điện có kiểm soát. Các xung được tạo ra bởi một máy được chế tạo cho mục đích này, theo phương pháp được bảo hộ bởi Bằng sáng chế Việt Nam số 23009, do Prof Duong Van Sinh nắm giữ. Bằng sáng chế bảo hộ phương pháp và chỉ có hiệu lực tại Việt Nam. Thiết kế của chính chiếc máy không được công bố: mạch điện là bí mật thương mại không được tiết lộ, và bài viết này không mô tả nó. Điều quan trọng đối với người đọc là nguyên lý, không phải hệ thống dây dẫn: ắc quy được xử lý bằng điện, tại chỗ, mà không bị mở ra, và axit không bị lấy ra hay thay thế.
 
 3. Xác minh. Sau khi xử lý, ắc quy được đo lại, bằng cùng các phép kiểm tra như trước. Một ắc quy chỉ được tính là đã tái sinh nếu các số đo của nó đáp ứng một tiêu chuẩn cố định — trong công việc phòng thí nghiệm được mô tả dưới đây, tiêu chuẩn đó là điện trở trong từ 5,0 milliohms (mΩ) trở xuống, đạt được trong vòng 72 phút, cùng với dung lượng thu hồi được đo lường. Một ắc quy không đáp ứng tiêu chuẩn sẽ không được đưa trở lại sử dụng.
 
@@ -63,7 +63,7 @@ Nguồn
 - Lead-Free Generation, trang Evidence và trang Sources, leadfreegeneration.org.
 
 Giới thiệu Lead-Free Generation
-Được sáng lập năm 2026 bởi Prof. Duong Van Sinh, nhà khoa học môi trường Việt Nam, Giám đốc R&D và nhà sáng chế công nghệ tái sinh ắc quy bằng xung điện theo Bằng sáng chế Việt Nam 23009. Lead-Free Generation thuộc RIDES, một pháp nhân Việt Nam hiện hữu, và đang hướng tới đăng ký độc lập; chương trình chưa đăng ký độc lập. Tìm hiểu thêm: leadfreegeneration.org · Liên hệ báo chí: contact@leadfreegeneration.org
+Được sáng lập năm 2026 bởi Prof Duong Van Sinh, nhà khoa học môi trường Việt Nam, Giám đốc R&D và nhà sáng chế công nghệ tái sinh ắc quy bằng xung điện theo Bằng sáng chế Việt Nam 23009. Lead-Free Generation thuộc RIDES, một pháp nhân Việt Nam hiện hữu, và đang hướng tới đăng ký độc lập; chương trình chưa đăng ký độc lập. Tìm hiểu thêm: leadfreegeneration.org · Liên hệ báo chí: contact@leadfreegeneration.org
 
 ---
 Nguồn: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

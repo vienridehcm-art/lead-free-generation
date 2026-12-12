@@ -12,7 +12,7 @@ Note on evidence: this article cites laboratory results from ABTC (Ho Chi Minh C
 
 Lead-Free Generation is writing to journalists. Childhood lead poisoning affects hundreds of millions of children, and it is rarely reported. We would like to help you cover it — accurately.
 
-“We are not asking journalists to repeat our claims; we are asking them to examine the evidence, including its limits. Lead poisoning begins with the battery, so that is where we begin.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+“We are not asking journalists to repeat our claims; we are asking them to examine the evidence, including its limits. Lead poisoning begins with the battery, so that is where we begin.” — Prof Duong Van Sinh, founder of Lead-Free Generation
 
 Why this story matters
 
@@ -22,7 +22,7 @@ Part of the reason is that lead poisoning is hard to photograph. A child with le
 
 What we can offer journalists
 
-Our first press release was issued on 11 December 2026 and is published on our Press page (leadfreegeneration.org/press/). We can also offer access and evidence. Our founder, Prof. Duong Van Sinh, is available for interview about the programme, the battery regeneration method, and the evidence behind it. We can share our test data: laboratory testing at ABTC in Ho Chi Minh City (24 November–6 December 2026) on 50 used 12V 70Ah batteries found the adaptive-pulse group reached an internal resistance (Z) of 5.0 mΩ or less within 72 minutes in 25 of 25 batteries (100%), with recovered capacity of 65.69 Ah (93.8%), against 7 of 25 (28%) and 52.14 Ah (74.5%) in the control group. Independent verification of the test file is still pending. We publish a summary of that evidence openly, with its limits stated: 50 batteries, one laboratory, one battery type. The full report is available on request.
+Our first press release was issued on 11 December 2026 and is published on our Press page (leadfreegeneration.org/press/). We can also offer access and evidence. Our founder, Prof Duong Van Sinh, is available for interview about the programme, the battery regeneration method, and the evidence behind it. We can share our test data: laboratory testing at ABTC in Ho Chi Minh City (24 November–6 December 2026) on 50 used 12V 70Ah batteries found the adaptive-pulse group reached an internal resistance (Z) of 5.0 mΩ or less within 72 minutes in 25 of 25 batteries (100%), with recovered capacity of 65.69 Ah (93.8%), against 7 of 25 (28%) and 52.14 Ah (74.5%) in the control group. Independent verification of the test file is still pending. We publish a summary of that evidence openly, with its limits stated: 50 batteries, one laboratory, one battery type. The full report is available on request.
 
 We can also point you to the published sources behind every figure we use, so you can check them yourself rather than taking our word for it. And we will answer difficult questions — including questions about what we have not yet done. As of 12 December 2026, we have screened 0 children, signed 0 country pilot partnerships and received 0 grants; BatteryLife2 in India serves as our first Country Representative under an agreement with the programme. Our targets — 1,000,000 batteries regenerated and 500,000 tonnes of CO₂e (carbon dioxide equivalent) avoided by 2030 — are targets, not achievements, and we will not present them as anything else.
 
@@ -45,7 +45,7 @@ Sources
 - Lead-Free Generation, Evidence page (leadfreegeneration.org, 10 December 2026) — current status: 0 children screened, 0 country pilot partnerships signed (BatteryLife2, India, is Country Representative under an agreement), 0 grants received; targets of 1,000,000 batteries and 500,000 t CO₂e by 2030.
 
 About Lead-Free Generation
-Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+Founded in 2026 by Prof Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

@@ -10,7 +10,7 @@ Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
 
 Lead-acid batteries do not have to be melted down the moment they stop holding a charge. Many can be tested, restored and checked again — and returned to service. This article explains what that process is, what it is not, and what has actually been measured so far.
 
-“Lead poisoning begins with the battery, so that is where we begin. Regeneration tests, restores and verifies a battery instead of sending it straight to be melted down; our laboratory results are still awaiting independent verification.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+“Lead poisoning begins with the battery, so that is where we begin. Regeneration tests, restores and verifies a battery instead of sending it straight to be melted down; our laboratory results are still awaiting independent verification.” — Prof Duong Van Sinh, founder of Lead-Free Generation
 
 A battery that has gone flat is not always a dead battery
 
@@ -24,7 +24,7 @@ Regeneration, as Lead-Free Generation describes it, has four steps.
 
 1. Test. The battery is inspected and measured before anything is done to it. Its voltage, its internal resistance — a measure of battery health, where lower is better — and its capacity are recorded. This first test matters because it decides whether the battery is a candidate for regeneration at all. A battery with a cracked or leaking case, a swollen or damaged body, or missing acid is not a candidate. It goes straight to a licensed recycler.
 
-2. Restore. A candidate battery is treated with a controlled series of electrical pulses. The pulses are delivered by a machine built for the purpose, following the method protected by Vietnamese Patent No. 23009, held by Prof. Duong Van Sinh. The patent covers the method and the frequency range it uses — 75 to 120 kilohertz (kHz) — and it is valid in Viet Nam only. The design of the machine itself is not published: the circuit is an undisclosed trade secret, and this article does not describe it. What matters for the reader is the principle, not the wiring: the battery is treated electrically, in place, without being opened up, and without the acid being removed or replaced.
+2. Restore. A candidate battery is treated with a controlled series of electrical pulses. The pulses are delivered by a machine built for the purpose, following the method protected by Vietnamese Patent No. 23009, held by Prof Duong Van Sinh. The patent covers the method, and it is valid in Viet Nam only. The design of the machine itself is not published: the circuit is an undisclosed trade secret, and this article does not describe it. What matters for the reader is the principle, not the wiring: the battery is treated electrically, in place, without being opened up, and without the acid being removed or replaced.
 
 3. Verify. After treatment, the battery is measured again, using the same tests as before. A battery is only counted as regenerated if its measurements meet a fixed standard — in the laboratory work described below, that standard was an internal resistance of 5.0 milliohms (mΩ) or less, reached within 72 minutes, together with a measured recovered capacity. A battery that does not meet the standard is not returned to service.
 
@@ -63,7 +63,7 @@ Sources
 - Lead-Free Generation, Evidence page and Sources page, leadfreegeneration.org.
 
 About Lead-Free Generation
-Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+Founded in 2026 by Prof Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

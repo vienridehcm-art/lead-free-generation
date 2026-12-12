@@ -11,7 +11,7 @@ Short version (600-800 words) of the full article; figures and sources unchanged
 
 Lead paint is an old product that is still poisoning children today. The paint on a wall can look perfectly ordinary while it sheds invisible dust — and in many countries, new paint containing lead is still legally sold.
 
-“A wall can look harmless while its paint sheds lead dust. Viet Nam's move to a 90 ppm limit for lead in paint from July 2027 is a deadline families and paint makers should prepare for now.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+“A wall can look harmless while its paint sheds lead dust. Viet Nam's move to a 90 ppm limit for lead in paint from July 2027 is a deadline families and paint makers should prepare for now.” — Prof Duong Van Sinh, founder of Lead-Free Generation
 
 Why lead was put in paint
 
@@ -45,7 +45,7 @@ Sources
 - Agency for Toxic Substances and Disease Registry (ATSDR), US Centers for Disease Control and Prevention. ToxFAQs: Lead (2007).
 
 About Lead-Free Generation
-Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+Founded in 2026 by Prof Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

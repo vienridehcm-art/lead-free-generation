@@ -4,7 +4,7 @@
 
 ## What this initiative is
 
-- An international initiative founded by Prof. Duong Van Sinh, environmental scientist — Chairman of the Scientific Council and Director of the Ho Chi Minh City Branch, RIDES; holder of Vietnamese Patent No. 23009 (lead-acid battery regeneration, valid in Viet Nam only); author of *Lead — The Silent Poison*. ORCID: https://orcid.org/0009-0000-7223-0188
+- An international initiative founded by Prof Duong Van Sinh, environmental scientist — Chairman of the Scientific Council and Director of the Ho Chi Minh City Branch, RIDES; holder of Vietnamese Patent No. 23009 (lead-acid battery regeneration, valid in Viet Nam only); author of *Lead — The Silent Poison*. ORCID: https://orcid.org/0009-0000-7223-0188
 - Not yet a registered non-profit organisation in any country. Until registration is complete it is hosted by RIDES, an existing Vietnamese legal entity, which hosts and signs partnership agreements on its behalf.
 - Tagline: "Keeping Lead Out of Children's Blood".
 - Contact: contact@leadfreegeneration.org
@@ -34,7 +34,7 @@
 
 ## Current status (10 December 2026)
 
-- 0 batteries regenerated under the international standard; 0 children screened; 0 country partners; no grants received; newsletter sign-up open (list managed by hand until a service is chosen); no board or advisory board appointed yet.
+- 0 batteries regenerated under the international standard; phase 1 does not test children; 0 country pilot partners signed; 1 Country Representative (BatteryLife2, India — agreement and figures company-reported); no grants received; GAHP and CIVICUS Associate applications submitted 11 December 2026, decisions pending, not members yet; newsletter sign-up open (list managed by hand until a service is chosen); no board or advisory board appointed yet.
 - Child safeguarding policy version 0.1 (10 December 2026), interim, pending review by a qualified medical partner.
 - The initiative claims no affiliation, endorsement or funding from UNICEF, WHO, Pure Earth or any other organisation unless it exists in writing. It supports the goal of the Partnership for a Lead-Free Future (launched 23 September 2024 by UNICEF and USAID) to end childhood lead poisoning by 2040.
 

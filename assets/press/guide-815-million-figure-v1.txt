@@ -10,7 +10,7 @@ Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
 
 An estimated 815 million children worldwide have blood lead levels at or above 5 micrograms per decilitre (µg/dL) — roughly one child in three (WHO, October 2026). It is the most quoted number in childhood lead poisoning, and the easiest to write wrongly.
 
-“A modelled number is still a real warning. Write ‘an estimated 815 million children’, keep the source and the year beside it, and the figure will do its work honestly.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+“A modelled number is still a real warning. Write ‘an estimated 815 million children’, keep the source and the year beside it, and the figure will do its work honestly.” — Prof Duong Van Sinh, founder of Lead-Free Generation
 
 An estimate, not a count
 
@@ -49,7 +49,7 @@ Sources
 - Institute for Health Metrics and Evaluation, Global Burden of Disease 2023, via WHO lead fact sheet (updated 10 June 2026) — more than 3.5 million deaths in 2023 attributed to lead exposure.
 
 About Lead-Free Generation
-Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+Founded in 2026 by Prof Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

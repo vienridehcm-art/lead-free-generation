@@ -11,7 +11,7 @@ Short version (600-800 words) of the full article; figures and sources unchanged
 
 Lead poisoning is damage caused by lead building up in the body. It is preventable, it often has no obvious warning signs, and children are harmed by far smaller amounts than adults.
 
-“Lead poisoning begins long before a child looks ill, so prevention has to begin before the damage is done.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+“Lead poisoning begins long before a child looks ill, so prevention has to begin before the damage is done.” — Prof Duong Van Sinh, founder of Lead-Free Generation
 
 What lead is
 
@@ -41,7 +41,7 @@ Sources
 - Institute for Health Metrics and Evaluation / Global Burden of Disease 2023, via WHO lead fact sheet (updated 10 June 2026): more than 3.5 million deaths globally in 2023 attributed to lead exposure, primarily cardiovascular effects.
 
 About Lead-Free Generation
-Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+Founded in 2026 by Prof Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

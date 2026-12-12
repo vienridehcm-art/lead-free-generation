@@ -10,7 +10,7 @@ Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
 
 A car or motorbike battery that no longer holds a charge is not household waste. It contains lead and sulphuric acid, and it needs to go to a retailer or a licensed collection point — whole, upright and unopened.
 
-“A dead battery should stay whole, closed and upright until it reaches a retailer or licensed collection point. That simple trip is prevention a household can do today.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+“A dead battery should stay whole, closed and upright until it reaches a retailer or licensed collection point. That simple trip is prevention a household can do today.” — Prof Duong Van Sinh, founder of Lead-Free Generation
 
 A lead-acid battery is the heavy box under the bonnet of a car, or under the seat of a motorbike. It holds its charge with lead plates sitting in sulphuric acid. When it can no longer start the vehicle, it is finished as a battery — but it is not finished as a hazard. A dead battery can still carry enough charge to give a shock or start a fire, and the acid inside can burn skin and eyes. It also still contains lead, which is worth recovering and dangerous to leave lying around. The good news is that a used battery is a hazardous item a household can deal with in a straightforward way, because in many places the route from your home to a proper recycler is short and well established — though, as this article notes below, that is not yet true everywhere.
 
@@ -60,7 +60,7 @@ Sources
 - US Environmental Protection Agency, Advancing Sustainable Materials Management: 2018 Fact Sheet (2020) — about 2.9 million tons of lead-acid batteries recycled in the United States in 2018, a 99% recycling rate.
 
 About Lead-Free Generation
-Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+Founded in 2026 by Prof Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

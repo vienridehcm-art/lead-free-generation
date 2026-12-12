@@ -10,7 +10,7 @@ Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
 
 Lead does not only come from batteries and paint. It can also hide in everyday things bought in a market or online: a spice, an eyeliner, a traditional remedy. This article explains how it gets there, who is most at risk, and what to look out for.
 
-“Lead does not only come from a battery or a wall. It can hide in a spice, an eyeliner or a remedy a family trusts, so labels and testing matter.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+“Lead does not only come from a battery or a wall. It can hide in a spice, an eyeliner or a remedy a family trusts, so labels and testing matter.” — Prof Duong Van Sinh, founder of Lead-Free Generation
 
 Most people, asked where lead comes from, think of old paint, petrol or a battery smelter. Those are real sources. But lead also reaches children through things that look harmless and familiar: the turmeric in a family curry, the black eyeliner put on a baby's eyes, a traditional medicine taken to feel better. The lead gets there in three ways: it is added to improve colour, it is the main ingredient of a traditional preparation, or it contaminates a product nobody tested. Low-level lead poisoning usually has no obvious symptoms, so families often have no idea it is happening. The World Health Organization (WHO) states that there is no level of lead exposure known to be without harmful effects, and that young children can absorb four to five times as much lead as adults from the same ingested dose (WHO, 2025).
 
@@ -61,7 +61,7 @@ Sources
 - World Health Organization, Guideline for clinical management of exposure to lead (2021) — action to identify and end the source of exposure at blood lead of 5 µg/dL or more.
 
 About Lead-Free Generation
-Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+Founded in 2026 by Prof Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

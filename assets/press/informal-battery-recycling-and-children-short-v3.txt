@@ -11,7 +11,7 @@ Short version (600-800 words) of the full article; figures and sources unchanged
 
 Millions of used car batteries are taken apart by hand and smelted in backyards and small workshops. The lead they contain does not stay in the workshop — it settles into the soil, dust and air where children live and play.
 
-“Fewer batteries broken open and smelted near homes means less lead where children live and play — that is the change we are working for.” — Prof. Duong Van Sinh, founder of Lead-Free Generation
+“Fewer batteries broken open and smelted near homes means less lead where children live and play — that is the change we are working for.” — Prof Duong Van Sinh, founder of Lead-Free Generation
 
 What a lead-acid battery is
 
@@ -43,7 +43,7 @@ Sources
 - Lead-Free Generation. What we do and Transparency (10 December 2026): programme targets and verified counts. https://leadfreegeneration.org
 
 About Lead-Free Generation
-Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+Founded in 2026 by Prof Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
