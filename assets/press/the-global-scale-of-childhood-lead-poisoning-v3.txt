@@ -16,9 +16,9 @@ Lead poisoning is a large health problem that most people have never heard of. I
 
 One child in three
 
-The headline figure is this: 815 million children worldwide — roughly one in three — have blood lead levels of 5 micrograms per decilitre (µg/dL) or more (WHO, October 2026). That figure is an estimate, not a count of children individually tested — no country has tested every child. The 5 µg/dL line is not a "safe" level. The World Health Organization states that there is no level of lead exposure known to be without harmful effects, and its 2021 clinical guideline recommends that the source of exposure should be identified and action taken to reduce or end it for anyone at or above 5 µg/dL (WHO, 2021; WHO, 2025). Below that level, harm is still possible: WHO notes that blood lead concentrations as low as 3.5 µg/dL have been associated with reduced intelligence in children.
+The headline figure is this: 815 million children worldwide — roughly one in three — have blood lead levels of 5 micrograms per decilitre (µg/dL) or more (WHO/IHME estimate, October 2026). That figure is an estimate, not a count of children individually tested — no country has tested every child. The 5 µg/dL line is not a "safe" level. The World Health Organization states that there is no level of lead exposure known to be without harmful effects, and its 2021 clinical guideline recommends that the source of exposure should be identified and action taken to reduce or end it for anyone at or above 5 µg/dL (WHO, 2021; WHO, 2025). Below that level, harm is still possible: WHO notes that blood lead concentrations as low as 3.5 µg/dL have been associated with reduced intelligence in children.
 
-A note on the number: an earlier UNICEF and Pure Earth report (The Toxic Truth, 2020) gave about 800 million children; the WHO October 2026 release figure of 815 million supersedes it, so this article uses the newer figure throughout.
+A note on the number: an earlier UNICEF and Pure Earth report (The Toxic Truth, 2020) gave about 800 million children; the WHO/IHME estimate, October 2026, of 815 million supersedes it, so this article uses the newer figure throughout.
 
 Nearly half of the affected children live in South Asia (UNICEF and Pure Earth, 2020), and about 90% live in low- and middle-income countries. Lead poisoning is not evenly spread. It follows poverty, informal work and weak regulation — the places where a battery is most likely to be broken open by hand, where paint still contains lead, and where nobody is testing the water, the soil or the spice.
 
@@ -38,7 +38,7 @@ Where the lead comes from
 
 A single global number hides many different sources, and the mix changes from place to place. One of the largest is the informal recycling of lead-acid batteries — the ordinary batteries in cars, motorbikes and solar systems. Up to 50% of lead-acid batteries in low- and middle-income countries are recycled informally, broken open and smelted in backyards and small workshops (UNICEF and Pure Earth, 2020). More than 12 million people worldwide work in informal battery recycling (Pure Earth, via The Toxic Truth, 2020). They are not villains; they are people earning a living from the only work available, and their children breathe the same smoke and play in the same dust.
 
-Other sources matter in different places: lead paint, lead in spices and cosmetics, contaminated cookware and water pipes, mining and smelting, and lead in soil around old industrial sites. In Đông Mai village in Viet Nam, a clean-up and education programme cut the median blood lead level of children under six by 67% — from 40.4 to 13.3 µg/dL (Ericson et al., 2018). That single village shows that removing the source works — and that it has to be done where children live.
+Other sources matter in different places: lead paint, lead in spices and cosmetics, contaminated cookware and water pipes, mining and smelting, and lead in soil around old industrial sites. In Đông Mai village in Viet Nam, the Pure Earth/CECD clean-up and education programme (2013–2015) cut the median blood lead level of children under six by 67% — from 40.4 to 13.3 µg/dL (Ericson et al., 2018). That single village shows that removing the source works — and that it has to be done where children live.
 
 The cost, in money
 
@@ -52,17 +52,17 @@ None of those numbers is a reason for despair. Every one of them comes from sour
 
 Sources
 
-- Ericson, B. et al. (2018) — Đông Mai, Viet Nam: median blood lead in children under six fell 67%, from 40.4 to 13.3 µg/dL, after a clean-up and education programme.
+- Ericson, B. et al. (2018) — Đông Mai, Viet Nam: median blood lead in children under six fell 67%, from 40.4 to 13.3 µg/dL, after the Pure Earth/CECD clean-up and education programme (2013–2015).
 - Institute for Health Metrics and Evaluation, Global Burden of Disease 2023, via World Health Organization lead fact sheet (updated 10 June 2026) — more than 3.5 million deaths globally in 2023 attributed to lead exposure, primarily cardiovascular effects.
 - Partnership for a Lead-Free Future (launched 23 September 2024 by UNICEF and USAID) — goal to end childhood lead poisoning by 2040; 26 countries, 38 partner organisations, US$150 million in seed funding.
 - UNICEF and Pure Earth, The Toxic Truth: Children's exposure to lead pollution undermines a generation of potential (2020) — nearly half of affected children in South Asia; up to 50% of lead-acid batteries in low- and middle-income countries recycled informally; more than 12 million informal recyclers.
 - World Bank (2023), reported via Pure Earth — 765 million IQ points lost by children under five to lead in 2019, about 95% in low- and middle-income countries; lead exposure cost about USD 6 trillion in 2019, 6.9% of global GDP (modelled estimate).
 - World Health Organization, Lead poisoning and health (fact sheet, October 2025) — no level of lead exposure known to be without harmful effects; children absorb four to five times as much lead as adults from an ingested dose; lead permanently affects brain development, IQ, attention and educational attainment.
-- World Health Organization (October 2026 release) — 815 million children with blood lead at or above 5 µg/dL.
+- World Health Organization / Institute for Health Metrics and Evaluation (WHO/IHME estimate, October 2026) — 815 million children with blood lead at or above 5 µg/dL.
 - World Health Organization, Guideline for clinical management of exposure to lead (2021) — identify and end the source of exposure at blood lead of 5 µg/dL or more.
 
 About Lead-Free Generation
-Founded in 2026 by Prof Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+Founder Lead-Free Generation, Prof Duong Van Sinh, founded Lead-Free Generation in 2026. A Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009, he leads a programme hosted by RIDES, an existing Vietnamese legal entity, working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

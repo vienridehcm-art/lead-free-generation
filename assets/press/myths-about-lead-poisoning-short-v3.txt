@@ -36,7 +36,7 @@ Myths about lead are not harmless misunderstandings. A parent who believes a lit
 Sources
 
 - World Health Organization, Lead poisoning and health (fact sheet, October 2025). https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health
-- World Health Organization (October 2026 release): 815 million children with blood lead at or above 5 µg/dL.
+- World Health Organization / Institute for Health Metrics and Evaluation (WHO/IHME estimate, October 2026): 815 million children with blood lead at or above 5 µg/dL.
 - Institute for Health Metrics and Evaluation / Global Burden of Disease 2023, via WHO lead fact sheet (updated 10 June 2026): more than 3.5 million deaths globally in 2023 attributed to lead exposure, primarily cardiovascular effects.
 - World Health Organization, Guideline for clinical management of exposure to lead (2021).
 - Rogan, W. J., Dietrich, K. N., Ware, J. H., et al., "The effect of chelation therapy with succimer on neuropsychological development in children exposed to lead," New England Journal of Medicine 344(19): 1421–1426 (2001).
@@ -48,7 +48,7 @@ Sources
 - US Centers for Disease Control and Prevention / Agency for Toxic Substances and Disease Registry, Lead exposure and toxicity: information for health care professionals.
 
 About Lead-Free Generation
-Founded in 2026 by Prof Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+Founder Lead-Free Generation, Prof Duong Van Sinh, founded Lead-Free Generation in 2026. A Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009, he leads a programme hosted by RIDES, an existing Vietnamese legal entity, working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

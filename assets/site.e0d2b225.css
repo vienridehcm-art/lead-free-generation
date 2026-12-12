@@ -484,3 +484,26 @@ table.mini-table td b,table.mini-table th[scope="row"]{color:var(--ink)}
 @media (prefers-color-scheme: dark){.filter-btn.active{color:#0b1510}}
 .updates-filters label{margin:0;font-weight:700}
 .updates-filters select{width:auto;min-width:170px}
+
+/* ---- queue2 fixa 13 Dec 2026: accessibility/mobile (job4 M1-M8 + minors) ---- */
+html{scroll-padding-top:84px}
+:root{--control-line:#7d8f84}
+@media (prefers-color-scheme: dark){:root{--control-line:#54685c}}
+input,select,textarea,.menu-btn,.related a,.header-search button,.filter-btn{border-color:var(--control-line)}
+.mobile-menu{max-height:calc(100dvh - 65px);overflow-y:auto}
+.header-search input{font-size:1rem;min-height:44px}
+.header-search button{min-height:44px}
+.foot-newsletter input[type=email]{font-size:1rem}
+@media(max-width:640px){.util-in>span:first-child{display:none}}
+@media(max-width:760px){.hero-shade{background:linear-gradient(180deg,rgba(5,38,26,.92),rgba(5,38,26,.78))}}
+footer li a{display:inline-flex;align-items:center;min-height:36px}
+#languages a{display:inline-block;padding:10px 6px}
+footer a:focus-visible,.hero a:focus-visible{outline-color:#f3c98a}
+.foot-sources a,li a{overflow-wrap:anywhere}
+.brand{min-height:44px}
+.crumbs a{display:inline-block;padding:8px 2px}
+.util a{display:inline-flex;align-items:center;min-height:36px}
+.toc a{display:inline-flex;align-items:center;min-height:36px}
+.founder-block .wrap{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.founder-block figure{margin:0}
+.founder-block p{max-width:640px;font-size:1.05rem}

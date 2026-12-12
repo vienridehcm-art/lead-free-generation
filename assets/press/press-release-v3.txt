@@ -1,0 +1,58 @@
+Lead-Free Generation - press release
+Version: 11 December 2026 (updated 12 December 2026)
+Licence: CC BY 4.0 - free to republish, including in commercial newspapers, in whole or in part.
+Credit line to print: Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
+Press contact: contact@leadfreegeneration.org (subject: Press)
+More: https://leadfreegeneration.org/press/
+
+---
+
+FOR IMMEDIATE RELEASE
+
+Keeping lead out of children’s blood: a Vietnamese programme puts children first
+
+Lead-Free Generation exists for one reason — no child should grow up with lead in their blood. Its work joins child health, a cleaner environment and open education, with battery regeneration as one practical tool.
+
+HO CHI MINH CITY, Vietnam, 11 December 2026 — Lead-Free Generation is a Vietnamese programme founded in 2026 to protect children from lead poisoning. It operates under the Research Institute for Disaster and Environments (RIDES), the responsible institute, and is run from the RIDES Ho Chi Minh City Branch; it is not yet registered as an independent non-profit organisation in Vietnam. Disclosure in brief: the founder holds the patent on the technology below and wrote the book cited below; full disclosure at the end. The programme begins from a simple conviction: a child’s brain is not replaceable, and the lead that damages it can be kept away if families, schools, workshops and local authorities know where it hides and have safer ways to deal with it. The programme is small, states its scale plainly, and invites partners — child-health organisations, schools and communities, laboratories, collection and formal recycling partners, and funders — to build that protection with it.
+
+Key facts
+
+- Founded in Vietnam in 2026; operates under RIDES; not yet an independent non-profit; no funding or donations received yet. BatteryLife2 in India is listed as Country Representative under an agreement reported by the founder and the company (company-reported); 0 country pilot partners signed.
+- Up to 815 million children aged 19 and under are estimated to have blood lead at or above 5 µg/dL (WHO/IHME estimate, October 2026) — context, not a measure of this programme’s impact.
+- Open education materials are published now (CC BY 4.0; website in 12 languages). Training with schools, communities and workshops is planned and needs partners and funding.
+- One tool is pulse electro-regeneration. A 50-battery pilot gave descriptive results only; verification pending, health not measured.
+- Aspirational target: 1,000,000 batteries regenerated in Vietnam by 31 December 2030, if conditions are met. The deeper measure is less lead in children’s blood.
+
+The human meaning. Lead damages children’s developing brains silently; no level of exposure is known to be without harmful effects (World Health Organization). The harm is unequal: children in low-income communities, beside informal recycling and contaminated soil, carry the heaviest burden for a danger they did not create and cannot see. Protecting them protects their learning, health and communities’ future. As context — not a measure of this programme’s impact — up to 815 million children aged 19 and under are estimated to have blood lead at or above 5 µg/dL (micrograms per decilitre of blood; WHO/IHME estimate, October 2026 (modelled estimate)). That 5 µg/dL is the estimate’s threshold, not a safety threshold.
+
+The environmental meaning. One major pathway to children runs through the ordinary lead-acid battery: in low- and middle-income countries up to 50% are recycled informally, sometimes in backyard furnaces near homes, and over 12 million people recycle batteries informally (UNICEF and Pure Earth, The Toxic Truth, 2020). Lead from that work settles in soil, household dust and water around children’s homes. In Đông Mai, Vietnam, median blood lead in children under six fell 67%, from 40.4 to 13.3 µg/dL, within a year of the Pure Earth/CECD clean-up of a battery-recycling village (2013–2015: soil remediation, household hygiene and education), reported by Ericson et al. (2018). That study did not test regeneration, and 13.3 µg/dL remained well above 5 µg/dL — showing how much work remains after clean-up, and why prevention matters as much as removal.
+
+Training and education. Knowledge a family can use is protection it already holds, so education is core work, not publicity. The open materials help parents recognise lead sources at home, help schools and local authorities protect the ground children learn and play on, and help repairers and informal recyclers move toward safer livelihoods instead of being blamed for the only work available to them. Articles are published now for free republication (CC BY 4.0), the website runs in 12 languages, and the founder’s book Lead — The Silent Poison (2026) sets out the evidence for general readers. Training with schools, communities and workshops is the planned next step, needing partners and funding; it is not claimed as delivered at scale.
+
+What the programme does. Its work rests on three pillars. First, child health: support screening, referral to qualified medical care and removal of exposure sources through qualified partners; the programme itself does not test or treat children. Second, environment and scale: reduce how often used batteries enter informal smelting, through safe collection, formal recycling at end of life, and one further tool — pulse electro-regeneration, controlled pulses intended to restore a serviceable battery’s capacity so it stays in use longer. Regeneration would not end smelting; batteries that cannot be restored still need formal recycling. Third, education and training: open materials now, planned training as above.
+
+In a 50-battery trial conducted by ABTC, a battery-testing centre in Ho Chi Minh City (24 November–6 December 2026), all 25 adaptive-pulse batteries reached the internal-resistance target, against 7 of 25 fixed-protocol controls; average recovered capacity was 65.69 Ah (ampere-hours; 93.8% of rated capacity) against 52.14 Ah (74.5%). These are descriptive results from a small pilot — one battery type, one laboratory, not peer reviewed, verification pending. The trial measured battery performance only: not children’s exposure or health, and it demonstrates no health benefit. No in-service safety data are reported; service life is unmeasured. This is pilot evidence, not a final conclusion; partners are asked to verify it before any question of scale.
+
+"Lead poisoning begins with the battery, so that is where we begin. Lead-Free Generation was founded to regenerate batteries instead of smelting them — to keep lead out of children's blood. We have the technology and the pilot results; now we need partners to take it to scale," said Founder Lead-Free Generation, Prof Duong Van Sinh.
+
+Scale, stated plainly. The evidence reported here is the 50-battery ABTC trial; an earlier, separate 45-battery pilot is not reported and not counted as evidence above. There is no commercial operation, routine collection service, funding or donations yet. BatteryLife2 in India is listed as Country Representative under an agreement reported by the founder and the company (company-reported); 0 country pilot partners signed. Its aspirational target is to regenerate 1,000,000 used batteries in Vietnam by 31 December 2030, counting only batteries regenerated, tested and returned to service. That target depends on conditions not yet in place: verification, funding, collection and recycling partners, and safe end-of-life arrangements. The deeper target is not a battery count, but children growing up with less lead in their blood.
+
+Legal status and disclosure. Lead-Free Generation operates under RIDES (science and technology activity certificate A-1684), whose legal headquarters is in Hanoi. On 11 December 2026 it wrote to five international organisations proposing collaboration; none of those five collaborations has been agreed yet. Disclosure: Prof Duong Van Sinh is the inventor and holder of Vietnamese Patent No. 23009, which covers the regeneration technology, and the author of the book Lead — The Silent Poison (2026). He may benefit if the technology is licensed or the book sells, and he is the person now seeking partners for the programme.
+
+The programme invites partners to contact it about education and training, verifying the pilot results, and designing a field trial with published methods tracking collection, continued use and end-of-life outcomes. Press materials, including articles for free republication, are at https://leadfreegeneration.org/press/
+
+About Lead-Free Generation. Founder Lead-Free Generation, Prof Duong Van Sinh, founded the programme in Vietnam in 2026 to protect children from lead poisoning. It joins child health, environmental protection and open education, and uses pulse electro-regeneration of used lead-acid batteries as one tool to reduce how often they enter informal smelting. Applications to GAHP and CIVICUS were submitted on 11 December 2026 and are awaiting decision; the programme is not yet a member of either body, and no membership, logo or endorsement is claimed.
+
+Media contact: Founder Lead-Free Generation, Prof Duong Van Sinh — contact@leadfreegeneration.org · https://leadfreegeneration.org Email is the preferred route; interviews are available in English and Vietnamese (GMT+7).
+
+Notes to editors
+
+1. Trial detail: ABTC, Ho Chi Minh City, 24 November–6 December 2026; 50 used 12 V, 70 Ah batteries (25 adaptive-pulse, 25 fixed-protocol controls); ABTC conducted the trial, results received 10 December 2026. Target: internal resistance ≤5.0 mΩ (milliohms) within 72 minutes — lower means current is delivered more readily, but alone it does not establish restored capacity or service life. Recovered capacity 65.69 Ah (standard deviation 2.57) against 52.14 Ah (standard deviation 5.50); electricity 1.25 kWh (kilowatt-hours) per battery (standard deviation 0.06) against 1.75 kWh (standard deviation 0.07). Descriptive only; no significance testing reported. Summary published on Evidence; full report not yet cleared for release — we will say when it is. Service life, in-service safety and health outcomes unmeasured; not peer reviewed.
+2. Sources: 815 million is the WHO/IHME estimate, October 2026 (modelled estimate; upper bound, "up to"; aged 19 and under) — one estimate, not a count, covering lead from all sources. Informal-recycling figures: UNICEF and Pure Earth, The Toxic Truth (2020). Đông Mai: Pure Earth/CECD clean-up, 2013–2015 (soil remediation/hygiene/education), reported by Ericson et al. (2018); no regeneration tested; post-remediation median 13.3 µg/dL remained above 5 µg/dL.
+3. Vietnamese Patent No. 23009 records the invention; a patent is not evidence that a technology works at scale. That is what independent verification is for.
+4. Education materials are published for free republication under Creative Commons CC BY 4.0 at https://leadfreegeneration.org/press/ ; the website is maintained in 12 languages. Training delivery with schools, communities and workshops is planned with partners and is not yet operating at scale.
+
+###
+
+---
+Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

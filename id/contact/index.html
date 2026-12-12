@@ -39,7 +39,7 @@
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <meta name="twitter:image:alt" content="Lead-Free Generation — Keeping Lead Out of Children's Blood" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.6b71a468.css" />
+<link rel="stylesheet" href="/assets/site.e0d2b225.css" />
 <script>document.documentElement.classList.add("js");</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://leadfreegeneration.org/#organization", "name": "Lead-Free Generation", "url": "https://leadfreegeneration.org/", "slogan": "Menjaga Timbal Jauh dari Darah Anak-Anak", "email": "contact@leadfreegeneration.org", "sameAs": ["https://www.wikidata.org/wiki/Q142462202", "https://www.linkedin.com/company/lead-free-generation", "https://www.facebook.com/profile.php?id=61597414261992", "https://www.instagram.com/leadfreegeneration/", "https://www.threads.com/@leadfreegeneration"], "founder": {"@type": "Person", "name": "Prof Duong Van Sinh", "jobTitle": "Founder Lead-Free Generation", "sameAs": ["https://www.wikidata.org/wiki/Q141891728", "https://orcid.org/0009-0000-7223-0188"]}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://leadfreegeneration.org/id/"}, {"@type": "ListItem", "position": 2, "name": "Kontak"}]}</script></head>
@@ -65,7 +65,7 @@
       <img src="/assets/logo.svg" width="40" height="40" alt="" />
       <span><span class="b-name">Lead-Free Generation</span><br /><span class="b-tag">Menjaga Timbal Jauh dari Darah Anak-Anak</span></span>
     </a>
-    <nav class="links" id="site-nav" aria-label="Utama">
+    <nav class="links" id="site-nav" tabindex="-1" aria-label="Utama">
       <a href="/id/about/">Tentang kami</a><div class="has-sub"><a href="/id/what-we-do/">Apa yang kami lakukan</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-what-we-do" aria-label="Submenu Apa yang kami lakukan">▾</button><div class="submenu" id="sub-what-we-do"><a href="/id/toolkit/">Perangkat & pendidikan</a><a href="/id/learn/">Belajar</a><a href="/id/what-we-do/regeneration-network/">Jaringan regenerasi</a><a href="/id/what-we-do/testing-child-health/">Kesehatan anak (fase 2)</a><a href="/id/what-we-do/country-partnerships/">Kemitraan negara</a></div></div><a href="/id/evidence/">Bukti</a><a href="/id/where-we-work/">Di mana kami bekerja</a><a href="/id/transparency/">Transparansi</a><div class="has-sub"><a href="/id/get-involved/">Terlibat</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-get-involved" aria-label="Submenu Terlibat">▾</button><div class="submenu" id="sub-get-involved"><a href="/id/get-involved/partner/">Mitra</a><a href="/id/get-involved/funder/">Penyandang dana</a><a href="/id/get-involved/knowledge/">Pengetahuan</a></div></div><a href="/id/contact/" aria-current="page">Kontak</a>
       <form class="header-search" role="search" action="/id/search/" method="get"><input type="search" name="q" placeholder="Cari halaman dan artikel" aria-label="Cari di situs" /><button type="submit">Cari</button></form>
       <a class="cta" href="/id/get-involved/"><span class="cta-full">Terlibat</span><span class="cta-short">Dukung</span></a>
@@ -80,7 +80,7 @@
   </div>
 </header>
 
-<main id="main">
+<main id="main" tabindex="-1">
 <nav class="crumbs wrap" aria-label="Jejak navigasi"><ol><li><a href="/id/">Beranda</a></li><li><span aria-current="page">Kontak</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">Kontak</p><h1>Bicara dengan kami</h1><p class="lede">Satu kotak masuk untuk setiap negara — tulis kepada kami dan kami akan membalas.</p></div></div><div class="wrap page-body">
   <div class="split">
     <div class="reveal">
@@ -119,7 +119,7 @@
       <h3 style="font-family:'Fraunces',Georgia,serif;font-size:1.35rem;font-weight:900">Tulis kepada kami</h3>
       <form id="contact-form" action="/api/contact" method="POST">
         <noscript><p class="form-note">JavaScript dimatikan — formulir tetap terkirim langsung dan membawa Anda kembali ke sini dengan konfirmasi, atau tulis langsung ke contact@leadfreegeneration.org.</p></noscript>
-        <p class="form-sent" id="form-sent" hidden>Terima kasih — pesan Anda telah terkirim.</p>
+        <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>Terima kasih — pesan Anda telah terkirim.</p>
         <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <label for="c-cat">Saya menulis sebagai</label>
         <select id="c-cat" name="I am writing as" autocomplete="off">
@@ -133,17 +133,17 @@
           <option value="Other — please specify">Lainnya — mohon sebutkan</option>
         </select>
         <div class="form-grid">
-          <div><label for="c-name">Nama &amp; organisasi</label><input id="c-name" name="Name &amp; organisation" autocomplete="name" required /></div>
+          <div><label for="c-name">Nama &amp; organisasi</label><input id="c-name" name="Name &amp; organisation" type="text" autocomplete="name" required /></div>
           <div><label for="c-email">Email Anda</label><input id="c-email" name="email" type="email" autocomplete="email" required /></div>
         </div>
         <label for="c-country">Negara</label>
-        <input id="c-country" name="Country" autocomplete="country-name" required />
+        <input id="c-country" name="Country" type="text" autocomplete="country-name" required />
         <label for="c-msg">Pesan</label>
-        <textarea id="c-msg" name="Message" required maxlength="1500"></textarea>
-        <p class="form-note">Jaga pesan Anda di bawah ~1,500 karakter — atau tulis langsung kepada kami untuk proposal yang lebih panjang.</p>
+        <textarea id="c-msg" name="Message" required maxlength="1500" aria-describedby="c-msg-note"></textarea>
+        <p class="form-note" id="c-msg-note">Jaga pesan Anda di bawah ~1,500 karakter — atau tulis langsung kepada kami untuk proposal yang lebih panjang.</p>
         <div style="margin-top:16px"><button class="btn green" type="submit" id="form-submit-btn" style="width:100%">Kirim pesan</button></div>
         <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
-        <p class="form-error" id="form-error" hidden>Pengiriman gagal. Silakan coba lagi, atau tulis langsung kepada kami di <a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a>.</p>
+        <p class="form-error" id="form-error" role="alert" tabindex="-1" hidden>Pengiriman gagal. Silakan coba lagi, atau tulis langsung kepada kami di <a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a>.</p>
         <p class="form-note">Ini mengirim pesan Anda langsung ke contact@leadfreegeneration.org. Situs ini tidak menyimpan apa pun.</p>
       </form>
     </div>
@@ -156,7 +156,7 @@
     <p class="last-updated">Terakhir diperbarui: 12 December 2026.</p></div>
 </main>
 
-<footer id="site-footer"><div class="wrap">
+<footer id="site-footer" tabindex="-1"><div class="wrap">
   <div class="foot-grid">
     <div>
       <div class="foot-brand-row">
@@ -244,7 +244,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.id.d08d43b8.js"></script>
+<script src="/assets/site.id.4daf28ea.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

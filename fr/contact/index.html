@@ -39,7 +39,7 @@
 <meta name="twitter:image" content="https://leadfreegeneration.org/assets/og-image.png" />
 <meta name="twitter:image:alt" content="Lead-Free Generation — Keeping Lead Out of Children's Blood" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600-33da70d4.woff2" />
-<link rel="stylesheet" href="/assets/site.6b71a468.css" />
+<link rel="stylesheet" href="/assets/site.e0d2b225.css" />
 <script>document.documentElement.classList.add("js");</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://leadfreegeneration.org/#organization", "name": "Lead-Free Generation", "url": "https://leadfreegeneration.org/", "slogan": "Garder le plomb hors du sang des enfants", "email": "contact@leadfreegeneration.org", "sameAs": ["https://www.wikidata.org/wiki/Q142462202", "https://www.linkedin.com/company/lead-free-generation", "https://www.facebook.com/profile.php?id=61597414261992", "https://www.instagram.com/leadfreegeneration/", "https://www.threads.com/@leadfreegeneration"], "founder": {"@type": "Person", "name": "Prof Duong Van Sinh", "jobTitle": "Founder Lead-Free Generation", "sameAs": ["https://www.wikidata.org/wiki/Q141891728", "https://orcid.org/0009-0000-7223-0188"]}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://leadfreegeneration.org/fr/"}, {"@type": "ListItem", "position": 2, "name": "Contact"}]}</script></head>
@@ -65,7 +65,7 @@
       <img src="/assets/logo.svg" width="40" height="40" alt="" />
       <span><span class="b-name">Lead-Free Generation</span><br /><span class="b-tag">Garder le plomb hors du sang des enfants</span></span>
     </a>
-    <nav class="links" id="site-nav" aria-label="Principal">
+    <nav class="links" id="site-nav" tabindex="-1" aria-label="Principal">
       <a href="/fr/about/">À propos de nous</a><div class="has-sub"><a href="/fr/what-we-do/">Ce que nous faisons</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-what-we-do" aria-label="Sous-menu Ce que nous faisons">▾</button><div class="submenu" id="sub-what-we-do"><a href="/fr/toolkit/">Outils et éducation</a><a href="/fr/learn/">Apprendre</a><a href="/fr/what-we-do/regeneration-network/">Réseau de régénération</a><a href="/fr/what-we-do/testing-child-health/">Santé de l'enfant (phase 2)</a><a href="/fr/what-we-do/country-partnerships/">Partenariats pays</a></div></div><a href="/fr/evidence/">Preuves</a><a href="/fr/where-we-work/">Où nous travaillons</a><a href="/fr/transparency/">Transparence</a><div class="has-sub"><a href="/fr/get-involved/">Participer</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-get-involved" aria-label="Sous-menu Participer">▾</button><div class="submenu" id="sub-get-involved"><a href="/fr/get-involved/partner/">Partenaire</a><a href="/fr/get-involved/funder/">Financeur</a><a href="/fr/get-involved/knowledge/">Connaissances</a></div></div><a href="/fr/contact/" aria-current="page">Contact</a>
       <form class="header-search" role="search" action="/fr/search/" method="get"><input type="search" name="q" placeholder="Rechercher dans les pages et les articles" aria-label="Rechercher sur le site" /><button type="submit">Rechercher</button></form>
       <a class="cta" href="/fr/get-involved/"><span class="cta-full">Participer</span><span class="cta-short">Soutenir</span></a>
@@ -80,7 +80,7 @@
   </div>
 </header>
 
-<main id="main">
+<main id="main" tabindex="-1">
 <nav class="crumbs wrap" aria-label="Fil d&#x27;Ariane"><ol><li><a href="/fr/">Accueil</a></li><li><span aria-current="page">Contact</span></li></ol></nav><div class="wrap page-hero"><div class="reveal"><p class="eyebrow">Contact</p><h1>Parlez-nous</h1><p class="lede">Une seule boîte de réception pour tous les pays — écrivez-nous et nous vous répondrons.</p></div></div><div class="wrap page-body">
   <div class="split">
     <div class="reveal">
@@ -119,7 +119,7 @@
       <h3 style="font-family:'Fraunces',Georgia,serif;font-size:1.35rem;font-weight:900">Écrivez-nous</h3>
       <form id="contact-form" action="/api/contact" method="POST">
         <noscript><p class="form-note">JavaScript est désactivé — le formulaire envoie quand même directement et vous ramène ici avec une confirmation, ou écrivez directement à contact@leadfreegeneration.org.</p></noscript>
-        <p class="form-sent" id="form-sent" hidden>Merci — votre message a été envoyé.</p>
+        <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>Merci — votre message a été envoyé.</p>
         <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <label for="c-cat">J&#x27;écris en tant que</label>
         <select id="c-cat" name="I am writing as" autocomplete="off">
@@ -133,17 +133,17 @@
           <option value="Other — please specify">Autre — veuillez préciser</option>
         </select>
         <div class="form-grid">
-          <div><label for="c-name">Nom et organisation</label><input id="c-name" name="Name &amp; organisation" autocomplete="name" required /></div>
+          <div><label for="c-name">Nom et organisation</label><input id="c-name" name="Name &amp; organisation" type="text" autocomplete="name" required /></div>
           <div><label for="c-email">Votre e-mail</label><input id="c-email" name="email" type="email" autocomplete="email" required /></div>
         </div>
         <label for="c-country">Pays</label>
-        <input id="c-country" name="Country" autocomplete="country-name" required />
+        <input id="c-country" name="Country" type="text" autocomplete="country-name" required />
         <label for="c-msg">Message</label>
-        <textarea id="c-msg" name="Message" required maxlength="1500"></textarea>
-        <p class="form-note">Limitez votre message à environ 1,500 caractères — ou écrivez-nous directement pour les propositions plus longues.</p>
+        <textarea id="c-msg" name="Message" required maxlength="1500" aria-describedby="c-msg-note"></textarea>
+        <p class="form-note" id="c-msg-note">Limitez votre message à environ 1,500 caractères — ou écrivez-nous directement pour les propositions plus longues.</p>
         <div style="margin-top:16px"><button class="btn green" type="submit" id="form-submit-btn" style="width:100%">Envoyer le message</button></div>
         <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
-        <p class="form-error" id="form-error" hidden>L&#x27;envoi a échoué. Veuillez réessayer, ou écrivez-nous directement à <a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a>.</p>
+        <p class="form-error" id="form-error" role="alert" tabindex="-1" hidden>L&#x27;envoi a échoué. Veuillez réessayer, ou écrivez-nous directement à <a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a>.</p>
         <p class="form-note">Ceci envoie votre message directement à contact@leadfreegeneration.org. Ce site ne stocke rien.</p>
       </form>
     </div>
@@ -156,7 +156,7 @@
     <p class="last-updated">Dernière mise à jour : 12 December 2026.</p></div>
 </main>
 
-<footer id="site-footer"><div class="wrap">
+<footer id="site-footer" tabindex="-1"><div class="wrap">
   <div class="foot-grid">
     <div>
       <div class="foot-brand-row">
@@ -244,7 +244,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/assets/site.fr.09c4849b.js"></script>
+<script src="/assets/site.fr.f545a869.js"></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}.mobile-menu{display:none!important}</style></noscript>
 </body>
 </html>

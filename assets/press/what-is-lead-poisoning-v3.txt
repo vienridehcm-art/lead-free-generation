@@ -42,7 +42,7 @@ Third, young children behave in ways that bring them into contact with lead. The
 
 Pregnant women are also a high-risk group, because lead stored in a mother's bones can be released during pregnancy and reach the unborn child, and because lead exposure can affect the pregnancy itself. Workers who handle lead, and their families, are at risk too: lead dust carried home on clothes, hair, hands and shoes can expose children who never go near a workplace (UNICEF and Pure Earth, 2020).
 
-Risk is not evenly spread. Almost all children affected by high lead exposure live in low- and middle-income countries, where lead paint, informal battery recycling, leaded pipes and contaminated soil are more common, and where testing and regulation are often weaker. 815 million children worldwide — roughly one in three — have blood lead levels of 5 µg/dL or more, the level at which WHO says action is required (WHO, October 2026). That figure is an estimate, and it is the reason lead poisoning is described as a global crisis rather than a local one.
+Risk is not evenly spread. Almost all children affected by high lead exposure live in low- and middle-income countries, where lead paint, informal battery recycling, leaded pipes and contaminated soil are more common, and where testing and regulation are often weaker. 815 million children worldwide — roughly one in three — have blood lead levels of 5 µg/dL or more, the level at which WHO says action is required (WHO/IHME estimate, October 2026). That figure is an estimate, and it is the reason lead poisoning is described as a global crisis rather than a local one.
 
 What lead poisoning is not
 
@@ -55,14 +55,14 @@ Lead poisoning is preventable. That is the point on which every major health age
 Sources
 
 - World Health Organization. Lead poisoning and health (fact sheet, October 2025). https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health
-- World Health Organization (October 2026 release): 815 million children with blood lead at or above 5 µg/dL.
+- World Health Organization / Institute for Health Metrics and Evaluation (WHO/IHME estimate, October 2026): 815 million children with blood lead at or above 5 µg/dL.
 - World Health Organization. Guideline for clinical management of exposure to lead (2021).
 - UNICEF and Pure Earth. The Toxic Truth: Children's exposure to lead pollution undermines a generation of potential (2020). https://www.unicef.org/reports/toxic-truth-childrens-exposure-to-lead-pollution-2020
 - World Bank (2023), figures reported by Pure Earth: 765 million IQ points lost by children under five to lead in 2019; global cost of lead exposure in 2019 about USD 6 trillion, 6.9% of global GDP. https://pureearth.org/global-lead-program/lead-poisoning/
 - Institute for Health Metrics and Evaluation / Global Burden of Disease 2023, via WHO lead fact sheet (updated 10 June 2026): more than 3.5 million deaths globally in 2023 attributed to lead exposure, primarily cardiovascular effects.
 
 About Lead-Free Generation
-Founded in 2026 by Prof Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+Founder Lead-Free Generation, Prof Duong Van Sinh, founded Lead-Free Generation in 2026. A Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009, he leads a programme hosted by RIDES, an existing Vietnamese legal entity, working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

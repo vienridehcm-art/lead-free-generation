@@ -8,7 +8,7 @@ Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
 
 ---
 
-An estimated 815 million children worldwide have blood lead levels at or above 5 micrograms per decilitre (µg/dL) — roughly one child in three (WHO, October 2026). It is the most quoted number in childhood lead poisoning, and the easiest to write wrongly.
+An estimated 815 million children worldwide have blood lead levels at or above 5 micrograms per decilitre (µg/dL) — roughly one child in three (WHO/IHME estimate, October 2026). It is the most quoted number in childhood lead poisoning, and the easiest to write wrongly.
 
 “A modelled number is still a real warning. Write ‘an estimated 815 million children’, keep the source and the year beside it, and the figure will do its work honestly.” — Prof Duong Van Sinh, founder of Lead-Free Generation
 
@@ -18,7 +18,7 @@ No country has tested every child, so nobody has counted 815 million individual 
 
 Where the two figures come from
 
-UNICEF and Pure Earth, in The Toxic Truth (2020), reported about 800 million children at or above 5 µg/dL, using modelling estimates from the Institute for Health Metrics and Evaluation (IHME). WHO's updated figure is 815 million (WHO, October 2026) and supersedes the older one; we use 815 million throughout, keeping the 2020 figure only for the history.
+UNICEF and Pure Earth, in The Toxic Truth (2020), reported about 800 million children at or above 5 µg/dL, using modelling estimates from the Institute for Health Metrics and Evaluation (IHME). The updated WHO/IHME estimate is 815 million (WHO/IHME estimate, October 2026) and supersedes the older one; we use 815 million throughout, keeping the 2020 figure only for the history.
 
 Do not mix the two. The regional shares many articles quote — nearly half of affected children in South Asia, about 90% in low- and middle-income countries — come from the 2020 analysis behind the roughly 800 million total. Do not multiply those older shares by 815 million to manufacture a regional or national number; cite the 2020 analysis as a 2020 analysis, shares and all.
 
@@ -28,13 +28,13 @@ First, do not add precision it does not have (“815,000,000 children” reads a
 
 Second, do not derive a country figure from the global one. A figure of “23 million children in Viet Nam” circulates online; we do not publish it, because we cannot verify its primary source, year, age range, threshold and method. Apply that test to any national number: who published it, when, for which ages, at what threshold, by what method? If a source cannot answer, do not print the number.
 
-Third, do not mix years. The 815 million figure is WHO, October 2026; more than 3.5 million deaths attributed to lead exposure refers to 2023 (IHME / Global Burden of Disease 2023, via the WHO fact sheet updated 10 June 2026). Keep each number with its own year.
+Third, do not mix years. The 815 million figure is the WHO/IHME estimate, October 2026; more than 3.5 million deaths attributed to lead exposure refers to 2023 (IHME / Global Burden of Disease 2023, via the WHO fact sheet updated 10 June 2026). Keep each number with its own year.
 
 Fourth, do not call 5 µg/dL a “safe level”. It is an action level: WHO's 2021 guideline recommends identifying and ending the source of exposure at or above 5 µg/dL (WHO, 2021). WHO states there is no level of lead exposure known to be without harmful effects, and concentrations as low as 3.5 µg/dL have been associated with reduced intelligence in children (WHO, October 2025). Below the line is not thereby “safe”; it marks where action is required, not where harm begins.
 
 How to write it
 
-Write it like this: “An estimated 815 million children worldwide — roughly one in three — have blood lead levels at or above 5 µg/dL, the level at which WHO says action is required (WHO, October 2026).” Keep “estimated”, the threshold, the source and date; if space forces a cut, cut “one in three”, not “estimated”.
+Write it like this: “An estimated 815 million children worldwide — roughly one in three — have blood lead levels at or above 5 µg/dL, the level at which WHO says action is required (WHO/IHME estimate, October 2026).” Keep “estimated”, the threshold, the source and date; if space forces a cut, cut “one in three”, not “estimated”.
 
 What we do not claim
 
@@ -43,13 +43,13 @@ This guide does not reproduce WHO's or IHME's model, and we do not have their fu
 Sources
 
 - UNICEF and Pure Earth, The Toxic Truth (2020) — about 800 million children at or above 5 µg/dL (IHME modelling); nearly half in South Asia; about 90% in low- and middle-income countries.
-- World Health Organization (October 2026 release) — 815 million children with blood lead at or above 5 µg/dL.
+- World Health Organization / Institute for Health Metrics and Evaluation (WHO/IHME estimate, October 2026) — 815 million children with blood lead at or above 5 µg/dL.
 - World Health Organization, Guideline for clinical management of exposure to lead (2021) — identify and end the source of exposure at blood lead of 5 µg/dL or more.
 - World Health Organization, Lead poisoning and health (fact sheet, October 2025) — no known safe level; 3.5 µg/dL associated with reduced intelligence in children.
 - Institute for Health Metrics and Evaluation, Global Burden of Disease 2023, via WHO lead fact sheet (updated 10 June 2026) — more than 3.5 million deaths in 2023 attributed to lead exposure.
 
 About Lead-Free Generation
-Founded in 2026 by Prof Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+Founder Lead-Free Generation, Prof Duong Van Sinh, founded Lead-Free Generation in 2026. A Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009, he leads a programme hosted by RIDES, an existing Vietnamese legal entity, working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

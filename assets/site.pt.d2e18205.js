@@ -11,19 +11,19 @@
     if (!mobileMenu || !menuBtn) return;
     mobileMenu.classList.remove("open");
     menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.setAttribute("aria-label", "मेनू खोलें");
+    menuBtn.setAttribute("aria-label", "Abrir menu");
   }
   if (menuBtn && mobileMenu) {
     menuBtn.addEventListener("click", function () {
       var open = mobileMenu.classList.toggle("open");
       menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-      menuBtn.setAttribute("aria-label", open ? "मेनू बंद करें" : "मेनू खोलें");
+      menuBtn.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
     });
     mobileMenu.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", closeMenu);
     });
     document.addEventListener("keydown", function (ev) {
-      if (ev.key === "Escape") closeMenu();
+      if (ev.key === "Escape") { closeMenu(); if (menuBtn) menuBtn.focus(); }
     });
   }
   /* mobile submenu toggle */
@@ -105,11 +105,11 @@
     if (sent === "1") {
       var thanks = document.getElementById("form-sent");
       if (thanks) thanks.hidden = false;
-      showToast("धन्यवाद — आपका संदेश भेज दिया गया है।");
+      showToast("Obrigado — sua mensagem foi enviada.");
     }
     if (sendFailed === "failed") {
       var errBox0 = document.getElementById("form-error");
-      if (errBox0) errBox0.hidden = false;
+      if (errBox0) { errBox0.hidden = false; errBox0.setAttribute("tabindex", "-1"); errBox0.focus(); }
     }
     /* Submit via fetch when JS is available: immediate feedback while the
        form service answers. No-JS browsers still use the plain
@@ -126,13 +126,13 @@
       if (errBox) errBox.hidden = true;
       if (thanksBox) thanksBox.hidden = true;
       var origLabel = btn ? btn.textContent : "";
-      if (btn) { btn.disabled = true; btn.textContent = "भेजा जा रहा है…"; }
-      if (status) { status.textContent = "आपका संदेश भेजा जा रहा है…"; status.hidden = false; }
+      if (btn) { btn.disabled = true; btn.textContent = "Enviando…"; }
+      if (status) { status.textContent = "Enviando sua mensagem…"; status.hidden = false; }
       /* After 60s with no answer, say so — but never abort: the
          submission may still complete server-side, and failing early
          risks a duplicate if the visitor resubmits. */
       slowTimer = setTimeout(function () {
-        if (status && submitting) status.textContent = "अभी भी भेजा जा रहा है — फ़ॉर्म सेवा धीरे जवाब दे रही है। कृपया थोड़ा और प्रतीक्षा करें।";
+        if (status && submitting) status.textContent = "Ainda enviando — o serviço do formulário está respondendo lentamente. Aguarde um pouco mais.";
       }, 60000);
       fetch(form.action, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
         .then(function (res) {
@@ -146,14 +146,14 @@
           if (thanksBox) thanksBox.hidden = false;
           form.reset();
           if (btn) { btn.disabled = false; btn.textContent = origLabel; }
-          showToast("धन्यवाद — आपका संदेश भेज दिया गया है।");
+          showToast("Obrigado — sua mensagem foi enviada.");
           if (thanksBox && thanksBox.scrollIntoView) { try { thanksBox.scrollIntoView({ block: "nearest" }); } catch (e) {} }
         })
         .catch(function () {
           clearTimeout(slowTimer);
           submitting = false;
           if (status) status.hidden = true;
-          if (errBox) errBox.hidden = false;
+          if (errBox) { errBox.hidden = false; errBox.setAttribute("tabindex", "-1"); errBox.focus(); }
           if (btn) { btn.disabled = false; btn.textContent = origLabel; }
         });
     });
@@ -164,7 +164,7 @@
      ?subscribed=1 (not ?sent=1) so this never shows the contact form's
      thank-you box. With JS off the plain POST still works and the
      redirect lands on #newsletter. */
-  var NEWSLETTER_THANKS = "धन्यवाद — आपकी सदस्यता का अनुरोध भेज दिया गया है।";
+  var NEWSLETTER_THANKS = "Obrigado — sua solicitação de assinatura foi enviada.";
   var nlForm = document.getElementById("newsletter-form");
   if (nlForm) {
     var subbed = null;
@@ -194,10 +194,10 @@
      only: with JS off the search page explains that and links to the
      sitemap instead. */
   var SEARCH_STRINGS = {
-    noResults: "कोई परिणाम नहीं मिला। कोई और शब्द आज़माएँ, या साइटमैप देखें।",
-    resultsFor: "के लिए परिणाम",
-    resultFor: "के लिए परिणाम",
-    resultsFew: "के लिए परिणाम",
+    noResults: "Nenhum resultado encontrado. Tente outra palavra, ou navegue pelo mapa do site.",
+    resultsFor: "resultados para",
+    resultFor: "resultado para",
+    resultsFew: "resultados para",
     pluralRule: "binary"
   };
   /* Plural rule for the results count. "binary" (default): 1 singular,

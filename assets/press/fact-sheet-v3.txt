@@ -5,7 +5,7 @@ Credit line to print: Source: Lead-Free Generation (leadfreegeneration.org), CC 
 More: https://leadfreegeneration.org/press/
 
 What we do
-Lead-Free Generation is an international initiative protecting children and their environment from lead: education and open materials first, safe battery collection, and regeneration as one tool. Phase 1 does not test children. BatteryLife2 in India is the first Country Representative, appointed under an agreement; no country pilot partnership has been signed yet.
+Lead-Free Generation is an international initiative protecting children and their environment from lead: education and open materials first, safe battery collection, and regeneration as one tool. Phase 1 does not test children. BatteryLife2 (India) is listed as first Country Representative under an agreement reported by the founder and the company (company-reported); 0 country pilot partners signed.
 
 The problem, in four numbers
 - 815 million children worldwide have blood lead at or above 5 µg/dL - roughly 1 in 3 children (WHO/IHME estimate, October 2026).
@@ -14,10 +14,13 @@ The problem, in four numbers
 - 15.6 million tonnes of waste batteries were generated in 2024, and 43% of them have no record of safe treatment (UNITAR, Global Batteries Monitor, 3 December 2026).
 
 What we have measured
-Laboratory testing at ABTC (Ho Chi Minh City), 24 November - 6 December 2026, measured regeneration on 50 used 12V 70Ah batteries: the adaptive-pulse group reached an internal resistance (Z) of 5.0 mΩ or less within 72 minutes in 25 of 25 batteries (100%), with recovered capacity 65.69 Ah (93.8% of rated capacity), compared with 7 of 25 (28%) and 52.14 Ah (74.5%) in the control group. Independent verification of the test file is still pending - see https://leadfreegeneration.org/evidence/ for the full result and its limitations.
+Laboratory testing at ABTC (Ho Chi Minh City), 24 November - 6 December 2026, measured regeneration on 50 used 12V 70Ah batteries: the adaptive-pulse group reached an internal resistance (Z) of 5.0 mΩ or less within 72 minutes in 25 of 25 batteries (100%), with recovered capacity 65.69 Ah (93.8% of rated capacity), compared with 7 of 25 (28%) and 52.14 Ah (74.5%) in the control group. Independent verification of the test file is still pending. Summary published on Evidence; full report not yet cleared for release — we will say when it is. See https://leadfreegeneration.org/evidence/ for the summary result and its limitations.
 
 Legal status
-Lead-Free Generation is a programme hosted by RIDES, an existing Vietnamese legal entity; it is not yet registered as an independent non-profit organisation in any country.
+Lead-Free Generation is a programme hosted by RIDES, an existing Vietnamese legal entity; it is not yet registered as an independent non-profit organisation in any country. No grants or donations have been received yet. Applications to GAHP and CIVICUS were submitted on 11 December 2026 and are awaiting decision; the programme is not yet a member of either body, and no membership, logo or endorsement is claimed.
+
+Patent
+Vietnamese Patent 23009 covers the pulse electro-regeneration technology; a patent is not evidence that a technology works at scale. Disclosure: the founder is the inventor and holder of Vietnamese Patent 23009.
 
 Founder
 Founder Lead-Free Generation, Prof Duong Van Sinh, environmental scientist, Ho Chi Minh City. Biography: https://leadfreegeneration.org/about/

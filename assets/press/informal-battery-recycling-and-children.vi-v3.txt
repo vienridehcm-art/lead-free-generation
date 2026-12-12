@@ -34,9 +34,9 @@ Phơi nhiễm không dừng lại ở hàng rào của bãi. Cha mẹ làm các 
 
 Các con số đã công bố nói gì
 
-Bằng chứng đã công bố rõ ràng nhất cho thấy việc loại bỏ nguồn gây phơi nhiễm có hiệu quả đến từ một đợt làm sạch tại Việt Nam. Tại làng Đông Mai, một chương trình làm sạch và giáo dục đã làm giảm nồng độ chì trong máu trung vị của trẻ em dưới sáu tuổi tới 67% — từ 40,4 xuống 13,3 µg/dL (Ericson và cộng sự, 2018). Đó là một làng, và nó không chứng minh rằng mọi đợt làm sạch đều sẽ hiệu quả như vậy — nhưng nó cho thấy nồng độ chì trong máu của trẻ em có thể giảm đáng kể khi nguồn gây phơi nhiễm được loại bỏ.
+Bằng chứng đã công bố rõ ràng nhất cho thấy việc loại bỏ nguồn gây phơi nhiễm có hiệu quả đến từ một đợt làm sạch tại Việt Nam. Tại làng Đông Mai, chương trình làm sạch và giáo dục của Pure Earth/CECD (2013–2015) đã làm giảm nồng độ chì trong máu trung vị của trẻ em dưới sáu tuổi tới 67% — từ 40,4 xuống 13,3 µg/dL (Ericson và cộng sự, 2018). Đó là một làng, và nó không chứng minh rằng mọi đợt làm sạch đều sẽ hiệu quả như vậy — nhưng nó cho thấy nồng độ chì trong máu của trẻ em có thể giảm đáng kể khi nguồn gây phơi nhiễm được loại bỏ.
 
-Các số liệu toàn cầu đặt kết quả đơn lẻ đó vào bối cảnh chung. 815 triệu trẻ em trên toàn thế giới — khoảng một trong ba trẻ — có nồng độ chì trong máu từ 5 µg/dL trở lên, mức mà WHO cho biết cần phải hành động (WHO, tháng 10 năm 2026). Tái chế ắc quy không chính thức được UNICEF và Pure Earth mô tả là một yếu tố góp phần hàng đầu gây ngộ độc chì ở trẻ em sống tại các nước thu nhập thấp và trung bình (UNICEF và Pure Earth, 2020) — một nguồn trong số nhiều nguồn, bao gồm sơn chứa chì, ống dẫn chứa chì và đất bị nhiễm chì, và là nguồn gắn chặt với nơi trẻ em sinh sống.
+Các số liệu toàn cầu đặt kết quả đơn lẻ đó vào bối cảnh chung. 815 triệu trẻ em trên toàn thế giới — khoảng một trong ba trẻ — có nồng độ chì trong máu từ 5 µg/dL trở lên, mức mà WHO cho biết cần phải hành động (ước tính WHO/IHME, tháng 10 năm 2026). Tái chế ắc quy không chính thức được UNICEF và Pure Earth mô tả là một yếu tố góp phần hàng đầu gây ngộ độc chì ở trẻ em sống tại các nước thu nhập thấp và trung bình (UNICEF và Pure Earth, 2020) — một nguồn trong số nhiều nguồn, bao gồm sơn chứa chì, ống dẫn chứa chì và đất bị nhiễm chì, và là nguồn gắn chặt với nơi trẻ em sinh sống.
 
 Không đổ lỗi — một sinh kế an toàn hơn
 
@@ -44,7 +44,7 @@ Những người tái chế ắc quy không chính thức không phải là nguy
 
 Đổ lỗi cho người tái chế cũng bỏ qua nơi chì phát tán ra. Tác hại đến từ phương pháp — đập vỡ vỏ, đổ axit, nấu chảy trong lò hở — chứ không phải từ những người thực hiện. Thay đổi phương pháp và nơi làm việc, và chính những công nhân đó có thể kiếm sống mà không gây ngộ độc cho con cái và hàng xóm của họ. Đó là lý do các giải pháp thay thế quan trọng là những giải pháp thực tế: giữ ắc quy tránh xa sân sau nhà, tái sinh những ắc quy còn dùng được để chúng không bao giờ cần bị nấu chảy, và gửi những ắc quy không thể tái sinh tới các đơn vị tái chế được cấp phép.
 
-Lead-Free Generation làm việc theo hướng tái sinh: kiểm tra ắc quy đã qua sử dụng, phục hồi những chiếc còn dùng được, và đưa chúng trở lại sử dụng, để ít ắc quy đến lò nấu chảy hơn. Mục tiêu chương trình của tổ chức là tái sinh một triệu ắc quy vào năm 2030 — một mục tiêu, không phải một kết quả. Tính đến nay, theo số liệu đã kiểm chứng, chưa có ắc quy nào được tái sinh trong vận hành thực tế theo chương trình — công việc tại ABTC được báo cáo ở nơi khác trên trang này là thử nghiệm phòng thí nghiệm, chưa phải tái sinh trong vận hành — và chưa có quan hệ đối tác thí điểm quốc gia nào được ký kết (BatteryLife2 tại Ấn Độ là Đại diện quốc gia đầu tiên theo thỏa thuận với chương trình).
+Lead-Free Generation làm việc theo hướng tái sinh: kiểm tra ắc quy đã qua sử dụng, phục hồi những chiếc còn dùng được, và đưa chúng trở lại sử dụng, để ít ắc quy đến lò nấu chảy hơn. Mục tiêu chương trình của tổ chức là tái sinh một triệu ắc quy vào năm 2030 — một mục tiêu, không phải một kết quả. Tính đến nay, theo số liệu đã kiểm chứng, chưa có ắc quy nào được tái sinh trong vận hành thực tế theo chương trình — công việc tại ABTC được báo cáo ở nơi khác trên trang này là thử nghiệm phòng thí nghiệm, chưa phải tái sinh trong vận hành — và chưa có quan hệ đối tác thí điểm quốc gia nào được ký kết (BatteryLife2 (Ấn Độ) được ghi là Đại diện quốc gia đầu tiên theo thỏa thuận do người sáng lập và công ty báo cáo (company-reported — theo báo cáo của công ty); 0 đối tác thí điểm quốc gia đã ký).
 
 Điều gì giúp ích, nói một cách đơn giản
 
@@ -56,13 +56,13 @@ Nguồn
 
 - UNICEF and Pure Earth. The Toxic Truth: Children's exposure to lead pollution undermines a generation of potential (2020). https://www.unicef.org/reports/toxic-truth-childrens-exposure-to-lead-pollution-2020
 - World Health Organization. Lead poisoning and health (tờ thông tin, tháng 10 năm 2025). https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health
-- World Health Organization (bản phát hành tháng 10 năm 2026): 815 triệu trẻ em có nồng độ chì trong máu từ 5 µg/dL trở lên.
-- Ericson, B. và cộng sự (2018). Đông Mai, Việt Nam: chương trình làm sạch và giáo dục; nồng độ chì trong máu trung vị của trẻ em dưới sáu tuổi giảm 67%, từ 40,4 xuống 13,3 µg/dL. https://pubmed.ncbi.nlm.nih.gov/29154175/
+- World Health Organization / Institute for Health Metrics and Evaluation (ước tính WHO/IHME, tháng 10 năm 2026): 815 triệu trẻ em có nồng độ chì trong máu từ 5 µg/dL trở lên.
+- Ericson, B. và cộng sự (2018). Đông Mai, Việt Nam: chương trình làm sạch và giáo dục của Pure Earth/CECD (2013–2015); nồng độ chì trong máu trung vị của trẻ em dưới sáu tuổi giảm 67%, từ 40,4 xuống 13,3 µg/dL. https://pubmed.ncbi.nlm.nih.gov/29154175/
 - United Nations Institute for Training and Research (UNITAR). Global Batteries Monitor (3 tháng 12 năm 2026). https://unitar.org/about/news-stories/press/unitar-documents-huge-surge-waste-batteries-evs-renewables-digital-technologies-boom
 - Lead-Free Generation. What we do and Transparency (10 tháng 12 năm 2026): mục tiêu chương trình và số liệu đã kiểm chứng. https://leadfreegeneration.org
 
 Giới thiệu Lead-Free Generation
-Được sáng lập năm 2026 bởi Prof Duong Van Sinh, nhà khoa học môi trường Việt Nam, Giám đốc R&D và nhà sáng chế công nghệ tái sinh ắc quy bằng xung điện theo Bằng sáng chế Việt Nam 23009. Lead-Free Generation thuộc RIDES, một pháp nhân Việt Nam hiện hữu, và đang hướng tới đăng ký độc lập; chương trình chưa đăng ký độc lập. Tìm hiểu thêm: leadfreegeneration.org · Liên hệ báo chí: contact@leadfreegeneration.org
+Founder Lead-Free Generation, Prof Duong Van Sinh, đã sáng lập Lead-Free Generation năm 2026. Nhà khoa học môi trường Việt Nam, Giám đốc R&D và nhà sáng chế công nghệ tái sinh ắc quy bằng xung điện theo Bằng sáng chế Việt Nam 23009, ông dẫn dắt chương trình thuộc RIDES, một pháp nhân Việt Nam hiện hữu, đang hướng tới đăng ký độc lập; chương trình chưa đăng ký độc lập. Tìm hiểu thêm: leadfreegeneration.org · Liên hệ báo chí: contact@leadfreegeneration.org
 
 ---
 Nguồn: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
