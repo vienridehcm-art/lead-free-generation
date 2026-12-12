@@ -52,7 +52,7 @@ These are measured results from one laboratory, one battery type, and 50 batteri
 
 What the programme aims to do — and what it has not done
 
-Lead-Free Generation's targets are to regenerate 1,000,000 batteries by 2030 and to avoid 500,000 tonnes of carbon dioxide equivalent (CO₂e) by 2030. These are targets, not results. To be clear about where things stand today: 0 batteries have been regenerated in service under the programme yet (the ABTC work above was a laboratory test, not in-service regeneration), 0 children have been screened, and 0 country partnerships have been signed. The programme is hosted by RIDES and is not yet a registered non-profit. No grants have been received.
+Lead-Free Generation's targets are to regenerate 1,000,000 batteries by 2030 and to avoid 500,000 tonnes of carbon dioxide equivalent (CO₂e) by 2030. These are targets, not results. To be clear about where things stand today: 0 batteries have been regenerated in service under the programme yet (the ABTC work above was a laboratory test, not in-service regeneration), 0 children have been screened, and 0 country pilot partnerships have been signed (BatteryLife2 in India serves as first Country Representative under an agreement). The programme is hosted by RIDES and is not yet a registered non-profit. No grants have been received.
 
 That honesty is part of the point. A battery that is genuinely restored and verified is a real, useful thing — but the claim only means something if the testing is real, the standard is fixed in advance, and the failures are reported alongside the successes. That is the standard this programme holds itself to, and the standard against which its future results should be judged.
 

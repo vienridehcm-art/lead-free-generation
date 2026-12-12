@@ -33,7 +33,7 @@ Sources
 - World Health Organization, Lead poisoning fact sheet (updated 10 June 2026) — more than 3.5 million deaths globally in 2023 attributed to lead exposure (IHME/GBD 2023).
 - Larsen and Sánchez-Triana, The Lancet Planetary Health (2023) — 765 million IQ points lost by children under five to lead in 2019 (modelled estimate, GBD 2019 data).
 - ABTC test report, Run 1 + A/B 50 batteries, 24 November–6 December 2026 — 25 of 25 (100%) vs 7 of 25 (28%) reaching an internal resistance (Z) of 5.0 mΩ or less within 72 minutes; recovered capacity 65.69 Ah (93.8%) vs 52.14 Ah (74.5%).
-- Lead-Free Generation, Evidence page (leadfreegeneration.org, 10 December 2026) — current status: 0 children screened, 0 country partnerships signed, 0 grants received; targets of 1,000,000 batteries and 500,000 t CO₂e by 2030.
+- Lead-Free Generation, Evidence page (leadfreegeneration.org, 10 December 2026) — current status: 0 children screened, 0 country pilot partnerships signed (BatteryLife2, India, is Country Representative under an agreement), 0 grants received; targets of 1,000,000 batteries and 500,000 t CO₂e by 2030.
 
 About Lead-Free Generation
 Founded in 2026 by Prof. Duong Van Sinh, a Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009. Lead-Free Generation is hosted by RIDES, an existing Vietnamese legal entity, and is working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
